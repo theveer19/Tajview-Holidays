@@ -78,7 +78,7 @@ const SITE = {
   phone: "+91 84395 55163",
   phoneRaw: "+918439555163",
   whatsapp: "918439555163",
-  email: "tajviewholidays@gmail.com",
+  email: "info@tajviewholidays.com",
   city: "Agra, Uttar Pradesh, India",
   since: 2000,
   currency: "\u20B9",
@@ -564,6 +564,129 @@ const FLEET = [
 
 /* ---------------------------------------------------------------- blog -- */
 const BLOG_POSTS = [
+  {
+    slug: "golden-triangle-6-day-itinerary",
+    title: "A 6-day Golden Triangle itinerary: Delhi, Agra and Jaipur day by day",
+    date: "2026-11-25", readMins: 9, img: "amber",
+    excerpt: "The exact six-day Delhi, Agra and Jaipur trip we run most often for first-time visitors, day by day: what you see, where you sleep and how far you drive.",
+    keywords: "golden triangle itinerary, golden triangle 6 day itinerary, delhi agra jaipur itinerary, golden triangle tour plan, first time india golden triangle",
+    body: [
+      ["p", "This is the six-day version of the Golden Triangle we run most often, written out exactly as it falls for a first-time visitor to India. Delhi, Agra and Jaipur sit roughly four hours apart by road, and six days is the length where each city gets a full day of its own instead of being swallowed by the drive between them. If your dates are tighter, the same route compresses into five days; if you have longer, the extensions at the end add the best of Rajasthan and the wildlife parks. You can see every option on our [Golden Triangle tour packages](golden-triangle-tour-packages.html) page."],
+      ["h2", "The route at a glance"],
+      ["ul", [
+        "Day 1: Arrive in Delhi, settle in",
+        "Day 2: Old and New Delhi sightseeing",
+        "Day 3: Delhi to Agra, afternoon at Agra Fort",
+        "Day 4: Taj Mahal at sunrise, drive to Jaipur via Fatehpur Sikri",
+        "Day 5: Jaipur, the forts and the old city",
+        "Day 6: Jaipur to Delhi, departure"
+      ]],
+      ["h2", "Day 1 — Arrive in Delhi"],
+      ["p", "Most international flights land in Delhi late at night or early in the morning. Your chauffeur meets you at the airport and takes you to your hotel, and the first day is deliberately light: sleep, adjust to the time difference, and eat somewhere gentle. There is nothing to prove on day one of an India trip."],
+      ["h2", "Day 2 — Old and New Delhi"],
+      ["p", "A full day across two cities in one. Old Delhi means Jama Masjid, a cycle-rickshaw ride through the lanes of Chandni Chowk and its spice market, and Raj Ghat. New Delhi is the imperial avenue around India Gate, Humayun's Tomb (the building the Taj Mahal was modelled on) and the Qutub Minar. Our [New Delhi private city tour](tours/new-delhi-private-city-tour.html) covers the same ground if you ever want it on its own."],
+      ["h2", "Day 3 — Delhi to Agra"],
+      ["p", "A late-morning start and about three hours down the Yamuna Expressway. After lunch and hotel check-in, the afternoon is Agra Fort, the red sandstone palace-fortress where the Mughal emperors actually lived, with its terrace looking across the river to the Taj. Keeping the Taj itself for tomorrow's sunrise is the single best decision on this route."],
+      ["h2", "Day 4 — Taj Mahal sunrise, then Jaipur"],
+      ["p", "Up before dawn for the Taj Mahal as the gates open, when the light is soft and the crowds are thin. Back to the hotel for breakfast, then the long drive to Jaipur, broken by Fatehpur Sikri, the perfectly preserved Mughal city, and often a stop at the Chand Baori stepwell. It is the biggest driving day of the trip, which is exactly why the Taj is seen at its best first. The reasoning is in our piece on [the best time to visit the Taj Mahal](journal/best-time-to-visit-taj-mahal.html)."],
+      ["h2", "Day 5 — Jaipur"],
+      ["p", "The Pink City. Amber Fort in the morning, reached up the ramp or by jeep, then the City Palace, the Jantar Mantar observatory and a photo stop at the Hawa Mahal. The afternoon is for the bazaars: block-printed textiles, gemstones and blue pottery. Jaipur is the city most people wish they had given an extra day."],
+      ["h2", "Day 6 — Jaipur to Delhi, departure"],
+      ["p", "Jaipur to Delhi is about five to six hours, so the last day is timed around your flight. If you are leaving late there is room for one more stop on the way; if you are leaving early, we start early. Your chauffeur drops you at the airport."],
+      ["h2", "Making it five days, or more"],
+      ["p", "To do it in five, the arrival day and the Delhi sightseeing merge into one. To make it longer and better, add two or three days at the end: Ranthambore for tigers, Udaipur for its lakes, or Varanasi for the Ganges. We cover the maths in [how many days the Golden Triangle actually needs](journal/golden-triangle-how-many-days.html)."],
+      ["tours", ["6-days-golden-triangle-heritage-tour", "5-days-golden-triangle-discovery-tour", "7-days-golden-triangle-with-ranthambore"]],
+      ["faq", [
+        ["Is six days enough for the Golden Triangle?", "Yes, and it is the length we recommend most. Six days gives each of Delhi, Agra and Jaipur a full day rather than losing them to the drives in between."],
+        ["What is the best order for the Golden Triangle?", "Delhi, then Agra, then Jaipur, returning to Delhi. It keeps every drive to around four to five hours and puts Fatehpur Sikri on the road between Agra and Jaipur."],
+        ["Can the itinerary be customised?", "Yes. Dates, the number of days, hotel category and which sights to keep or drop are all adjustable. Every tour we run is private, so the plan is yours."],
+        ["When is the best time to do this trip?", "October to March, when the weather is comfortable for sightseeing. April to June is hot, which makes the sunrise start at the Taj essential rather than optional."],
+        ["Is this a private tour or a group tour?", "Private. The car carries your party and nobody else, and the departure times are yours to set."]
+      ]]
+    ]
+  },
+  {
+    slug: "golden-triangle-tour-cost",
+    title: "How much does a Golden Triangle tour cost? A 2026 price guide",
+    date: "2026-11-24", readMins: 8, img: "privateCar",
+    excerpt: "What a private Delhi, Agra and Jaipur tour actually costs in 2026: budget, mid-range and premium, what is included, and why the price per person falls as the group grows.",
+    keywords: "golden triangle tour cost, golden triangle tour price, golden triangle tour package price, how much does golden triangle tour cost, india golden triangle budget",
+    body: [
+      ["p", "The honest answer is that a Golden Triangle tour can cost anywhere from a few hundred to several thousand dollars, because the same Delhi, Agra and Jaipur route is sold at every level from a shared coach to a five-star private journey. What follows is what our own private tours cost, what sits inside the price, and the handful of things that move it up or down."],
+      ["h2", "What drives the price"],
+      ["ul", [
+        "Length: three days is the cheapest version; five to seven days costs more but is the trip most people actually want",
+        "Hotels: the single biggest variable, from clean three-star to heritage palaces",
+        "Group size: the car is priced per vehicle, so the cost per person drops sharply with three or four travellers",
+        "Season: October to March is peak; the summer and monsoon months are quieter and cheaper",
+        "Private or shared: a private car with your own guide costs more than a seat on a group coach, and is a different experience"
+      ]],
+      ["h2", "Our private tour prices"],
+      ["p", "These are starting prices per person, for a private air-conditioned car, chauffeur, licensed guides and monument tickets:"],
+      ["ul", [
+        "3-day Golden Triangle: from ₹32,500 per person",
+        "4-day Golden Triangle: from ₹41,900 per person",
+        "5-day Golden Triangle: from ₹52,400 per person",
+        "6-day Golden Triangle: from ₹64,800 per person",
+        "7-day Golden Triangle with Ranthambore: from ₹86,500 per person"
+      ]],
+      ["p", "As a rough guide for visitors thinking in other currencies, that is about US$390 to US$1,050 depending on length, though the rupee rate moves and we quote a fixed figure before you book. The per-person prices above assume two travellers sharing a car; with three or four, they come down."],
+      ["h2", "What is included"],
+      ["ul", [
+        "Private AC car and chauffeur for the whole trip",
+        "English-speaking licensed guides in each city",
+        "Hotels with breakfast, at the category you choose",
+        "Monument entry tickets",
+        "Tolls, parking, driver allowance and taxes"
+      ]],
+      ["h2", "What is usually extra"],
+      ["ul", [
+        "International and domestic flights",
+        "Lunches and dinners, beyond hotel breakfast",
+        "Camera fees, tips and personal spending",
+        "Optional extras such as a sunrise Taj visit or a tiger safari"
+      ]],
+      ["tip", "We never ask for the full cost of a long tour up front. Multi-day tours take a deposit at confirmation and the balance at or before the start, and the split is put in writing before you pay anything."],
+      ["h2", "Is it cheaper to travel in a group?"],
+      ["p", "Per person, yes. Because the car is the main cost and it is priced per vehicle rather than per seat, a family or group of four pays noticeably less each than a couple. A solo traveller pays the most per head, since the whole car is theirs. This is the opposite of how a coach tour prices, and it is why private touring suits families and small groups so well."],
+      ["tours", ["3-days-golden-triangle-private-tour", "5-days-golden-triangle-discovery-tour", "6-days-golden-triangle-heritage-tour"]],
+      ["faq", [
+        ["How much does a 6-day Golden Triangle tour cost?", "Our private 6-day Golden Triangle starts from ₹64,800 per person, including the car, chauffeur, licensed guides, hotels with breakfast and monument tickets."],
+        ["Is the price per person or per group?", "Per person, based on two people sharing a private car. With three or four travellers the price per person falls, because the car is charged per vehicle."],
+        ["What is not included in the tour price?", "Flights, lunches and dinners, camera fees, tips and personal spending. Anything extra is listed in your quote before you book."],
+        ["Can I get a cheaper Golden Triangle tour?", "Yes, by choosing a shorter route or a lower hotel category, or by travelling in the quieter summer months. We will build the trip to a budget if you tell us one."],
+        ["Do you take payment in foreign currency?", "We quote in rupees and can give the equivalent in your currency. International guests can pay by SWIFT transfer or card; the exact figure is fixed before you pay."]
+      ]]
+    ]
+  },
+  {
+    slug: "is-the-golden-triangle-safe",
+    title: "Is the Golden Triangle safe? Honest advice for first-time and solo travellers",
+    date: "2026-11-23", readMins: 7, img: "indiaGate",
+    excerpt: "A straight answer on safety in Delhi, Agra and Jaipur: traffic, touts, food and water, and specific advice for women and solo travellers.",
+    keywords: "is golden triangle safe, is india safe for tourists, solo female travel india, is agra safe, delhi safety for tourists",
+    body: [
+      ["p", "Yes, the Golden Triangle is safe for tourists, including first-timers and solo travellers, with the ordinary big-city caution you would use anywhere. Millions of visitors do the Delhi, Agra and Jaipur route every year without trouble. The risks that are real here are rarely about serious crime; they are about traffic, touts and the occasional upset stomach. Here is the honest version."],
+      ["h2", "General safety"],
+      ["p", "Violent crime against tourists is uncommon on this route. The everyday care you would take in any large city covers most of it: keep valuables close in crowded markets like Chandni Chowk, use a hotel safe for your passport, and do not flash cash. Travelling with a private driver and a guide removes most of the friction, because you are not working out transport or directions in an unfamiliar place."],
+      ["h2", "Advice for women and solo travellers"],
+      ["p", "Women do travel the Golden Triangle solo, and most report it going well, but a few habits help. Dress modestly, covering shoulders and knees, especially at religious sites. Avoid walking alone late at night, and prefer a pre-arranged car over hailing one in the street. A private tour is popular with solo female travellers for exactly this reason: the same vetted driver and guide stay with you throughout, rather than a different stranger each day."],
+      ["h2", "Food and water"],
+      ["p", "The most likely thing to disrupt a trip is not crime but a stomach upset. Drink only bottled or filtered water, including for brushing teeth, and be a little careful with ice, raw salads and food that has been sitting out. Street food is one of the joys of India; eat it where it is busy and freshly cooked, and your guide will point you to places that are clean as well as good."],
+      ["h2", "Traffic"],
+      ["p", "Indian roads are the genuine hazard, far more than crime. Crossing a busy street takes nerve, and the driving looks chaotic to new arrivals. This is another quiet argument for a private car with an experienced chauffeur rather than self-driving or unbooked taxis."],
+      ["h2", "Touts and scams"],
+      ["p", "The commonest problem in Agra and Jaipur is not danger but hassle: people outside monuments selling fake tickets, drivers pushing commission shops, guides who are not licensed. We wrote two detailed pieces on this, [the things that go wrong on India tours](journal/india-tour-scams-to-avoid.html) and [a Taj Mahal guide to avoiding touts](journal/taj-mahal-guide-and-avoiding-touts.html). Booking a reputable private operator removes almost all of it, because the driver and guide are ours and take no cut from any shop."],
+      ["tours", ["3-days-golden-triangle-private-tour", "taj-mahal-day-tour-from-delhi", "6-days-golden-triangle-heritage-tour"]],
+      ["faq", [
+        ["Is India safe for tourists?", "Yes, with ordinary big-city caution. Serious crime against tourists is uncommon on the Golden Triangle; the real risks are traffic, touts and an upset stomach."],
+        ["Is the Golden Triangle safe for solo female travellers?", "Yes, and many do it. Dressing modestly, avoiding walking alone late at night and using a pre-arranged private car rather than street taxis all help."],
+        ["Is it safe to eat street food in India?", "It can be, if you choose stalls that are busy and cooking fresh. Drink only bottled or filtered water, and be careful with ice and raw salads."],
+        ["Is Agra safe to visit?", "Yes. The main nuisance in Agra is touts around the Taj Mahal selling fake tickets or pushing shops, not danger. A licensed guide removes it."],
+        ["Do I need travel insurance for the Golden Triangle?", "It is strongly recommended, as for any international trip, to cover medical costs and cancellations. It is sensible planning rather than a safety issue."]
+      ]]
+    ]
+  },
   {
     slug: "taj-mahal-ticket-price-and-timings",
     title: "Taj Mahal ticket price and timings: the complete guide for 2026",
