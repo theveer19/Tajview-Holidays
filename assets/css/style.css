@@ -2237,3 +2237,29 @@ a.tour-card__media:focus-visible .tour-card__view { opacity: 1; transform: trans
 .seo-grid p { font-size: var(--fs-sm); color: var(--ink-soft); margin: 0; line-height: 1.7; }
 .seo-copy a:not(.btn) { color: var(--lapis-700, #332E8A); text-decoration: underline; text-decoration-color: rgba(200, 148, 52, .7); text-underline-offset: 3px; }
 .seo-links { margin: 1.8rem auto 0; max-width: 900px; text-align: center; font-size: var(--fs-sm); line-height: 2; color: var(--ink-soft); }
+
+
+/* ===== OneT Digital Solutions — footer credit wordmark ===== */
+.onet-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  color: var(--ink-soft);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color .15s ease;
+}
+.onet-credit:hover { color: var(--gold-text); }
+.onet-badge {
+  font-family: "Karla", sans-serif;
+  font-weight: 800;
+  font-size: .95em;
+  letter-spacing: .02em;
+  color: var(--lapis-900);
+  border: 1px solid var(--gold-brand);
+  border-radius: 5px;
+  padding: .14em .42em;
+  line-height: 1;
+}
+.onet-badge b { color: var(--gold-brand); font-weight: 800; }
+.onet-credit:hover .onet-badge { border-color: var(--gold-text); }
