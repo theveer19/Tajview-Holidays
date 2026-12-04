@@ -50,7 +50,7 @@ const store = {
   get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } }
 };
-let currentCurrency = store.get("tv_currency") || "INR";
+let currentCurrency = store.get("tv_currency") || "USD";
 let fxRates = FX_FALLBACK;
 try { const c = JSON.parse(store.get("tv_fx") || "null"); if (c && c.rates) fxRates = Object.assign({}, FX_FALLBACK, c.rates); } catch (e) {}
 
@@ -749,7 +749,7 @@ function tourDetailHTML(tour) {
         <div class="booking-actions">
           <a class="btn btn--rose btn--block" href="${book}" target="_blank" rel="noopener">Book on WhatsApp</a>
           <a class="btn btn--outline btn--block" href="contact.html?tour=${tour.slug}">Request a quotation</a>
-          <a class="btn btn--outline btn--block" data-site-phone href="#"></a>
+          <a class="btn btn--outline btn--block" data-site-email href="#"></a>
         </div>
         <p class="form-note">Prices move with the season and your hotel choice. We confirm a fixed figure before you pay anything.</p>
       </aside>

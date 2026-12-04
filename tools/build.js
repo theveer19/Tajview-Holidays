@@ -165,7 +165,7 @@ const PAGES = {
   },
   "contact.html": {
     title: "Contact Tajview Holidays | Tour Operator & Travel Agent in Agra",
-    desc: "Contact Tajview Holidays, Agra, for private Taj Mahal, Golden Triangle and Rajasthan tours. WhatsApp +91 84395 55163 or email tajviewholidays@gmail.com.",
+    desc: "Contact Tajview Holidays, Agra, for private Taj Mahal, Golden Triangle and Rajasthan tours. Message us on WhatsApp or email info@tajviewholidays.com.",
     keys: "travel agent in agra, tour operator agra contact, taj mahal tour booking, agra travel agency"
   },
   "about.html": {
@@ -187,8 +187,8 @@ const PAGES = {
 
 /* Search titles and keywords for the tours people search for most */
 const TOUR_SEO = {
-  "taj-mahal-day-tour-from-delhi": ["Same Day Agra Tour by Car from Delhi | Taj Mahal Day Tour",
-    "same day agra tour by car, taj mahal day tour from delhi by car, taj mahal tour from delhi, agra day trip from delhi, delhi to agra tour by car"],
+  "taj-mahal-day-tour-from-delhi": ["Taj Mahal Day Tour from Delhi by Car | Private with Guide",
+    "taj mahal day tour from delhi by car, taj mahal tour from delhi, private taj mahal day tour, taj mahal from delhi in one day, delhi to agra tour by car"],
   "taj-mahal-sunrise-tour-from-delhi": ["Taj Mahal Sunrise Tour from Delhi by Car | Same Day",
     "taj mahal sunrise tour, taj mahal sunrise tour from delhi, sunrise taj mahal tour by car, same day taj mahal sunrise tour"],
   "taj-mahal-tour-by-gatimaan-express": ["Taj Mahal Tour by Gatimaan Express Train from Delhi",
@@ -226,7 +226,11 @@ const POST_SEO = {
   "what-to-eat-in-agra": "What to Eat in Agra: Petha, Bedai, Dalmoth & Mughlai Food",
   "taj-mahal-guide-and-avoiding-touts": "Taj Mahal Guide in Agra: Hire a Licensed Guide, Avoid Touts",
   "ranthambore-safari-guide": "Ranthambore Safari Guide: Zones, Jeep vs Canter, Booking",
-  "agra-beyond-the-taj-mahal": "Agra Beyond the Taj Mahal: 5 Places Most Visitors Skip"
+  "agra-beyond-the-taj-mahal": "Agra Beyond the Taj Mahal: 5 Places Most Visitors Skip",
+  "which-taj-mahal-tour-to-choose": "Which Taj Mahal Tour Is Best? Sunrise vs Same-Day vs Train",
+  "delhi-to-agra-car-train-or-bus": "Delhi to Agra: Car vs Gatimaan Train vs Bus (2026)",
+  "family-golden-triangle-trip-example": "A Family Golden Triangle Trip: How We Plan It",
+  "rajasthan-honeymoon-trip-example": "A Rajasthan Honeymoon: A Sample 8-Day Private Trip"
 };
 
 /* ------------------------------------------------------------ JSON-LD -- */
@@ -239,15 +243,18 @@ const agency = () => ({
   logo: abs("assets/img/logo.png"),
   image: abs("assets/img/photos/taj-pool-1600.webp"),
   description: "Private Taj Mahal, Agra, Golden Triangle, Rajasthan and wildlife tours run from Agra since 2000.",
-  telephone: SITE.phoneRaw,
   email: SITE.email,
+  sameAs: [
+    "https://www.viator.com/tours/New-Delhi/Private-Taj-Mahal-and-Agra-Day-Tour-from-Delhi-with-5-Star-Lunch/d804-5680550P6",
+    "https://www.viator.com/tours/New-Delhi/Private-Taj-Mahal-Day-Tour-from-Delhi-by-Superfast-Train/d804-5680550P5"
+  ],
   foundingDate: String(SITE.since),
   priceRange: "₹₹",
   address: { "@type": "PostalAddress", addressLocality: "Agra", addressRegion: "Uttar Pradesh", addressCountry: "IN" },
   areaServed: ["Agra", "Delhi", "Jaipur", "Rajasthan", "Uttar Pradesh", "India"],
   openingHoursSpecification: { "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
-  contactPoint: { "@type": "ContactPoint", telephone: SITE.phoneRaw, contactType: "customer service",
+  contactPoint: { "@type": "ContactPoint", contactType: "customer service",
     availableLanguage: ["English", "Hindi"], areaServed: "IN" },
   knowsAbout: ["Taj Mahal tours", "Same day Agra tours", "Golden Triangle tours", "Rajasthan tours", "Wildlife safaris in India"]
 });
@@ -427,7 +434,7 @@ for (const t of TOURS) {
            (tt.length <= 36 ? `${tt} | Price & Itinerary | Tajview` : tt.length <= 42 ? `${tt} | Tajview Holidays`
             : tt.length <= 52 ? `${tt} | Tajview` : tt),
     ogTitle: tt,
-    desc: clip(`${t.summary} ${t.durationLabel}, private, from ${inr(t.price)} per person.`, 160),
+    desc: clip(`${t.durationLabel} private tour from ${inr(t.price)} per person. ${t.summary}`, 160),
     keys: (TOUR_SEO[t.slug] || [])[1] || [...new Set([t.title.toLowerCase(), t.catLabel.toLowerCase(),
            ...t.route.toLowerCase().split(" · ").slice(0, 3).map(r => r.replace(/'s$/, "") + " tour")])].join(", "),
     url: abs(url),

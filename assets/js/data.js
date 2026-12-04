@@ -565,6 +565,142 @@ const FLEET = [
 /* ---------------------------------------------------------------- blog -- */
 const BLOG_POSTS = [
   {
+    slug: "which-taj-mahal-tour-to-choose",
+    title: "Which Taj Mahal tour is best? Sunrise vs same-day vs train vs overnight",
+    date: "2026-12-04", readMins: 7, img: "tajSunrise",
+    excerpt: "Four ways to see the Taj Mahal from Delhi: a same-day car tour, a sunrise visit, the Gatimaan Express train, or an overnight in Agra. How to pick the right one for your trip.",
+    keywords: "which taj mahal tour is best, taj mahal tour from delhi, same day agra tour or overnight, taj mahal sunrise vs day tour, gatimaan express or car to agra",
+    body: [
+      ["p", "Almost everyone who visits Delhi wants to see the Taj Mahal, and there are four sensible ways to do it: a same-day tour by car, a same-day tour that starts at sunrise, a day tour on the Gatimaan Express train, or an overnight stay in Agra. They cost different amounts and suit different kinds of traveller. Here is how to choose, with the full list on our [Taj Mahal tour packages](taj-mahal-tour-packages.html) page."],
+      ["h2", "The quick answer"],
+      ["ul", [
+        "Short on time and on a budget: the same-day Agra tour by car",
+        "Want the Taj at its most beautiful: the sunrise tour",
+        "Hate long car journeys: the Gatimaan Express train tour",
+        "Want a relaxed trip and the Taj twice: an overnight in Agra"
+      ]],
+      ["h2", "Taj Mahal at sunrise"],
+      ["p", "The Taj Mahal is at its best in the first hour after the gates open: soft light, thin crowds and cool air. A sunrise tour means an early start from Delhi, but it is the single best decision you can make about timing. If photographs matter to you, choose this one. The full reasoning is in our guide to [the best time to visit the Taj Mahal](journal/best-time-to-visit-taj-mahal.html)."],
+      ["h2", "Same-day Agra tour by car"],
+      ["p", "The classic day trip: leave Delhi after dawn, drive about three hours down the Yamuna Expressway, see the Taj Mahal and Agra Fort with a guide, and return the same evening. It is the most flexible and usually the best value, because the car is yours for the whole day and the plan bends around you rather than a timetable."],
+      ["h2", "By Gatimaan Express train"],
+      ["p", "If a long car journey is not for you, India's fastest train reaches Agra in about 100 minutes. You still get a private car, guide and driver for the sightseeing in Agra itself; only the Delhi to Agra legs are by train. It is calm, quick and comfortable, and a good choice in the foggy winter weeks when the expressway can slow down."],
+      ["h2", "An overnight in Agra"],
+      ["p", "Two days removes all the rush. You reach Agra in the afternoon, see Agra Fort and sunset at Mehtab Bagh, sleep in Agra, and visit the Taj Mahal at sunrise the next morning with no early drive from Delhi. It is the most relaxed option and the one most couples prefer."],
+      ["h2", "So which one?"],
+      ["p", "For most first-time visitors with a single free day, the sunrise car tour is the sweet spot of price, flexibility and that first-light view. If you have a spare evening, the overnight is worth it. Whichever you lean towards, tell us your dates and we will confirm a fixed price before you book."],
+      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "taj-mahal-day-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express", "2-days-taj-mahal-overnight-tour"]],
+      ["faq", [
+        ["Is the sunrise Taj Mahal tour worth the early start?", "For most people, yes. The light is softer, the crowds are thinner and the air is cooler. If photographs or a calm first impression matter to you, the sunrise tour is the one to pick."],
+        ["Is it better to go to Agra by car or by Gatimaan Express train?", "Car is more flexible and usually better value; the train is faster and calmer and avoids a long road journey. In the foggy winter weeks the train is often the safer bet for timing."],
+        ["Should I do a same-day Taj Mahal tour or stay overnight in Agra?", "A same day tour is enough to see the Taj Mahal and Agra Fort well. An overnight removes the rush and lets you see the Taj at sunrise without the early drive from Delhi, which suits couples and slower travellers."],
+        ["Is the Taj Mahal closed on any day?", "Yes, every Friday. We plan around it and will warn you before you book if your dates fall on a Friday."],
+        ["Are all these tours private?", "Yes. Every tour is private: your own car, driver and licensed guide, with departure times you choose."]
+      ]]
+    ]
+  },
+  {
+    slug: "delhi-to-agra-car-train-or-bus",
+    title: "Delhi to Agra: car vs Gatimaan Express train vs bus",
+    date: "2026-12-03", readMins: 7, img: "privateCar",
+    excerpt: "The three realistic ways to get from Delhi to Agra for a Taj Mahal trip: private car, the Gatimaan Express train, and the bus. Journey time, cost, comfort and which to choose.",
+    keywords: "delhi to agra, delhi to agra by car, delhi to agra train, gatimaan express, delhi to agra distance, how to get from delhi to agra",
+    body: [
+      ["p", "Agra is about 230 km from Delhi, and for a Taj Mahal trip there are three realistic ways to cover it: a private car on the Yamuna Expressway, the Gatimaan Express train, or a bus. This is an honest comparison of time, cost and comfort, and which one fits which kind of traveller."],
+      ["h2", "By private car"],
+      ["p", "About three hours each way on the Yamuna Expressway, door to door from any Delhi address. A private car is the most flexible option: you leave when you like, stop when you like, and the same driver waits for you in Agra. For a one-day Taj trip it is usually the best balance of cost, comfort and control. The route and timing are covered in our piece on [Delhi to Agra by car](journal/delhi-to-agra-by-car.html)."],
+      ["h2", "By Gatimaan Express train"],
+      ["p", "India's fastest train covers Delhi to Agra in about 100 minutes. It is comfortable, air-conditioned and avoids the road entirely, which makes it ideal in the winter fog season or for anyone who dislikes long car journeys. The trade-off is a fixed timetable and limited seats, so it needs booking ahead. Our [Gatimaan Express day-trip guide](journal/gatimaan-express-delhi-to-agra.html) has the timings."],
+      ["h2", "By bus"],
+      ["p", "Buses run from Delhi to Agra and are the cheapest option, from state-run coaches to private Volvo services. They take longer, around four to five hours with stops, and tie you to a station at each end. For a sightseeing trip to the Taj Mahal they are rarely the right choice, because you still have to arrange transport and a guide in Agra itself. The bus makes sense mainly for budget backpackers travelling independently."],
+      ["h2", "Which should you choose?"],
+      ["ul", [
+        "Best overall for a Taj trip: private car, door to door and flexible",
+        "Fastest and calmest: Gatimaan Express, especially in winter fog",
+        "Cheapest: bus, but slow and least convenient for sightseeing"
+      ]],
+      ["p", "On our tours the car and train options both include a private guide and car for the sightseeing in Agra; only the way you travel between the cities changes. Tell us which you prefer and we will build the day around it."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express", "taj-mahal-luxury-car-tour-from-delhi"]],
+      ["faq", [
+        ["How long does it take to get from Delhi to Agra?", "About three hours by car on the Yamuna Expressway, around 100 minutes on the Gatimaan Express train, and four to five hours by bus."],
+        ["What is the best way to travel from Delhi to Agra?", "A private car for flexibility and value, or the Gatimaan Express if you prefer to avoid the road. Both can be combined with a private guide and car in Agra."],
+        ["How far is Agra from Delhi?", "About 230 km by road via the Yamuna Expressway."],
+        ["Is the Gatimaan Express better than driving?", "It is faster and calmer and avoids traffic and fog, but it runs on a fixed timetable and needs booking ahead. Driving is more flexible and lets you set your own times."],
+        ["Can you arrange the Delhi to Agra transport for me?", "Yes. We handle the car or train plus the guide and sightseeing in Agra, as one private tour with a fixed price."]
+      ]]
+    ]
+  },
+  {
+    slug: "family-golden-triangle-trip-example",
+    title: "A family Golden Triangle trip: how we plan a relaxed 5 days with kids",
+    date: "2026-12-02", readMins: 6, img: "amber",
+    excerpt: "A sample 5-day Golden Triangle built the way we plan family trips: shorter drives, hands-on stops, and time to rest. An example of how we tailor a private tour for travellers with children.",
+    keywords: "golden triangle with kids, family tour india, golden triangle family itinerary, india tour with children, family friendly golden triangle",
+    body: [
+      ["p", "This is a sample trip rather than a specific booking: it shows how we plan a Golden Triangle for a family with children, so you can see the way we tailor a private tour. The brief is a common one: parents with two kids, roughly ten days in India, who want the headline sights without exhausting drives or a rigid schedule. Here is how we would shape five of those days across Delhi, Agra and Jaipur. The bookable versions are on our [Golden Triangle tour packages](golden-triangle-tour-packages.html) page."],
+      ["h2", "The planning brief"],
+      ["ul", [
+        "Family of four, including children",
+        "Wants the Taj Mahal, a fort and some hands-on fun, not a monument marathon",
+        "Shorter driving days and a relaxed pace",
+        "Flexible timings so nap times and meltdowns do not derail the day"
+      ]],
+      ["h2", "Day 1 — Delhi, gently"],
+      ["p", "A light first day to settle in: Humayun's Tomb with space to run, a cycle-rickshaw ride through Old Delhi, which children usually love, and an early dinner. Nothing that demands patience before the body clock has adjusted."],
+      ["h2", "Day 2 — Delhi to Agra"],
+      ["p", "A mid-morning start so no one is woken at dawn, three hours on the expressway with a planned snack stop, and the afternoon at Agra Fort, which is full of gates, courtyards and ramparts to explore. The Taj is kept for the next morning."],
+      ["h2", "Day 3 — Taj Mahal, then Jaipur"],
+      ["p", "The Taj Mahal early, before the heat and the crowds, then the drive to Jaipur broken at Fatehpur Sikri and often the Chand Baori stepwell, which looks like something from a film. Snacks and stories keep the longest drive of the trip bearable."],
+      ["h2", "Day 4 — Jaipur for families"],
+      ["p", "Amber Fort in the morning, then the lighter side of Jaipur: the Jantar Mantar, which is really a giant playground of instruments, a puppet show, and the bazaars for block-printed textiles and toys. We build in an afternoon rest at the hotel pool."],
+      ["h2", "Day 5 — back to Delhi"],
+      ["p", "An easy final morning and the drive back to Delhi, timed around the onward flight. The point of planning it this way is simple: fewer things, more time for each, and a schedule that bends around the children rather than the other way round."],
+      ["p", "Every trip we run is private, so a plan like this is a starting point, not a fixed package. Send us your dates and your children's ages and we will shape it around your family."],
+      ["tours", ["3-days-golden-triangle-private-tour", "5-days-golden-triangle-discovery-tour", "6-days-golden-triangle-heritage-tour"]],
+      ["faq", [
+        ["Is the Golden Triangle good for families with children?", "Yes, with the pace adjusted. Shorter drives, hands-on stops like the rickshaw ride and stepwells, and flexible timings make it enjoyable rather than exhausting for kids."],
+        ["How many days do families need for the Golden Triangle?", "Five days at a relaxed pace works well, giving each city time without long back-to-back drives. It can be shortened to three or extended with a rest day."],
+        ["Are your family tours private?", "Yes. The car and guide are yours alone, so the plan flexes around nap times, meals and energy levels on the day."],
+        ["Can you provide car seats for young children?", "We can arrange child seats on request; please tell us the children's ages when you enquire so we fit the right car and seats."],
+        ["Is this a fixed package?", "No. It is a sample of how we plan a family trip. Every tour is built around your dates, your pace and what your children will enjoy."]
+      ]]
+    ]
+  },
+  {
+    slug: "rajasthan-honeymoon-trip-example",
+    title: "A Rajasthan honeymoon: a sample 8-day private trip",
+    date: "2026-12-01", readMins: 6, img: "udaipurLake",
+    excerpt: "A sample 8-day Rajasthan honeymoon, planned the way we tailor private trips for couples: palaces, lakes and desert, with quiet, romantic touches along the way.",
+    keywords: "rajasthan honeymoon, rajasthan honeymoon tour, honeymoon in india, udaipur honeymoon, rajasthan couple trip itinerary",
+    body: [
+      ["p", "This is a sample honeymoon rather than a specific booking: it shows how we plan a private Rajasthan trip for a couple. The brief we hear most often is palaces and lakes, a little desert, good hotels and an unhurried pace with room for the two of you. Here is an eight-day shape across the Golden Triangle and into Rajasthan. The bookable routes are on our [Rajasthan tour packages](rajasthan-tour-packages.html) page."],
+      ["h2", "The planning brief"],
+      ["ul", [
+        "A couple, around eight to ten days",
+        "Wants romance and scenery over a packed sightseeing list",
+        "Heritage and palace hotels where it counts",
+        "An unhurried pace with free evenings"
+      ]],
+      ["h2", "Days 1 to 3 — Delhi, Agra and the Taj"],
+      ["p", "A gentle start in Delhi, then Agra with the Taj Mahal at sunrise, which is as romantic a start to a honeymoon as India offers. We keep the drives reasonable and the mornings early only where the reward is worth it."],
+      ["h2", "Days 4 to 5 — Jaipur"],
+      ["p", "The Pink City: Amber Fort, the City Palace and the bazaars, but with time left for a quiet dinner and a slow morning. A heritage hotel here sets the tone for the Rajasthan leg."],
+      ["h2", "Days 6 to 7 — Udaipur"],
+      ["p", "The most romantic city in India, built around its lakes. A boat on Lake Pichola at golden hour, the City Palace, and little to do in the evenings except enjoy the view. This is the heart of the trip, and where we spend the best of the budget on the hotel."],
+      ["h2", "Day 8 — onward"],
+      ["p", "A relaxed final morning in Udaipur before an onward flight, or the start of an extension to Jodhpur or Jaisalmer for couples who want the desert too."],
+      ["p", "As with every trip we run, this is private and fully tailored. Tell us your dates and the kind of honeymoon you have in mind and we will build it around the two of you, with a fixed price agreed before you book."],
+      ["tours", ["8-days-golden-triangle-with-udaipur", "13-days-classic-rajasthan-cultural-tour", "12-days-rajasthan-heritage-wildlife-tour"]],
+      ["faq", [
+        ["Where should we go for a honeymoon in Rajasthan?", "Udaipur is the classic choice for its lakes and palace hotels, usually paired with Jaipur and the Taj Mahal, and extended to Jodhpur or Jaisalmer if you want the desert."],
+        ["How many days do you need for a Rajasthan honeymoon?", "Around eight to ten days covers the Golden Triangle and Udaipur comfortably. Two weeks lets you add Jodhpur and Jaisalmer without rushing."],
+        ["Is this a fixed honeymoon package?", "No. It is a sample of how we plan a couple's trip. Every tour is private and built around your dates, pace and the hotels you want."],
+        ["Can you book heritage and palace hotels?", "Yes. We arrange hotels at the category you choose, including heritage and palace properties, and can add romantic touches on request."],
+        ["When is the best time for a Rajasthan honeymoon?", "October to March for comfortable weather. Udaipur is lovely in the cooler months, and the desert cities are far more pleasant outside the summer heat."]
+      ]]
+    ]
+  },
+  {
     slug: "golden-triangle-6-day-itinerary",
     title: "A 6-day Golden Triangle itinerary: Delhi, Agra and Jaipur day by day",
     date: "2026-11-25", readMins: 9, img: "amber",

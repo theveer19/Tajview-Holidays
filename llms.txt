@@ -1,0 +1,24 @@
+# Tajview Holidays
+
+> Agra-based tour operator (since 2000) offering same-day Agra tours by car, Taj Mahal sunrise and Gatimaan Express tours, and Golden Triangle, Rajasthan and South India packages with licensed guides. Enquiries go through a web form that opens WhatsApp, or by email.
+
+## Main pages
+- [Home](https://tajviewholidays.com/): Agra tour packages and Taj Mahal tours from Delhi
+- [All tours](https://tajviewholidays.com/tours.html): Full tour list
+- [Taj Mahal tour packages](https://tajviewholidays.com/taj-mahal-tour-packages.html)
+- [Golden Triangle tour packages](https://tajviewholidays.com/golden-triangle-tour-packages.html)
+- [Same-day tour packages](https://tajviewholidays.com/same-day-tour-packages.html)
+- [Rajasthan tour packages](https://tajviewholidays.com/rajasthan-tour-packages.html)
+- [South India tour packages](https://tajviewholidays.com/south-india-tour-packages.html)
+- [Car rental](https://tajviewholidays.com/car-rent.html)
+
+## Guides
+- [Which Taj Mahal tour is best](https://tajviewholidays.com/journal/which-taj-mahal-tour-to-choose.html)
+- [Delhi to Agra: car vs train vs bus](https://tajviewholidays.com/journal/delhi-to-agra-car-train-or-bus.html)
+- [Taj Mahal ticket price and timings](https://tajviewholidays.com/journal/taj-mahal-ticket-price-and-timings.html)
+- [Golden Triangle tour cost](https://tajviewholidays.com/journal/golden-triangle-tour-cost.html)
+- [Is the Golden Triangle safe?](https://tajviewholidays.com/journal/is-the-golden-triangle-safe.html)
+
+## Contact
+- [Contact and enquiry form](https://tajviewholidays.com/contact.html)
+- [About](https://tajviewholidays.com/about.html)
