@@ -565,6 +565,466 @@ const FLEET = [
 /* ---------------------------------------------------------------- blog -- */
 const BLOG_POSTS = [
   {
+    slug: "taj-mahal-in-winter-fog",
+    title: "Taj Mahal in winter: fog, timings and whether sunrise is worth it",
+    date: "2026-12-06", readMins: 6, img: "tajSunrise",
+    excerpt: "Winter is the most comfortable season in Agra, but from mid-December to mid-January morning fog can hide the Taj Mahal at sunrise. Here is how to plan around it.",
+    keywords: "taj mahal winter, taj mahal fog, taj mahal in december, taj mahal january fog, taj mahal sunrise winter, best time to visit taj mahal winter",
+    body: [
+      ["p", "Winter is the most comfortable time to be in Agra, with cool days and clear afternoons. But there is one catch every traveller should plan for: from about mid-December to mid-January, fog rising off the Yamuna river can completely hide the Taj Mahal at sunrise. If a winter sunrise is the whole reason for your trip, it pays to understand this before you book. For the wider seasonal picture, see our [best time to visit the Taj Mahal](journal/best-time-to-visit-taj-mahal.html) guide."],
+      ["h2", "When is the fog worst?"],
+      ["p", "The foggy window is roughly mid-December to mid-January, and it is heaviest in the hour or two after dawn. On a bad morning you may not see the dome at all until the fog lifts, which can be anywhere from 9 am to early afternoon. By late January mornings are clearer, and by March the sunrise is reliable again."],
+      ["tip", "There is no guaranteed hour when the fog clears. If your dates fall in the peak foggy window, keep your Agra plans flexible and do not pin the whole trip on a single sunrise slot."],
+      ["h2", "Should you still go at sunrise?"],
+      ["p", "Yes, usually. Even in winter, many mornings are only lightly misty, and the Taj half-veiled in soft fog is a beautiful, quieter sight. The crowds are thinnest at opening, and the light is gentle. The risk is simply that on the foggiest mornings the view is limited. A good local guide watches the conditions and can suggest the best plan for your day."],
+      ["h2", "A sensible winter plan"],
+      ["ul", [
+        "Arrive at opening for the thin crowds, accepting that the view may be misty",
+        "Keep the late morning free so you can return if the fog is thick at dawn",
+        "See Agra Fort and other sights after the Taj, once the day warms up",
+        "Dress in layers and wear thick socks — the marble is freezing underfoot in the early morning"
+      ]],
+      ["p", "One safety point that matters in winter: never drive between Delhi and Agra after dark in the foggy season. Visibility on the expressway can drop to almost nothing. Our tours are timed to avoid night driving in winter — see the [same day Agra tour](journal/same-day-agra-tour-from-delhi.html) or the [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html)."],
+      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "taj-mahal-day-tour-from-delhi", "2-days-taj-mahal-overnight-tour"]],
+      ["faq", [
+        ["Does fog hide the Taj Mahal in winter?", "It can. From mid-December to mid-January, dense morning fog sometimes obscures the Taj at sunrise. It usually clears later in the day, though there is no fixed time."],
+        ["Is it still worth visiting the Taj Mahal in December or January?", "Yes. The weather is comfortable, crowds at opening are thin, and many mornings are only lightly misty. Just keep your plans flexible around the sunrise."],
+        ["What should I wear to the Taj Mahal in winter?", "Warm layers and thick socks. The marble platform is very cold underfoot early in the morning, and you walk it without shoes."]
+      ]]
+    ]
+  },
+  {
+    slug: "agra-at-new-year-and-the-holidays",
+    title: "Agra at New Year and the winter holidays: crowds, timings and booking ahead",
+    date: "2026-12-05", readMins: 5, img: "taj",
+    excerpt: "Late December and early January are the busiest days of the year at the Taj Mahal. Here is what to expect over the holidays and how to plan a smooth visit.",
+    keywords: "taj mahal new year, agra new year, taj mahal christmas, taj mahal holiday crowds, taj mahal december 31, agra winter holidays",
+    body: [
+      ["p", "The stretch from Christmas to the first week of January is the busiest time of year at the Taj Mahal. Indian and international travellers arrive together, the weather is pleasant, and the monument can be very crowded. With a little planning the holidays are still a lovely time to visit — here is what to expect, with ticket details in our [Taj Mahal ticket price and timings](journal/taj-mahal-ticket-price-and-timings.html) guide."],
+      ["h2", "What the holiday crowds are like"],
+      ["p", "Expect the heaviest crowds between about 26 December and 2 January, and on weekends through January. Queues at the gates and at the main mausoleum are longest in the late morning. The monument is still closed every Friday, as always."],
+      ["h2", "How to visit smoothly over the holidays"],
+      ["ul", [
+        "Go at opening, before the coach groups arrive",
+        "Book your tickets online in advance to skip the counter queue",
+        "Use the East Gate, which is usually calmer than the West Gate",
+        "Keep in mind that mid-December to mid-January is also the foggy season — see our [Taj Mahal in winter](journal/taj-mahal-in-winter-fog.html) guide"
+      ]],
+      ["tip", "Hotels, cars and guides all get booked out over New Year. If you are travelling in this window, arrange your tour and transport well ahead rather than leaving it to the last few days."],
+      ["h2", "A good holiday plan from Delhi"],
+      ["p", "A same-day trip works well if you start early, but an overnight in Agra lets you see the Taj at sunrise and again relaxed the next morning, away from the day-trip rush. Over a long holiday weekend, a short Golden Triangle loop is a classic choice."],
+      ["tours", ["2-days-taj-mahal-overnight-tour", "taj-mahal-sunrise-tour-from-delhi", "3-days-golden-triangle-private-tour"]],
+      ["faq", [
+        ["Is the Taj Mahal crowded at New Year?", "Yes. Late December to the first week of January is the busiest time of year. Go at opening and book tickets online to avoid the worst of the queues."],
+        ["Is the Taj Mahal open on 25 December and 1 January?", "Yes, it is open on those dates. It is only closed on Fridays, every week of the year."],
+        ["Should I book a tour in advance for the holidays?", "Yes. Cars, guides and hotels fill up over the New Year period, so arrange everything well ahead."]
+      ]]
+    ]
+  },
+  {
+    slug: "taj-mahal-sunrise-vs-sunset",
+    title: "Taj Mahal sunrise vs sunset: which is better?",
+    date: "2026-12-03", readMins: 5, img: "tajPool",
+    excerpt: "Sunrise or sunset at the Taj Mahal? Both are beautiful. Here is how they really compare on crowds, light and heat, and which to choose for your trip.",
+    keywords: "taj mahal sunrise vs sunset, best time of day to visit taj mahal, taj mahal sunrise, taj mahal sunset, taj mahal morning or evening",
+    body: [
+      ["p", "People often ask whether the Taj Mahal is better at sunrise or sunset. Both are lovely, and both beat the harsh midday light. The right answer depends on crowds, heat and how your day is arranged. Here is the honest comparison, and if you want the sunrise handled for you, see our [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html)."],
+      ["h2", "Sunrise"],
+      ["ul", [
+        "Thinnest crowds of the day — the gates are quietest right at opening",
+        "Soft, cool light and comfortable temperatures, even in summer",
+        "The marble often glows pink and gold as the sun comes up",
+        "The catch: an early start, and in winter fog can limit the view"
+      ]],
+      ["h2", "Sunset"],
+      ["ul", [
+        "Easier if you are not a morning person",
+        "Warm golden light on the marble in the last hour",
+        "Busier than sunrise, as day-trippers and groups are still around",
+        "The complex closes about 30 minutes before sunset, so you have less time inside"
+      ]],
+      ["h2", "So which should you pick?"],
+      ["p", "For most people, sunrise wins — fewer crowds, cooler air and the best light, as long as you can face the early start. Choose sunset if mornings are impossible, or if you are staying overnight in Agra and want a relaxed evening. Staying over lets you do both: sunset one evening, sunrise the next."],
+      ["tip", "Whichever you choose, a licensed guide gets you to the best viewpoints at the right moment and through the queues quickly. All our Taj tours include one."],
+      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "2-days-taj-mahal-overnight-tour", "taj-mahal-day-tour-from-delhi"]],
+      ["faq", [
+        ["Is sunrise or sunset better at the Taj Mahal?", "Sunrise for most people — fewer crowds, cooler air and the best light. Choose sunset if you cannot manage an early start."],
+        ["Can you see both sunrise and sunset at the Taj Mahal?", "Yes, if you stay overnight in Agra. A same-day trip from Delhi usually fits only one."],
+        ["What time is sunrise at the Taj Mahal?", "The complex opens about 30 minutes before sunrise, which is roughly 6 to 6:45 am depending on the season."]
+      ]]
+    ]
+  },
+  {
+    slug: "taj-mahal-itinerary-from-delhi",
+    title: "Taj Mahal itinerary from Delhi: how to plan the perfect visit",
+    date: "2026-12-01", readMins: 7, img: "tajGarden",
+    excerpt: "A clear, practical plan for seeing the Taj Mahal from Delhi — how long you need, what to see in Agra, and how to fit it into one day or two.",
+    keywords: "taj mahal itinerary, taj mahal itinerary from delhi, taj mahal trip plan, agra itinerary, how to plan taj mahal visit",
+    body: [
+      ["p", "If you are based in Delhi and want to see the Taj Mahal, the planning comes down to a few simple choices: one day or two, car or train, and what else to see in Agra. Here is a clear plan for each, with prices in our [Taj Mahal tour cost](journal/taj-mahal-tour-cost-from-delhi.html) guide and options on our [Taj Mahal tour packages](taj-mahal-tour-packages.html) page."],
+      ["h2", "How long do you need?"],
+      ["p", "The Taj Mahal itself deserves two to three hours. Add Agra Fort and the drive, and a day trip from Delhi runs about twelve hours door to door. That is enough to see the highlights well. If you want a relaxed pace, the Baby Taj, or a second morning at the Taj, stay overnight."],
+      ["h2", "The one-day plan"],
+      ["ol", [
+        "Early pickup in Delhi and drive down the Yamuna Expressway, about 3 to 3.5 hours",
+        "Meet your guide in Agra and see the Taj Mahal",
+        "Lunch, then Agra Fort",
+        "The Baby Taj or a marble-inlay workshop if time allows",
+        "Drive back to Delhi by evening"
+      ]],
+      ["p", "For the earlier, quieter version of this, start before dawn — see our [same day Agra tour from Delhi](journal/same-day-agra-tour-from-delhi.html) guide."],
+      ["h2", "The two-day plan"],
+      ["p", "An overnight in Agra lets you see the Taj at sunset, sleep over, and return at sunrise the next morning when it is quietest — then add Fatehpur Sikri on the way back. It is the most relaxed way to do it and avoids a long day of driving."],
+      ["tip", "Whichever you choose, avoid driving the Delhi to Agra road after dark in winter, when fog can make it dangerous. Plan to be back before nightfall."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "2-days-taj-mahal-overnight-tour"]],
+      ["faq", [
+        ["How many days do you need for the Taj Mahal?", "One full day from Delhi is enough to see the Taj Mahal and Agra Fort. Two days let you add sunrise, the Baby Taj and Fatehpur Sikri at a relaxed pace."],
+        ["How far is the Taj Mahal from Delhi?", "About 230 km, or 3 to 3.5 hours each way on the Yamuna Expressway by car."],
+        ["Can I see the Taj Mahal in one day from Delhi?", "Yes. A same-day trip by car or the Gatimaan Express train covers the Taj and Agra Fort comfortably."]
+      ]]
+    ]
+  },
+  {
+    slug: "is-one-day-enough-for-agra",
+    title: "Is one day enough for Agra? Seeing the Taj Mahal and Agra Fort in a day",
+    date: "2026-11-29", readMins: 5, img: "agraFort",
+    excerpt: "You can see the Taj Mahal and Agra Fort comfortably in a single day. Here is exactly what fits, what to skip, and when it is worth staying a second day.",
+    keywords: "is one day enough for agra, agra in one day, taj mahal and agra fort in a day, one day agra itinerary, how much time in agra",
+    body: [
+      ["p", "Short answer: yes, one day is enough to see the two great sights of Agra — the Taj Mahal and Agra Fort — without rushing. Whether you need a second day depends on how much else you want to fit in. Here is what realistically fits, with a full plan in our [Taj Mahal itinerary from Delhi](journal/taj-mahal-itinerary-from-delhi.html) guide."],
+      ["h2", "What fits comfortably in one day"],
+      ["ul", [
+        "The Taj Mahal — two to three hours, ideally at opening",
+        "Agra Fort — an hour and a half of the Mughal palace-fortress",
+        "Lunch, and a marble-inlay workshop or the Baby Taj if time allows"
+      ]],
+      ["h2", "What needs a second day"],
+      ["p", "If you also want Fatehpur Sikri, Mehtab Bagh for the sunset view across the river, or a slow sunrise and sunset at the Taj, a day is not enough. That is when an overnight makes sense — you see more, and you avoid a long day of driving from Delhi."],
+      ["tip", "Agra Fort is open every day, including Fridays when the Taj is closed. If your only day in Agra is a Friday, see the Fort and other sights and plan the Taj for another time."],
+      ["h2", "The one-day verdict"],
+      ["p", "For most visitors, one well-planned day covers the essentials and leaves a strong impression. Start early, use a guide to move quickly through the queues, and you will not feel rushed. For more time and a calmer pace, stay the night."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "agra-local-sightseeing-tour", "2-days-taj-mahal-overnight-tour"]],
+      ["faq", [
+        ["Is one day enough to see Agra?", "Yes. One day covers the Taj Mahal and Agra Fort comfortably. Add a second day for Fatehpur Sikri, the Baby Taj, or both a sunset and a sunrise at the Taj."],
+        ["Can you see the Taj Mahal and Agra Fort in one day?", "Yes, easily. The two are about 15 minutes apart, and together they take half a day with lunch in between."],
+        ["Is Agra Fort open on Fridays?", "Yes. Agra Fort is open every day, which makes it a good choice on Fridays when the Taj Mahal is closed."]
+      ]]
+    ]
+  },
+  {
+    slug: "agra-fort-guide",
+    title: "Agra Fort guide: tickets, timings and what to see",
+    date: "2026-11-27", readMins: 6, img: "agraFortPalace",
+    excerpt: "Agra Fort is the great Mughal palace-fortress beside the Taj Mahal — open every day, including Fridays. Here are the tickets, timings and the parts not to miss.",
+    keywords: "agra fort, agra fort ticket price, agra fort timings, agra fort entry fee, red fort agra, what to see in agra fort",
+    body: [
+      ["p", "A short drive from the Taj Mahal stands Agra Fort, the red-sandstone palace-fortress from which the Mughal emperors ruled much of India. It is grand, far less crowded than the Taj, and open every day — which makes it the perfect pairing, especially on Fridays when the Taj is closed. Here is how to visit, with the two sights combined in our [Agra local sightseeing tour](tours/agra-local-sightseeing-tour.html)."],
+      ["h2", "Agra Fort tickets and timings"],
+      ["ul", [
+        "Indian citizens: around ₹50",
+        "Foreign nationals: around ₹650",
+        "Children under 15: free",
+        "Open daily, about 6 am to 6 pm, including Fridays"
+      ]],
+      ["p", "Prices are set by the authorities and revised from time to time; on our tours the ticket is bought for you at the current rate. You can also book online to skip the counter queue."],
+      ["h2", "What to see inside"],
+      ["ul", [
+        "Jahangiri Mahal, the beautiful red-sandstone palace",
+        "Khas Mahal and the marble pavilions overlooking the river",
+        "Musamman Burj, the tower where Shah Jahan was held, with its view of the Taj",
+        "Diwan-i-Am and Diwan-i-Khas, the halls of public and private audience"
+      ]],
+      ["tip", "Visit Agra Fort in the afternoon, after the Taj Mahal. The light on the river side is lovely late in the day, and you will have seen the Taj at its quiet best in the morning."],
+      ["h2", "How long to spend"],
+      ["p", "Allow about an hour and a half. A guide brings the Mughal history alive and points out the view of the Taj Mahal from the fort walls — one of the finest in Agra."],
+      ["tours", ["agra-local-sightseeing-tour", "taj-mahal-day-tour-from-delhi", "2-days-taj-mahal-overnight-tour"]],
+      ["faq", [
+        ["What is the Agra Fort ticket price?", "Around ₹50 for Indian visitors and about ₹650 for foreign nationals, with children under 15 free. Prices are revised from time to time."],
+        ["Is Agra Fort open on Fridays?", "Yes. Unlike the Taj Mahal, Agra Fort is open every day of the week."],
+        ["How much time do you need at Agra Fort?", "About an hour and a half is enough to see the main palaces and the view of the Taj from the walls."]
+      ]]
+    ]
+  },
+  {
+    slug: "taj-mahal-photography-guide",
+    title: "Taj Mahal photography: best spots, timing and camera rules",
+    date: "2026-11-25", readMins: 6, img: "mehtabBagh",
+    excerpt: "Where to get the best photographs of the Taj Mahal, the right time of day for the light, and the camera rules you need to know before you go.",
+    keywords: "taj mahal photography, best taj mahal photo spots, taj mahal camera rules, taj mahal photo tips, mehtab bagh taj mahal",
+    body: [
+      ["p", "The Taj Mahal is one of the most photographed buildings on earth, and with a little planning you can come away with far better pictures than the crowd at the main gate. Here are the best spots, the right timing, and the rules on what you can bring. For the light, pair this with our [sunrise vs sunset](journal/taj-mahal-sunrise-vs-sunset.html) guide."],
+      ["h2", "The best photo spots"],
+      ["ul", [
+        "The classic view from the great gate as you enter, framed in the archway",
+        "The Diana bench on the central platform — go early to get it without crowds",
+        "The reflecting pool, for the mirror image when the water is still",
+        "Mehtab Bagh, the garden across the river, for the Taj at sunset with no crowds",
+        "Agra Fort, for the distant view the emperor himself had"
+      ]],
+      ["h2", "Timing and light"],
+      ["p", "Sunrise gives soft, warm light and the thinnest crowds. The marble changes colour through the day — pinkish at dawn, bright white at midday, golden at dusk. In winter, remember that morning fog can hide the dome until later; see our [Taj Mahal in winter](journal/taj-mahal-in-winter-fog.html) guide."],
+      ["h2", "Camera rules to know"],
+      ["ul", [
+        "Phones and cameras are fine in the gardens and grounds",
+        "No photography inside the main mausoleum (the tomb chamber)",
+        "Tripods and drones are not allowed",
+        "Large bags are not allowed inside; there are free lockers at the gates"
+      ]],
+      ["tip", "Arrive at opening and walk straight to the platform before the crowds build. Ten minutes early can be the difference between a clean shot and a sea of people."],
+      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "taj-mahal-day-tour-from-delhi", "taj-mahal-luxury-car-tour-from-delhi"]],
+      ["faq", [
+        ["Can you take photos inside the Taj Mahal?", "Yes in the gardens and grounds, but not inside the main mausoleum (the tomb chamber). Tripods and drones are not allowed anywhere."],
+        ["Where is the best place to photograph the Taj Mahal?", "The entrance archway, the central platform at sunrise, the reflecting pool, and Mehtab Bagh across the river at sunset."],
+        ["What time of day is best for Taj Mahal photos?", "Sunrise for soft light and few crowds. In winter, fog can delay a clear view until later in the morning."]
+      ]]
+    ]
+  },
+  {
+    slug: "what-to-wear-to-the-taj-mahal",
+    title: "What to wear to the Taj Mahal: dress code, shoes and winter layers",
+    date: "2026-11-23", readMins: 4, img: "taj",
+    excerpt: "There is no strict dress code at the Taj Mahal, but a few sensible choices make the visit far more comfortable — especially the shoes and, in winter, warm socks.",
+    keywords: "what to wear to taj mahal, taj mahal dress code, taj mahal shoes, taj mahal clothing, taj mahal what to wear winter",
+    body: [
+      ["p", "There is no strict dress code at the Taj Mahal — you do not need to cover up as you would at a mosque — but a few sensible choices make the visit much more comfortable. Here is what to wear, and what to leave at the hotel. For the wider trip, see our [what to pack for North India](journal/what-to-pack-for-north-india.html) guide."],
+      ["h2", "Clothing"],
+      ["p", "Light, comfortable, modest clothing works best. Shoulders and knees covered is respectful and keeps the sun off. In summer, breathable cotton; in winter, layers you can add and remove as the day warms up."],
+      ["h2", "Shoes matter most"],
+      ["p", "You remove your shoes to step onto the marble platform (or wear the shoe covers given with the ticket). Slip-on shoes save a lot of fuss. In winter, bring thick socks — the marble is freezing underfoot in the early morning, and you will be glad of them."],
+      ["tip", "Foreign-ticket holders are given free shoe covers with their Taj ticket, so you can keep your shoes on over them on the platform."],
+      ["h2", "What not to bring"],
+      ["ul", [
+        "Large bags — only small bags are allowed inside; free lockers are at the gates",
+        "Food, tripods, drones, and anything sharp",
+        "Tobacco and lighters"
+      ]],
+      ["p", "Sunglasses, a hat and sunscreen are worth it most of the year; a warm layer and socks in winter. That is really all you need to be comfortable."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "agra-local-sightseeing-tour"]],
+      ["faq", [
+        ["Is there a dress code for the Taj Mahal?", "No strict dress code, but modest, comfortable clothing with shoulders and knees covered is respectful and practical."],
+        ["Do you have to take your shoes off at the Taj Mahal?", "On the raised marble platform, yes — or wear the shoe covers provided. Slip-on shoes make it easiest."],
+        ["What should I wear to the Taj Mahal in winter?", "Warm layers and thick socks. Mornings are cold and the marble is freezing underfoot before the sun is up."]
+      ]]
+    ]
+  },
+  {
+    slug: "visiting-taj-mahal-with-kids",
+    title: "Visiting the Taj Mahal with kids: a family guide",
+    date: "2026-11-21", readMins: 5, img: "tajGarden",
+    excerpt: "The Taj Mahal is an easy, rewarding visit with children — entry is free for under-15s. Here is how to keep a family day smooth, comfortable and fun.",
+    keywords: "taj mahal with kids, taj mahal with children, family taj mahal tour, taj mahal for families, agra with kids",
+    body: [
+      ["p", "The Taj Mahal is a surprisingly easy outing with children. There is space to run in the gardens, the story of the building captures young imaginations, and entry is free for everyone under 15. Here is how to make a family day go smoothly, with the full day planned in our [same day Agra tour from Delhi](journal/same-day-agra-tour-from-delhi.html) guide."],
+      ["h2", "The practical basics"],
+      ["ul", [
+        "Children under 15 enter free, both Indian and foreign",
+        "Strollers are awkward on the steps and platform — a baby carrier is easier",
+        "Toilets and free lockers are at the gates; water bottles are allowed inside",
+        "The gardens give little ones room to move between the quieter photo stops"
+      ]],
+      ["h2", "Timing with children"],
+      ["p", "Go at opening. The air is cool, the crowds are thin, and you avoid the midday heat and the long late-morning queues. A private tour lets you set the pace around naps and meals rather than a group schedule."],
+      ["tip", "Turn it into a story. Telling children the tale of Shah Jahan and Mumtaz Mahal before you arrive turns a big white building into something they remember. A good guide is brilliant at this."],
+      ["h2", "Keeping the day comfortable"],
+      ["p", "A private car means a safe car seat is possible, you control the stops, and tired children can rest on the drive. Pair the Taj with a short visit to Agra Fort, and keep lunch somewhere relaxed rather than rushing a third sight."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-luxury-car-tour-from-delhi", "2-days-taj-mahal-overnight-tour"]],
+      ["faq", [
+        ["Is the Taj Mahal free for children?", "Yes. Entry is free for all children under 15, both Indian and foreign nationals."],
+        ["Is the Taj Mahal good to visit with kids?", "Yes. There is space in the gardens, the story engages children, and a morning visit avoids the heat and crowds."],
+        ["Can you take a stroller into the Taj Mahal?", "You can bring one, but the steps and marble platform make a baby carrier far easier for small children."]
+      ]]
+    ]
+  },
+  {
+    slug: "when-to-book-taj-mahal-tour",
+    title: "How far ahead should you book a Taj Mahal tour?",
+    date: "2026-11-19", readMins: 4, img: "privateCar",
+    excerpt: "When to book a Taj Mahal tour from Delhi — how much lead time you really need in peak season versus quiet months, and when last-minute is fine.",
+    keywords: "when to book taj mahal tour, how far in advance taj mahal tour, book taj mahal tour, taj mahal tour booking time, agra tour advance booking",
+    body: [
+      ["p", "A common question before a trip: how early do I need to book a Taj Mahal tour? The honest answer depends on the season. Here is a simple guide, with prices in our [Taj Mahal tour cost](journal/taj-mahal-tour-cost-from-delhi.html) guide and options on our [Taj Mahal tour packages](taj-mahal-tour-packages.html) page."],
+      ["h2", "Peak season: book early"],
+      ["p", "From October to March, and especially around Christmas, New Year and long weekends, Agra is busy and good cars, guides and hotels get booked out. Aim to arrange your tour two to four weeks ahead for these dates. Over the New Year period, earlier is better still."],
+      ["h2", "Quiet months: more flexible"],
+      ["p", "In the hotter and monsoon months, from April to September, there is far less pressure. A few days' notice is usually enough, and sometimes a day or two. Even then, booking ahead gets you the better guide and a fixed, written price rather than a rushed arrangement."],
+      ["tip", "Whenever you book, get the price in writing with everything included — car, driver, guide, tickets and tolls. A fixed quote protects you from surprises on the day."],
+      ["h2", "Can you book last minute?"],
+      ["p", "Often yes, outside the peak dates — we do arrange next-day tours. But the closer to the day, the less choice you have. If your dates are fixed, booking ahead simply gives you the best car, the best guide and peace of mind."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express"]],
+      ["faq", [
+        ["How far in advance should I book a Taj Mahal tour?", "Two to four weeks in peak season (October to March, and around New Year). A few days is usually fine in the quieter, hotter months."],
+        ["Can I book a Taj Mahal tour last minute?", "Often yes, outside peak dates — next-day tours are possible. But booking ahead gets you the better guide, car and a fixed price."],
+        ["When is Agra busiest?", "October to March, and especially the Christmas-to-New-Year period and long weekends."]
+      ]]
+    ]
+  },
+  {
+    slug: "same-day-agra-tour-case-study",
+    title: "A same-day Agra tour, hour by hour: one guest's day from Delhi",
+    date: "2026-11-17", readMins: 6, img: "privateCar",
+    excerpt: "A real example of how a same-day Agra tour from Delhi runs, hour by hour — pickup to drop-off — so you know exactly what to expect before you book.",
+    keywords: "same day agra tour example, taj mahal day trip example, agra tour hour by hour, delhi to agra day tour story, what is a same day agra tour like",
+    body: [
+      ["p", "To show what a same-day Agra tour actually feels like, here is how a recent trip ran for a couple staying in Delhi — pickup to drop-off, hour by hour. It is a typical day on our [same day Agra tour from Delhi](journal/same-day-agra-tour-from-delhi.html), and it answers the question most people have before booking: what does the day really look like?"],
+      ["h2", "The day, hour by hour"],
+      ["ol", [
+        "6:00 am — pickup from their hotel in central Delhi in a private car",
+        "6:20 am — onto the Yamuna Expressway with a packed breakfast box",
+        "9:30 am — arrive in Agra and meet their licensed local guide",
+        "9:45 am — enter the Taj Mahal through the East Gate, ahead of the coach groups",
+        "12:30 pm — lunch at a rooftop restaurant with a view of the Taj",
+        "1:45 pm — Agra Fort, with the story of Shah Jahan and the view across the river",
+        "3:15 pm — a quick stop at a marble-inlay workshop to see the craft up close",
+        "4:00 pm — start back on the expressway",
+        "7:15 pm — dropped at their Delhi hotel"
+      ]],
+      ["h2", "What made the day work"],
+      ["ul", [
+        "An early start, so the Taj was seen before the crowds and the heat",
+        "Tickets bought in advance, so no counter queue",
+        "A guide who moved them through quickly and told the story well",
+        "A fixed price agreed beforehand — car, driver, guide and tickets all included"
+      ]],
+      ["tip", "The single biggest thing that makes a same-day trip pleasant is leaving Delhi early. The couple were at the Taj as it opened and had the quiet, cool part of the morning to themselves."],
+      ["p", "Thirteen hours, door to door, and they were back in Delhi for dinner having seen the two great sights of Agra without feeling rushed. If that sounds like your kind of day, the options are on our [Taj Mahal tour packages](taj-mahal-tour-packages.html) page."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "taj-mahal-luxury-car-tour-from-delhi"]],
+      ["faq", [
+        ["How long is a same-day Agra tour from Delhi?", "About 12 to 13 hours door to door, including roughly 3 to 3.5 hours of driving each way."],
+        ["What does a same-day Agra tour include?", "A private car and driver, a licensed guide in Agra, and the Taj Mahal and Agra Fort, with tickets and tolls included on our tours."],
+        ["Is a same-day Agra tour rushed?", "Not if you start early. Leaving Delhi around 6 am means you see the Taj before the crowds and have a relaxed day."]
+      ]]
+    ]
+  },
+  {
+    slug: "gatimaan-express-day-trip-case-study",
+    title: "By train to the Taj: a Gatimaan Express day trip, start to finish",
+    date: "2026-11-15", readMins: 6, img: "privateCar",
+    excerpt: "A real example of a Taj Mahal day trip from Delhi by the Gatimaan Express train — how the day ran, what it was like on board, and who it suits best.",
+    keywords: "gatimaan express taj mahal, taj mahal by train example, gatimaan express day trip, delhi to agra train tour, taj mahal train tour story",
+    body: [
+      ["p", "Not everyone wants to spend seven hours in a car. Here is how a Taj Mahal day trip by the Gatimaan Express train ran for a solo traveller from Delhi — what the day looked like, what the train was like, and who this option suits. For the full details, see our [Gatimaan Express guide](journal/gatimaan-express-delhi-to-agra.html) and the [Taj Mahal tour by Gatimaan Express](tours/taj-mahal-tour-by-gatimaan-express.html)."],
+      ["h2", "The day, start to finish"],
+      ["ol", [
+        "7:30 am — reach Hazrat Nizamuddin station in Delhi",
+        "8:10 am — the Gatimaan Express departs; breakfast is served on board",
+        "9:50 am — arrive at Agra Cantt, where the guide and car are waiting",
+        "10:15 am — the Taj Mahal, then Agra Fort",
+        "1:30 pm — lunch and a little free time",
+        "5:50 pm — the Gatimaan Express back to Delhi, with an evening snack on board",
+        "7:30 pm — back at Nizamuddin station"
+      ]],
+      ["h2", "What the train was like"],
+      ["p", "Fast, clean and comfortable, with airline-style catering included. The traveller skipped the expressway entirely, read on the way down, and arrived relaxed rather than road-weary. A guide and car met the train, so there was no scramble for a taxi at the station."],
+      ["tip", "The Gatimaan Express does not run on Fridays — which does not matter, since the Taj Mahal is closed on Fridays anyway. Plan the trip for any other day."],
+      ["h2", "Who the train suits"],
+      ["ul", [
+        "Solo travellers and couples, where train tickets are economical",
+        "Anyone who would rather not spend the day in a car",
+        "Travellers short on time who want a fixed, reliable schedule"
+      ]],
+      ["p", "For groups of three or more, a private car often works out cheaper and more flexible — our [Taj Mahal tour cost](journal/taj-mahal-tour-cost-from-delhi.html) guide compares the two."],
+      ["tours", ["taj-mahal-tour-by-gatimaan-express", "taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi"]],
+      ["faq", [
+        ["How long is the Gatimaan Express from Delhi to Agra?", "About 100 minutes each way. It leaves Nizamuddin at 8:10 am and reaches Agra Cantt around 9:50 am."],
+        ["Does the Gatimaan Express run on Fridays?", "No. It does not run on Fridays, but the Taj Mahal is closed on Fridays anyway, so plan for another day."],
+        ["Is the Taj Mahal tour by train better than by car?", "The train suits solo travellers and couples who want to avoid the drive. For three or more, a private car is usually cheaper and more flexible."]
+      ]]
+    ]
+  },
+  {
+    slug: "taj-mahal-tour-cost-from-delhi",
+    title: "How much does a Taj Mahal tour cost? Prices from Delhi for 2027",
+    date: "2026-12-06", readMins: 6, img: "privateCar",
+    excerpt: "What a Taj Mahal tour from Delhi actually costs in 2027 — same-day by car, sunrise, Gatimaan Express and luxury options — and what should always be included in the price.",
+    keywords: "taj mahal tour cost, taj mahal tour price from delhi, how much does it cost to tour the taj mahal, taj mahal tour package price, taj mahal day trip cost",
+    body: [
+      ["p", "Before anyone books a Taj Mahal trip from Delhi, they ask the same thing: what will it cost? The honest answer is that it depends on how you travel, how many of you there are and what is included — but the ranges are clear, and so is what a fair price should cover. Here is the 2027 picture, with the full list on our [Taj Mahal tour packages](taj-mahal-tour-packages.html) page."],
+      ["h2", "What a private Taj Mahal tour costs in 2027"],
+      ["p", "As a guide, our private tours — with an air-conditioned car, driver, a licensed guide at the Taj and all monument tickets — start at:"],
+      ["ul", [
+        "Same day Agra tour by car: from ₹7,900 per person",
+        "Taj Mahal sunrise tour: from ₹9,400 per person",
+        "Taj Mahal tour by Gatimaan Express train: from ₹11,500 per person",
+        "Luxury car tour with a five-star lunch: from ₹16,500 per person"
+      ]],
+      ["p", "The price per person falls as the group grows, because the cost of the car and driver is shared. A solo traveller pays the most per head; a family or group of four pays far less each. Two people usually sit in the middle."],
+      ["h2", "What the price should include"],
+      ["ul", [
+        "Air-conditioned car and driver, with fuel, tolls, parking and driver allowance",
+        "A licensed local guide at the Taj Mahal and Agra Fort",
+        "All monument entry tickets, including the extra ₹200 mausoleum ticket",
+        "Bottled water in the car, and all taxes"
+      ]],
+      ["tip", "A cheap quote that leaves out tickets, the guide or tolls is not cheaper by the end of the day. Every quote we send is fixed in writing before you pay, so compare like with like."],
+      ["h2", "What is usually not included"],
+      ["ul", [
+        "Lunch, unless the package says so (the luxury tour includes a five-star buffet)",
+        "Personal shopping and tips for the guide and driver",
+        "Any monument you add on the day that was not in the plan"
+      ]],
+      ["h2", "How to keep the cost down"],
+      ["ul", [
+        "Travel as a group of three or four — the per-person price drops the most here",
+        "Go by car rather than train if there are three or more of you",
+        "Choose a local restaurant over the five-star lunch",
+        "Do it as a same-day trip rather than an overnight stay"
+      ]],
+      ["p", "Whichever you pick, book with a licensed Agra operator who quotes a fixed price. For how the day runs, see our [same day Agra tour from Delhi](journal/same-day-agra-tour-from-delhi.html) guide, and for entry fees and timings, our [Taj Mahal ticket price and timings](journal/taj-mahal-ticket-price-and-timings.html) guide."],
+      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express"]],
+      ["faq", [
+        ["How much does a Taj Mahal tour from Delhi cost?", "A private same-day tour by car starts around ₹7,900 per person, including the car, driver, a licensed guide and all monument tickets. Sunrise, train and luxury tours cost more."],
+        ["Is it cheaper to go to Agra by car or by train?", "By car for groups of three or more, since the car cost is shared. For one or two people the Gatimaan Express train can work out similar."],
+        ["Does the tour price include Taj Mahal tickets?", "On our tours, yes. All monument tickets, including the ₹200 main mausoleum ticket, are included in the quoted price."],
+        ["What is the cheapest way to see the Taj Mahal from Delhi?", "A same-day tour by car, travelling as a group of three or four, is the most economical way to do it with a private car and guide."]
+      ]]
+    ]
+  },
+  {
+    slug: "how-to-book-taj-mahal-tickets-online",
+    title: "How to book Taj Mahal tickets online: a step-by-step guide for 2027",
+    date: "2026-12-06", readMins: 5, img: "taj",
+    excerpt: "Book Taj Mahal tickets online in a few minutes on the official ASI portal — the exact steps, the current 2027 prices, and how to avoid the ticket scams outside the gate.",
+    keywords: "taj mahal ticket online, how to book taj mahal tickets online, taj mahal online booking, taj mahal e ticket, buy taj mahal tickets",
+    body: [
+      ["p", "You can buy Taj Mahal tickets online in a few minutes, and it is worth doing — online tickets are a little cheaper and let you use a faster entry line. Here is exactly how, with the current rates from our [Taj Mahal ticket price and timings](journal/taj-mahal-ticket-price-and-timings.html) guide."],
+      ["h2", "Where to book"],
+      ["p", "The official portal is the Archaeological Survey of India (ASI) online ticketing site. Use only the official ASI site. Avoid third-party sellers who add a markup, and never buy from anyone outside the gate who says the online system is down — that is the most common scam in Agra."],
+      ["h2", "Step by step"],
+      ["ol", [
+        "Open the official ASI online ticket website",
+        "Choose the Taj Mahal and your date of visit",
+        "Select your nationality — Indian, SAARC or foreigner",
+        "Add the extra mausoleum ticket if you want to enter the inner tomb",
+        "Enter each visitor's details",
+        "Pay by card, UPI or net banking",
+        "Save the QR-code e-ticket on your phone"
+      ]],
+      ["h2", "Current ticket prices"],
+      ["ul", [
+        "Indian citizens: ₹50",
+        "SAARC and BIMSTEC nationals: ₹540",
+        "Foreign nationals and NRIs: ₹1,100",
+        "Main mausoleum (inner tomb): an extra ₹200",
+        "Children under 15: free"
+      ]],
+      ["tip", "Online tickets usually get a slightly faster line than the cash counter. Keep the QR code ready on your phone, and carry the same ID or passport you booked with."],
+      ["h2", "A few things to know before you go"],
+      ["ul", [
+        "The Taj Mahal is closed every Friday — book any other day",
+        "It opens about 30 minutes before sunrise; the ticket window stops selling 45 minutes before sunset",
+        "No food, tripods or drones are allowed inside; there are free lockers at each gate"
+      ]],
+      ["p", "If you would rather not queue at all, our guided [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html) buys the tickets for you and takes you straight in. See every option on our [Taj Mahal tour packages](taj-mahal-tour-packages.html) page."],
+      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "taj-mahal-day-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express"]],
+      ["faq", [
+        ["Can I book Taj Mahal tickets online?", "Yes, on the official ASI online ticketing portal. Online tickets are cheaper than the counter and usually allow a faster entry line."],
+        ["How much is a Taj Mahal ticket in 2027?", "₹50 for Indians, ₹540 for SAARC nationals and ₹1,100 for foreigners, plus ₹200 to enter the main mausoleum. Children under 15 are free."],
+        ["Do I need to print the Taj Mahal e-ticket?", "No. The QR code on your phone is enough. Carry the ID or passport you booked with."],
+        ["Is the Taj Mahal open on Fridays?", "No, it is closed every Friday, so book your visit for any other day."]
+      ]]
+    ]
+  },
+  {
     slug: "which-taj-mahal-tour-to-choose",
     title: "Which Taj Mahal tour is best? Sunrise vs same-day vs train vs overnight",
     date: "2026-12-04", readMins: 7, img: "tajSunrise",

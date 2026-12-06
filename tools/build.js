@@ -215,6 +215,20 @@ const TOUR_SEO = {
 
 /* Shorter search titles for long article headlines */
 const POST_SEO = {
+  "taj-mahal-in-winter-fog": "Taj Mahal in Winter: Fog, Timings & Is Sunrise Worth It?",
+  "agra-at-new-year-and-the-holidays": "Agra at New Year: Crowds, Timings & Booking Ahead",
+  "taj-mahal-sunrise-vs-sunset": "Taj Mahal Sunrise vs Sunset: Which Is Better?",
+  "taj-mahal-itinerary-from-delhi": "Taj Mahal Itinerary from Delhi: Plan the Perfect Visit",
+  "is-one-day-enough-for-agra": "Is One Day Enough for Agra? Taj & Fort in a Day",
+  "agra-fort-guide": "Agra Fort Guide: Tickets, Timings & What to See",
+  "taj-mahal-photography-guide": "Taj Mahal Photography: Best Spots, Timing & Rules",
+  "what-to-wear-to-the-taj-mahal": "What to Wear to the Taj Mahal: Dress Code & Tips",
+  "visiting-taj-mahal-with-kids": "Visiting the Taj Mahal with Kids: A Family Guide",
+  "when-to-book-taj-mahal-tour": "How Far Ahead Should You Book a Taj Mahal Tour?",
+  "same-day-agra-tour-case-study": "A Same-Day Agra Tour, Hour by Hour (Case Study)",
+  "gatimaan-express-day-trip-case-study": "A Gatimaan Express Taj Day Trip, Start to Finish",
+  "taj-mahal-tour-cost-from-delhi": "Taj Mahal Tour Cost from Delhi: 2027 Price Guide",
+  "how-to-book-taj-mahal-tickets-online": "How to Book Taj Mahal Tickets Online (2027 Guide)",
   "taj-mahal-ticket-price-and-timings": "Taj Mahal Ticket Price 2026 & Timings: Complete Guide",
   "same-day-agra-tour-from-delhi": "Same Day Agra Tour from Delhi: Itinerary, Cost, Car vs Train",
   "gatimaan-express-delhi-to-agra": "Gatimaan Express Delhi to Agra: Timings & Day Trip Plan",
