@@ -840,7 +840,21 @@ function postBodyHTML(post) {
       </details>`).join("");
     if (tag === "tours") return `<div class="tour-grid article-tours">${val.map(sl => TOURS.find(t => t.slug === sl)).filter(Boolean).map(tourCard).join("")}</div>`;
     return `<p>${inline(val)}</p>`;
-  }).join("");
+  }).join("") + postCtaHTML(post);
+}
+
+/* Conversion CTA shown at the end of every article (static build + client) */
+function postCtaHTML(post) {
+  const msg = "Hello Tajview Holidays, I just read your guide and would like to plan a private Taj Mahal tour. Please share options and a quote.";
+  return `
+    <aside class="post-cta" style="margin:2.5rem 0 1rem;padding:1.75rem 1.5rem;border:1px solid #e6e1d4;border-radius:16px;background:#faf6ec;text-align:center">
+      <h2 style="margin:0 0 .5rem">Planning your Taj Mahal trip?</h2>
+      <p style="max-width:54ch;margin:0 auto 1.25rem;color:#4a4a4a">Tajview Holidays is a local Agra tour operator since 2000. Get a private Taj Mahal &amp; Agra tour with a car, driver and licensed guide — fixed written prices, hotel pickup and 24/7 WhatsApp support.</p>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center">
+        <a class="btn btn--gold" href="taj-mahal-tour-packages.html">View Taj Mahal tours</a>
+        <a class="btn btn--rose" href="${waLink(msg)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+    </aside>`;
 }
 
 function morePostsHTML(post) {
