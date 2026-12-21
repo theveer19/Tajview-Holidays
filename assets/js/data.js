@@ -876,7 +876,7 @@ const BLOG_POSTS = [
         "Choose a local restaurant over the five-star lunch",
         "Do it as a same-day trip rather than an overnight stay"
       ]],
-      ["p", "Whichever you pick, book with a licensed Agra operator who quotes a fixed price. For how the day runs, see our [same day Agra tour from Delhi](journal/same-day-agra-tour-from-delhi.html) guide, and for entry fees and timings, our [Taj Mahal ticket price and timings](journal/taj-mahal-ticket-price-and-timings.html) guide."],
+      ["p", "Whichever you pick, book with a licensed Agra operator who quotes a fixed price. For how the day runs, see our [same day Agra tour from Delhi](journal/same-day-agra-tour-from-delhi.html) guide, and for entry fees and timings, our [Taj Mahal ticket price and timings](journal/how-to-book-taj-mahal-tickets-online.html) guide."],
       ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express"]],
       ["faq", [
         ["How much does a Taj Mahal tour from Delhi cost?", "A private same-day tour by car starts around ₹7,900 per person, including the car, driver, a licensed guide and all monument tickets. Sunrise, train and luxury tours cost more."],
@@ -893,7 +893,7 @@ const BLOG_POSTS = [
     excerpt: "Book Taj Mahal tickets online in a few minutes on the official ASI portal — the exact steps, the current 2027 prices, and how to avoid the ticket scams outside the gate.",
     keywords: "taj mahal ticket online, how to book taj mahal tickets online, taj mahal online booking, taj mahal e ticket, buy taj mahal tickets",
     body: [
-      ["p", "You can buy Taj Mahal tickets online in a few minutes, and it is worth doing — online tickets are a little cheaper and let you use a faster entry line. Here is exactly how, with the current rates from our [Taj Mahal ticket price and timings](journal/taj-mahal-ticket-price-and-timings.html) guide."],
+      ["p", "You can buy Taj Mahal tickets online in a few minutes, and it is worth doing — online tickets are a little cheaper and let you use a faster entry line. Here is exactly how, with the current rates from our [Taj Mahal ticket price and timings](journal/how-to-book-taj-mahal-tickets-online.html) guide."],
       ["h2", "Where to book"],
       ["p", "The official portal is the Archaeological Survey of India (ASI) online ticketing site. Use only the official ASI site. Avoid third-party sellers who add a markup, and never buy from anyone outside the gate who says the online system is down — that is the most common scam in Agra."],
       ["h2", "Step by step"],
@@ -966,37 +966,7 @@ const BLOG_POSTS = [
       ]]
     ]
   },
-  {
-    slug: "delhi-to-agra-car-train-or-bus",
-    title: "Delhi to Agra: car vs Gatimaan Express train vs bus",
-    date: "2026-12-03", readMins: 7, img: "privateCar",
-    excerpt: "The three realistic ways to get from Delhi to Agra for a Taj Mahal trip: private car, the Gatimaan Express train, and the bus. Journey time, cost, comfort and which to choose.",
-    keywords: "delhi to agra, delhi to agra by car, delhi to agra train, gatimaan express, delhi to agra distance, how to get from delhi to agra",
-    body: [
-      ["p", "Agra is about 230 km from Delhi, and for a Taj Mahal trip there are three realistic ways to cover it: a private car on the Yamuna Expressway, the Gatimaan Express train, or a bus. This is an honest comparison of time, cost and comfort, and which one fits which kind of traveller."],
-      ["h2", "By private car"],
-      ["p", "About three hours each way on the Yamuna Expressway, door to door from any Delhi address. A private car is the most flexible option: you leave when you like, stop when you like, and the same driver waits for you in Agra. For a one-day Taj trip it is usually the best balance of cost, comfort and control. The route and timing are covered in our piece on [Delhi to Agra by car](journal/delhi-to-agra-car-train-or-bus.html)."],
-      ["h2", "By Gatimaan Express train"],
-      ["p", "India's fastest train covers Delhi to Agra in about 100 minutes. It is comfortable, air-conditioned and avoids the road entirely, which makes it ideal in the winter fog season or for anyone who dislikes long car journeys. The trade-off is a fixed timetable and limited seats, so it needs booking ahead. Our [Gatimaan Express day-trip guide](journal/gatimaan-express-delhi-to-agra.html) has the timings."],
-      ["h2", "By bus"],
-      ["p", "Buses run from Delhi to Agra and are the cheapest option, from state-run coaches to private Volvo services. They take longer, around four to five hours with stops, and tie you to a station at each end. For a sightseeing trip to the Taj Mahal they are rarely the right choice, because you still have to arrange transport and a guide in Agra itself. The bus makes sense mainly for budget backpackers travelling independently."],
-      ["h2", "Which should you choose?"],
-      ["ul", [
-        "Best overall for a Taj trip: private car, door to door and flexible",
-        "Fastest and calmest: Gatimaan Express, especially in winter fog",
-        "Cheapest: bus, but slow and least convenient for sightseeing"
-      ]],
-      ["p", "On our tours the car and train options both include a private guide and car for the sightseeing in Agra; only the way you travel between the cities changes. Tell us which you prefer and we will build the day around it."],
-      ["tours", ["taj-mahal-day-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express", "taj-mahal-luxury-car-tour-from-delhi"]],
-      ["faq", [
-        ["How long does it take to get from Delhi to Agra?", "About three hours by car on the Yamuna Expressway, around 100 minutes on the Gatimaan Express train, and four to five hours by bus."],
-        ["What is the best way to travel from Delhi to Agra?", "A private car for flexibility and value, or the Gatimaan Express if you prefer to avoid the road. Both can be combined with a private guide and car in Agra."],
-        ["How far is Agra from Delhi?", "About 230 km by road via the Yamuna Expressway."],
-        ["Is the Gatimaan Express better than driving?", "It is faster and calmer and avoids traffic and fog, but it runs on a fixed timetable and needs booking ahead. Driving is more flexible and lets you set your own times."],
-        ["Can you arrange the Delhi to Agra transport for me?", "Yes. We handle the car or train plus the guide and sightseeing in Agra, as one private tour with a fixed price."]
-      ]]
-    ]
-  },
+  
   {
     slug: "family-golden-triangle-trip-example",
     title: "A family Golden Triangle trip: how we plan a relaxed 5 days with kids",
@@ -1190,51 +1160,7 @@ const BLOG_POSTS = [
       ]]
     ]
   },
-  {
-    slug: "taj-mahal-ticket-price-and-timings",
-    title: "Taj Mahal tickets and timings: a 2026 guide for international visitors",
-    date: "2026-10-14", readMins: 7, img: "taj",
-    excerpt: "Entry fees for Indians, SAARC visitors and foreigners, the extra mausoleum ticket, opening hours, the Friday closure and what you can and cannot take inside.",
-    keywords: "taj mahal entry fee for foreigners, taj mahal ticket price for foreigners, taj mahal tickets, taj mahal timings, skip the line taj mahal, taj mahal foreign tourist ticket",
-    body: [
-      ["p", "Most people plan a Taj Mahal visit around one question: how much does it cost to get in, and when is it open? The answers are simple, but there are a few details — the separate mausoleum ticket, the Friday closure, the cut-off time at the ticket window — that catch visitors out every day. This guide covers all of it, as we explain it to our own guests before every [Taj Mahal tour](taj-mahal-tour-packages.html)."],
-      ["h2", "Taj Mahal ticket price"],
-      ["p", "Entry fees are set by the Archaeological Survey of India (ASI). At the time of writing the published rates are:"],
-      ["ul", [
-        "Indian citizens: ₹50 for the Taj Mahal complex",
-        "SAARC and BIMSTEC nationals: ₹540",
-        "Foreign nationals and NRIs: ₹1,100",
-        "Main mausoleum (the inner tomb chamber): an extra ₹200 for every visitor who wants to go inside",
-        "Children under 15: free, whether Indian or foreign"
-      ]],
-      ["p", "The mausoleum ticket is the one people forget. Without it you can walk the gardens, the great gate and the platform, but you cannot enter the white marble tomb where Shah Jahan and Mumtaz Mahal lie. If you have come this far, buy it."],
-      ["tip", "Fees are revised from time to time. On our tours we buy the tickets for you at the current rate, so the price you are quoted already covers them."],
-      ["h2", "Taj Mahal opening hours"],
-      ["p", "The Taj Mahal opens about thirty minutes before sunrise and closes about thirty minutes before sunset. In practice that means roughly 6 am to 6:30 pm in summer and 6:45 am to 5:30 pm in the depth of winter. Ticket windows open an hour before sunrise and stop selling 45 minutes before sunset — arrive later than that and you will not get in, even with daylight left."],
-      ["p", "The single most important rule: the Taj Mahal is closed every Friday for afternoon prayers at the mosque inside the complex. Agra Fort, Fatehpur Sikri and the other monuments stay open on Fridays, so if your only day in Agra is a Friday, see those and save the Taj for another day — or see it from [Mehtab Bagh](journal/best-time-to-visit-taj-mahal.html) across the river."],
-      ["h2", "Buying tickets online"],
-      ["p", "Tickets can be booked on the ASI's official online portal, and paying online usually lets you use a faster entry line. Ticket counters at the East and West gates also sell on the day. Avoid anyone outside the gates offering to sell you tickets or telling you the online system is down — that is the most common scam in Agra."],
-      ["h2", "Which gate should you use?"],
-      ["p", "There are three gates. The East Gate, near the five-star hotels on Fatehabad Road, is usually the calmest. The West Gate is closer to the old city and gets the coach groups. The South Gate is the smallest and is often used for exit. Electric golf carts run from the parking areas to the East and West gates, since petrol vehicles are not allowed near the monument."],
-      ["h2", "What you can and cannot take inside"],
-      ["ul", [
-        "Allowed: mobile phones, cameras, a small bag, a water bottle, passport or ID",
-        "Not allowed: food, tripods, drones, large bags, tobacco and lighters, and anything sharp",
-        "Photography is fine in the gardens but not inside the tomb chamber",
-        "There is a free locker at each gate if you arrive with something you cannot take in"
-      ]],
-      ["h2", "The best time to go"],
-      ["p", "Sunrise is the best hour in almost every season — softer light, thinner crowds and cooler air. We wrote a whole piece on [the best time to visit the Taj Mahal](journal/best-time-to-visit-taj-mahal.html). If getting up at 3 am in Delhi sounds unreasonable, our [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html) handles the driving, the tickets and the queue while you sleep in the car."],
-      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "taj-mahal-day-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express"]],
-      ["faq", [
-        ["What is the Taj Mahal ticket price for foreigners?", "₹1,100 for the complex, plus ₹200 if you want to enter the main mausoleum — ₹1,300 in total. Children under 15 enter free."],
-        ["What is the Taj Mahal ticket price for Indians?", "₹50 for the complex and ₹200 extra for the main mausoleum."],
-        ["Is the Taj Mahal open on Friday?", "No. It is closed every Friday. Night viewing is also closed on Fridays."],
-        ["What time does the Taj Mahal open?", "About 30 minutes before sunrise, and it closes about 30 minutes before sunset."],
-        ["Do I need a guide inside the Taj Mahal?", "It is not compulsory, but a licensed guide turns a beautiful building into a story — and speeds you through the queues. All our Taj Mahal tours include one."]
-      ]]
-    ]
-  },
+  
   {
     slug: "same-day-agra-tour-from-delhi",
     title: "Same day Agra tour from Delhi: itinerary, cost and car vs train",
@@ -1336,7 +1262,7 @@ const BLOG_POSTS = [
     body: [
       ["p", "Agra was the capital of the Mughal empire for most of the 16th and 17th centuries, and the city is full of what the emperors left behind. Most visitors see two places and leave. If you have a full day, or better two, this is the order we would put them in. Our [Agra tours](agra-tours.html) page lists every trip that covers the city."],
       ["h2", "1. The Taj Mahal"],
-      ["p", "Built by Shah Jahan between 1631 and 1648 for his wife Mumtaz Mahal, and one of the most recognised buildings on earth. Give it at least two to three hours, and go at sunrise if you possibly can. Before you go, read our guide to [Taj Mahal ticket prices and timings](journal/taj-mahal-ticket-price-and-timings.html). Closed on Fridays."],
+      ["p", "Built by Shah Jahan between 1631 and 1648 for his wife Mumtaz Mahal, and one of the most recognised buildings on earth. Give it at least two to three hours, and go at sunrise if you possibly can. Before you go, read our guide to [Taj Mahal ticket prices and timings](journal/how-to-book-taj-mahal-tickets-online.html). Closed on Fridays."],
       ["h2", "2. Agra Fort"],
       ["p", "A UNESCO World Heritage Site in its own right: a mile and a half of red sandstone walls enclosing the palaces of Akbar, Jahangir and Shah Jahan. Look for the Musamman Burj, the octagonal tower where Shah Jahan spent his last years looking across the river at the Taj. Allow 90 minutes."],
       ["h2", "3. Itimad-ud-Daulah (the Baby Taj)"],

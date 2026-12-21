@@ -22,7 +22,9 @@ RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^([^.]+)/?$ $1.html [L]
 
 # ---- Redirects from removed journal posts (consolidated, Dec 2026) -----
-Redirect 301 /journal/delhi-to-agra-by-car.html /journal/delhi-to-agra-car-train-or-bus.html
+Redirect 301 /journal/delhi-to-agra-by-car.html /tours/taj-mahal-day-tour-from-delhi.html
+Redirect 301 /journal/delhi-to-agra-car-train-or-bus.html /tours/taj-mahal-day-tour-from-delhi.html
+Redirect 301 /journal/taj-mahal-ticket-price-and-timings.html /journal/how-to-book-taj-mahal-tickets-online.html
 Redirect 301 /journal/what-to-eat-in-agra.html /journal/best-places-to-visit-in-agra.html
 Redirect 301 /journal/mathura-vrindavan-from-agra.html /tours/mathura-vrindavan-day-tour-from-agra.html
 Redirect 301 /journal/fatehpur-sikri-from-agra.html /journal/best-places-to-visit-in-agra.html
