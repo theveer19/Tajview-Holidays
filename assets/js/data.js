@@ -85,7 +85,7 @@ const SITE = {
 
   /* Paste your real profile URLs here and the review buttons appear on the
      home page. Leave a line empty and that button stays hidden. */
-  googleReviewUrl: "",
+  googleReviewUrl: "https://share.google/lE5Lg66ijk17TJlUF",
   tripadvisorUrl: "",
   /* Paste these when the client has them — tools/build.js adds them to every page */
   googleVerification: "",   // Google Search Console "HTML tag" code
@@ -1694,6 +1694,7 @@ const TOURS = [
   },
   {
     slug: "taj-mahal-tour-by-gatimaan-express",
+    viator: "https://www.viator.com/tours/New-Delhi/Private-Taj-Mahal-Day-Tour-from-Delhi-by-Superfast-Train/d804-5680550P5",
     title: "Taj Mahal tour by Gatimaan Express train",
     cat: "same-day",
     catLabel: "Same day tour packages",
@@ -2218,6 +2219,7 @@ const TOURS = [
   },
   {
     slug: "taj-mahal-luxury-car-tour-from-delhi",
+    viator: "https://www.viator.com/tours/New-Delhi/Private-Taj-Mahal-and-Agra-Day-Tour-from-Delhi-with-5-Star-Lunch/d804-5680550P6",
     title: "Taj Mahal luxury car tour from Delhi",
     cat: "taj-mahal",
     catLabel: "Taj Mahal tour packages",

@@ -748,6 +748,7 @@ function tourDetailHTML(tour) {
         </ul>
         <div class="booking-actions">
           <a class="btn btn--rose btn--block" href="${book}" target="_blank" rel="noopener">Book on WhatsApp</a>
+          ${tour.viator ? `<a class="btn btn--outline btn--block" href="${esc(tour.viator)}" target="_blank" rel="noopener">Book on Viator — verified reviews ★</a>` : ""}
           <a class="btn btn--outline btn--block" href="contact.html?tour=${tour.slug}">Request a quotation</a>
           <a class="btn btn--outline btn--block" data-site-email href="#"></a>
         </div>
