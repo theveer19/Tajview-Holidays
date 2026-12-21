@@ -229,7 +229,7 @@ const POST_SEO = {
   "gatimaan-express-day-trip-case-study": "A Gatimaan Express Taj Day Trip, Start to Finish",
   "taj-mahal-tour-cost-from-delhi": "Taj Mahal Tour Cost from Delhi: 2027 Price Guide",
   "how-to-book-taj-mahal-tickets-online": "How to Book Taj Mahal Tickets Online (2027 Guide)",
-  "taj-mahal-ticket-price-and-timings": "Taj Mahal Ticket Price 2026 & Timings: Complete Guide",
+  "taj-mahal-ticket-price-and-timings": "Taj Mahal Tickets for Foreign Visitors: Fees, Timings & Skip-the-Line",
   "same-day-agra-tour-from-delhi": "Same Day Agra Tour from Delhi: Itinerary, Cost, Car vs Train",
   "gatimaan-express-delhi-to-agra": "Gatimaan Express Delhi to Agra: Timings & Day Trip Plan",
   "best-places-to-visit-in-agra": "12 Best Places to Visit in Agra (Local's List)",

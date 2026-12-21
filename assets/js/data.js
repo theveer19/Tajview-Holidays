@@ -593,34 +593,7 @@ const BLOG_POSTS = [
       ]]
     ]
   },
-  {
-    slug: "agra-at-new-year-and-the-holidays",
-    title: "Agra at New Year and the winter holidays: crowds, timings and booking ahead",
-    date: "2026-12-05", readMins: 5, img: "taj",
-    excerpt: "Late December and early January are the busiest days of the year at the Taj Mahal. Here is what to expect over the holidays and how to plan a smooth visit.",
-    keywords: "taj mahal new year, agra new year, taj mahal christmas, taj mahal holiday crowds, taj mahal december 31, agra winter holidays",
-    body: [
-      ["p", "The stretch from Christmas to the first week of January is the busiest time of year at the Taj Mahal. Indian and international travellers arrive together, the weather is pleasant, and the monument can be very crowded. With a little planning the holidays are still a lovely time to visit — here is what to expect, with ticket details in our [Taj Mahal ticket price and timings](journal/taj-mahal-ticket-price-and-timings.html) guide."],
-      ["h2", "What the holiday crowds are like"],
-      ["p", "Expect the heaviest crowds between about 26 December and 2 January, and on weekends through January. Queues at the gates and at the main mausoleum are longest in the late morning. The monument is still closed every Friday, as always."],
-      ["h2", "How to visit smoothly over the holidays"],
-      ["ul", [
-        "Go at opening, before the coach groups arrive",
-        "Book your tickets online in advance to skip the counter queue",
-        "Use the East Gate, which is usually calmer than the West Gate",
-        "Keep in mind that mid-December to mid-January is also the foggy season — see our [Taj Mahal in winter](journal/taj-mahal-in-winter-fog.html) guide"
-      ]],
-      ["tip", "Hotels, cars and guides all get booked out over New Year. If you are travelling in this window, arrange your tour and transport well ahead rather than leaving it to the last few days."],
-      ["h2", "A good holiday plan from Delhi"],
-      ["p", "A same-day trip works well if you start early, but an overnight in Agra lets you see the Taj at sunrise and again relaxed the next morning, away from the day-trip rush. Over a long holiday weekend, a short Golden Triangle loop is a classic choice."],
-      ["tours", ["2-days-taj-mahal-overnight-tour", "taj-mahal-sunrise-tour-from-delhi", "3-days-golden-triangle-private-tour"]],
-      ["faq", [
-        ["Is the Taj Mahal crowded at New Year?", "Yes. Late December to the first week of January is the busiest time of year. Go at opening and book tickets online to avoid the worst of the queues."],
-        ["Is the Taj Mahal open on 25 December and 1 January?", "Yes, it is open on those dates. It is only closed on Fridays, every week of the year."],
-        ["Should I book a tour in advance for the holidays?", "Yes. Cars, guides and hotels fill up over the New Year period, so arrange everything well ahead."]
-      ]]
-    ]
-  },
+  
   {
     slug: "taj-mahal-sunrise-vs-sunset",
     title: "Taj Mahal sunrise vs sunset: which is better?",
@@ -711,74 +684,8 @@ const BLOG_POSTS = [
       ]]
     ]
   },
-  {
-    slug: "agra-fort-guide",
-    title: "Agra Fort guide: tickets, timings and what to see",
-    date: "2026-11-27", readMins: 6, img: "agraFortPalace",
-    excerpt: "Agra Fort is the great Mughal palace-fortress beside the Taj Mahal — open every day, including Fridays. Here are the tickets, timings and the parts not to miss.",
-    keywords: "agra fort, agra fort ticket price, agra fort timings, agra fort entry fee, red fort agra, what to see in agra fort",
-    body: [
-      ["p", "A short drive from the Taj Mahal stands Agra Fort, the red-sandstone palace-fortress from which the Mughal emperors ruled much of India. It is grand, far less crowded than the Taj, and open every day — which makes it the perfect pairing, especially on Fridays when the Taj is closed. Here is how to visit, with the two sights combined in our [Agra local sightseeing tour](tours/agra-local-sightseeing-tour.html)."],
-      ["h2", "Agra Fort tickets and timings"],
-      ["ul", [
-        "Indian citizens: around ₹50",
-        "Foreign nationals: around ₹650",
-        "Children under 15: free",
-        "Open daily, about 6 am to 6 pm, including Fridays"
-      ]],
-      ["p", "Prices are set by the authorities and revised from time to time; on our tours the ticket is bought for you at the current rate. You can also book online to skip the counter queue."],
-      ["h2", "What to see inside"],
-      ["ul", [
-        "Jahangiri Mahal, the beautiful red-sandstone palace",
-        "Khas Mahal and the marble pavilions overlooking the river",
-        "Musamman Burj, the tower where Shah Jahan was held, with its view of the Taj",
-        "Diwan-i-Am and Diwan-i-Khas, the halls of public and private audience"
-      ]],
-      ["tip", "Visit Agra Fort in the afternoon, after the Taj Mahal. The light on the river side is lovely late in the day, and you will have seen the Taj at its quiet best in the morning."],
-      ["h2", "How long to spend"],
-      ["p", "Allow about an hour and a half. A guide brings the Mughal history alive and points out the view of the Taj Mahal from the fort walls — one of the finest in Agra."],
-      ["tours", ["agra-local-sightseeing-tour", "taj-mahal-day-tour-from-delhi", "2-days-taj-mahal-overnight-tour"]],
-      ["faq", [
-        ["What is the Agra Fort ticket price?", "Around ₹50 for Indian visitors and about ₹650 for foreign nationals, with children under 15 free. Prices are revised from time to time."],
-        ["Is Agra Fort open on Fridays?", "Yes. Unlike the Taj Mahal, Agra Fort is open every day of the week."],
-        ["How much time do you need at Agra Fort?", "About an hour and a half is enough to see the main palaces and the view of the Taj from the walls."]
-      ]]
-    ]
-  },
-  {
-    slug: "taj-mahal-photography-guide",
-    title: "Taj Mahal photography: best spots, timing and camera rules",
-    date: "2026-11-25", readMins: 6, img: "mehtabBagh",
-    excerpt: "Where to get the best photographs of the Taj Mahal, the right time of day for the light, and the camera rules you need to know before you go.",
-    keywords: "taj mahal photography, best taj mahal photo spots, taj mahal camera rules, taj mahal photo tips, mehtab bagh taj mahal",
-    body: [
-      ["p", "The Taj Mahal is one of the most photographed buildings on earth, and with a little planning you can come away with far better pictures than the crowd at the main gate. Here are the best spots, the right timing, and the rules on what you can bring. For the light, pair this with our [sunrise vs sunset](journal/taj-mahal-sunrise-vs-sunset.html) guide."],
-      ["h2", "The best photo spots"],
-      ["ul", [
-        "The classic view from the great gate as you enter, framed in the archway",
-        "The Diana bench on the central platform — go early to get it without crowds",
-        "The reflecting pool, for the mirror image when the water is still",
-        "Mehtab Bagh, the garden across the river, for the Taj at sunset with no crowds",
-        "Agra Fort, for the distant view the emperor himself had"
-      ]],
-      ["h2", "Timing and light"],
-      ["p", "Sunrise gives soft, warm light and the thinnest crowds. The marble changes colour through the day — pinkish at dawn, bright white at midday, golden at dusk. In winter, remember that morning fog can hide the dome until later; see our [Taj Mahal in winter](journal/taj-mahal-in-winter-fog.html) guide."],
-      ["h2", "Camera rules to know"],
-      ["ul", [
-        "Phones and cameras are fine in the gardens and grounds",
-        "No photography inside the main mausoleum (the tomb chamber)",
-        "Tripods and drones are not allowed",
-        "Large bags are not allowed inside; there are free lockers at the gates"
-      ]],
-      ["tip", "Arrive at opening and walk straight to the platform before the crowds build. Ten minutes early can be the difference between a clean shot and a sea of people."],
-      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "taj-mahal-day-tour-from-delhi", "taj-mahal-luxury-car-tour-from-delhi"]],
-      ["faq", [
-        ["Can you take photos inside the Taj Mahal?", "Yes in the gardens and grounds, but not inside the main mausoleum (the tomb chamber). Tripods and drones are not allowed anywhere."],
-        ["Where is the best place to photograph the Taj Mahal?", "The entrance archway, the central platform at sunrise, the reflecting pool, and Mehtab Bagh across the river at sunset."],
-        ["What time of day is best for Taj Mahal photos?", "Sunrise for soft light and few crowds. In winter, fog can delay a clear view until later in the morning."]
-      ]]
-    ]
-  },
+  
+  
   {
     slug: "what-to-wear-to-the-taj-mahal",
     title: "What to wear to the Taj Mahal: dress code, shoes and winter layers",
@@ -1068,7 +975,7 @@ const BLOG_POSTS = [
     body: [
       ["p", "Agra is about 230 km from Delhi, and for a Taj Mahal trip there are three realistic ways to cover it: a private car on the Yamuna Expressway, the Gatimaan Express train, or a bus. This is an honest comparison of time, cost and comfort, and which one fits which kind of traveller."],
       ["h2", "By private car"],
-      ["p", "About three hours each way on the Yamuna Expressway, door to door from any Delhi address. A private car is the most flexible option: you leave when you like, stop when you like, and the same driver waits for you in Agra. For a one-day Taj trip it is usually the best balance of cost, comfort and control. The route and timing are covered in our piece on [Delhi to Agra by car](journal/delhi-to-agra-by-car.html)."],
+      ["p", "About three hours each way on the Yamuna Expressway, door to door from any Delhi address. A private car is the most flexible option: you leave when you like, stop when you like, and the same driver waits for you in Agra. For a one-day Taj trip it is usually the best balance of cost, comfort and control. The route and timing are covered in our piece on [Delhi to Agra by car](journal/delhi-to-agra-car-train-or-bus.html)."],
       ["h2", "By Gatimaan Express train"],
       ["p", "India's fastest train covers Delhi to Agra in about 100 minutes. It is comfortable, air-conditioned and avoids the road entirely, which makes it ideal in the winter fog season or for anyone who dislikes long car journeys. The trade-off is a fixed timetable and limited seats, so it needs booking ahead. Our [Gatimaan Express day-trip guide](journal/gatimaan-express-delhi-to-agra.html) has the timings."],
       ["h2", "By bus"],
@@ -1285,10 +1192,10 @@ const BLOG_POSTS = [
   },
   {
     slug: "taj-mahal-ticket-price-and-timings",
-    title: "Taj Mahal ticket price and timings: the complete guide for 2026",
+    title: "Taj Mahal tickets and timings: a 2026 guide for international visitors",
     date: "2026-10-14", readMins: 7, img: "taj",
     excerpt: "Entry fees for Indians, SAARC visitors and foreigners, the extra mausoleum ticket, opening hours, the Friday closure and what you can and cannot take inside.",
-    keywords: "taj mahal ticket price, taj mahal timings, taj mahal entry fee for foreigners, taj mahal ticket online, taj mahal closed on friday",
+    keywords: "taj mahal entry fee for foreigners, taj mahal ticket price for foreigners, taj mahal tickets, taj mahal timings, skip the line taj mahal, taj mahal foreign tourist ticket",
     body: [
       ["p", "Most people plan a Taj Mahal visit around one question: how much does it cost to get in, and when is it open? The answers are simple, but there are a few details — the separate mausoleum ticket, the Friday closure, the cut-off time at the ticket window — that catch visitors out every day. This guide covers all of it, as we explain it to our own guests before every [Taj Mahal tour](taj-mahal-tour-packages.html)."],
       ["h2", "Taj Mahal ticket price"],
@@ -1304,7 +1211,7 @@ const BLOG_POSTS = [
       ["tip", "Fees are revised from time to time. On our tours we buy the tickets for you at the current rate, so the price you are quoted already covers them."],
       ["h2", "Taj Mahal opening hours"],
       ["p", "The Taj Mahal opens about thirty minutes before sunrise and closes about thirty minutes before sunset. In practice that means roughly 6 am to 6:30 pm in summer and 6:45 am to 5:30 pm in the depth of winter. Ticket windows open an hour before sunrise and stop selling 45 minutes before sunset — arrive later than that and you will not get in, even with daylight left."],
-      ["p", "The single most important rule: the Taj Mahal is closed every Friday for afternoon prayers at the mosque inside the complex. Agra Fort, Fatehpur Sikri and the other monuments stay open on Fridays, so if your only day in Agra is a Friday, see those and save the Taj for another day — or see it from [Mehtab Bagh](journal/taj-mahal-night-viewing.html) across the river."],
+      ["p", "The single most important rule: the Taj Mahal is closed every Friday for afternoon prayers at the mosque inside the complex. Agra Fort, Fatehpur Sikri and the other monuments stay open on Fridays, so if your only day in Agra is a Friday, see those and save the Taj for another day — or see it from [Mehtab Bagh](journal/best-time-to-visit-taj-mahal.html) across the river."],
       ["h2", "Buying tickets online"],
       ["p", "Tickets can be booked on the ASI's official online portal, and paying online usually lets you use a faster entry line. Ticket counters at the East and West gates also sell on the day. Avoid anyone outside the gates offering to sell you tickets or telling you the online system is down — that is the most common scam in Agra."],
       ["h2", "Which gate should you use?"],
@@ -1439,11 +1346,11 @@ const BLOG_POSTS = [
       ["h2", "5. Akbar's Tomb, Sikandra"],
       ["p", "On the Delhi road, ten kilometres from the centre. A vast gateway, a five-storey tomb mixing Hindu, Islamic and Christian motifs, and gardens full of blackbuck and peacocks. It is an easy stop on the way in from Delhi."],
       ["h2", "6. Fatehpur Sikri"],
-      ["p", "Akbar's abandoned red sandstone capital, 40 km west of Agra. It deserves half a day; we wrote a separate guide on [visiting Fatehpur Sikri from Agra](journal/fatehpur-sikri-from-agra.html)."],
+      ["p", "Akbar's abandoned red sandstone capital, 40 km west of Agra. It deserves half a day; it features in our guide to [the best places to visit in Agra](journal/best-places-to-visit-in-agra.html)."],
       ["h2", "7. Jama Masjid, Agra"],
       ["p", "Built in 1648 by Shah Jahan's daughter Jahanara, facing the Agra Fort across the old city. Step inside for the courtyard, then walk out into the bazaars around it."],
       ["h2", "8. Kinari Bazaar and the old city"],
-      ["p", "Lanes of wedding trims, spices, shoes and sweets. Go with someone who knows the way and try the petha and dalmoth Agra is known for — more in our [Agra food guide](journal/what-to-eat-in-agra.html)."],
+      ["p", "Lanes of wedding trims, spices, shoes and sweets. Go with someone who knows the way and try the petha and dalmoth Agra is known for — see our [guide to the best places in Agra](journal/best-places-to-visit-in-agra.html)."],
       ["h2", "9. Chini ka Rauza"],
       ["p", "A tomb covered in glazed Persian tiles, rare in India and mostly overlooked. Ten minutes from the Baby Taj."],
       ["h2", "10. Ram Bagh"],
@@ -1462,193 +1369,11 @@ const BLOG_POSTS = [
       ]]
     ]
   },
-  {
-    slug: "taj-mahal-night-viewing",
-    title: "Taj Mahal night viewing: full moon dates, tickets and rules",
-    date: "2026-09-28", readMins: 5, img: "mehtabBagh",
-    excerpt: "The Taj Mahal opens at night for five nights around each full moon. How the slots work, what tickets cost, and the best alternatives if you cannot get one.",
-    keywords: "taj mahal night view, taj mahal full moon, taj mahal night viewing ticket, taj mahal moonlight",
-    body: [
-      ["p", "On five nights a month the Taj Mahal opens after dark: the night of the full moon and the two nights either side of it. Seeing the white marble under moonlight is something people travel a long way for — but it is tightly controlled, and the details matter."],
-      ["h2", "How night viewing works"],
-      ["ul", [
-        "Five nights a month: full moon night, plus two nights before and two after",
-        "Between 8:00 pm and midnight, in eight half-hour batches of up to 50 people",
-        "You view the Taj from the Red Sandstone platform at the main gate — you do not go up to the mausoleum",
-        "Report to Shilpgram, near the East Gate, half an hour before your slot for the security check",
-        "Closed on Fridays and throughout the month of Ramzan"
-      ]],
-      ["h2", "Night viewing ticket price"],
-      ["ul", [
-        "Indian adults: ₹510",
-        "Foreign adults: ₹750",
-        "Children aged 3 to 15: ₹500"
-      ]],
-      ["p", "Tickets are sold online through the ASI's official portal and usually go a day or so before the date. Carry the same ID you booked with — it is checked."],
-      ["h2", "Is it worth it?"],
-      ["p", "Honestly, it depends on the sky. On a clear night the dome glows; on a hazy winter night you may see a pale outline at a distance. Because you stay at the gate, it is a view rather than a visit. Most of our guests who do it love it — but we always pair it with a daytime or sunrise visit, never instead of one."],
-      ["h2", "Three alternatives"],
-      ["ul", [
-        "Sunset from Mehtab Bagh, across the river — golden light and almost nobody else",
-        "A rooftop restaurant near the East Gate for a view of the dome after dark",
-        "The [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html) — the most beautiful hour of all, every day except Friday"
-      ]],
-      ["tours", ["2-days-taj-mahal-overnight-tour", "taj-mahal-sunrise-tour-from-delhi"]],
-      ["faq", [
-        ["Can you see the Taj Mahal at night?", "Yes, on five nights around each full moon, between 8 pm and midnight, except on Fridays and during Ramzan."],
-        ["How much is the Taj Mahal night ticket?", "₹510 for Indian adults, ₹750 for foreign adults and ₹500 for children aged 3 to 15."],
-        ["Can you go inside the mausoleum at night?", "No. Night viewing is from the platform near the main gate only."]
-      ]]
-    ]
-  },
-  {
-    slug: "delhi-to-agra-by-car",
-    title: "Delhi to Agra by car: distance, time, the Yamuna Expressway and stops",
-    date: "2026-09-24", readMins: 6, img: "privateCar",
-    excerpt: "How long the drive really takes, what the expressway is like, where to stop on the way and why a private car with a local driver beats self-drive.",
-    keywords: "delhi to agra by car, delhi to agra distance, yamuna expressway, delhi to agra taxi, agra cab from delhi",
-    body: [
-      ["p", "Delhi to Agra is about 230 km by road. Most of it is the Yamuna Expressway, a six-lane, access-controlled highway that runs 165 km from Greater Noida to the edge of Agra. On a normal morning the whole drive takes three to three and a half hours."],
-      ["h2", "The route"],
-      ["ol", [
-        "Central Delhi to the DND Flyway or Kalindi Kunj, then onto the Noida–Greater Noida Expressway",
-        "Join the Yamuna Expressway at Pari Chowk, Greater Noida",
-        "165 km of expressway past Jewar and Mathura",
-        "Exit at Agra and into the city via the inner ring road — 20 to 30 minutes to the Taj Mahal's East Gate"
-      ]],
-      ["p", "From Gurgaon, the route goes via the Faridabad–Noida link or the KMP Expressway, adding thirty to forty minutes."],
-      ["h2", "How long does it take?"],
-      ["p", "Leaving central Delhi at 6 am, you are usually at the Taj Mahal before 10. Leave at 8 and city traffic can add an hour. Coming back, the evening rush into Delhi is the slowest part of the day. That is why our [same day tours](same-day-tour-packages.html) leave early."],
-      ["h2", "Tolls, speed and safety"],
-      ["ul", [
-        "There are toll plazas on the expressway and the Noida approach — FASTag is mandatory on Indian highways",
-        "Speed limits are enforced by cameras along the expressway",
-        "Fog in December and January can slow early-morning drives sharply; a good driver knows when to wait",
-        "Food courts and fuel stations sit at regular intervals along the expressway"
-      ]],
-      ["h2", "Worth stopping on the way"],
-      ["ul", [
-        "Mathura and Vrindavan, the birthplace and childhood home of Krishna — see our [Mathura Vrindavan guide](journal/mathura-vrindavan-from-agra.html)",
-        "Akbar's Tomb at Sikandra, on the edge of Agra",
-        "The Wildlife SOS elephant conservation centre near Mathura"
-      ]],
-      ["h2", "Self-drive or a car with driver?"],
-      ["p", "We would always say a car with a driver. North Indian traffic is its own language, parking at the Taj is controlled and confusing for first-timers, and a driver who does this road every week knows where the fog sits and which dhaba is clean. Our [car rental with driver](car-rent.html) covers sedans, SUVs, Tempo Travellers and luxury cars, with tolls, parking and driver allowance included."],
-      ["tours", ["taj-mahal-day-tour-from-delhi", "delhi-and-agra-2-day-private-tour"]],
-      ["faq", [
-        ["What is the distance from Delhi to Agra by road?", "About 230 km from central Delhi, most of it on the Yamuna Expressway."],
-        ["How long does Delhi to Agra take by car?", "Three to three and a half hours in normal conditions, longer in rush hour or winter fog."],
-        ["Is there a taxi from Delhi to Agra and back in one day?", "Yes. Our same day tours include the car, driver, tolls and parking, with a guide in Agra."]
-      ]]
-    ]
-  },
-  {
-    slug: "fatehpur-sikri-from-agra",
-    title: "Fatehpur Sikri from Agra: how to visit Akbar's abandoned city",
-    date: "2026-09-20", readMins: 6, img: "fatehpurSikri",
-    excerpt: "A whole Mughal capital in red sandstone, built and left within a generation. Distance from Agra, tickets, what to see and how to fit it into a day.",
-    keywords: "fatehpur sikri, fatehpur sikri from agra, buland darwaza, fatehpur sikri ticket price, agra to fatehpur sikri distance",
-    body: [
-      ["p", "Fatehpur Sikri is 37 km west of Agra — about an hour by car. The emperor Akbar built it in the 1570s as his new capital, in thanks for the birth of a son foretold by the Sufi saint Salim Chishti. Within fifteen years the court had moved on. What remains is a complete royal city in red sandstone, now a UNESCO World Heritage Site and one of the best-preserved Mughal sites in India."],
-      ["h2", "Two halves: the palace and the mosque"],
-      ["p", "The site has two parts. The royal complex — the palaces, courts and audience halls — is ticketed. The Jama Masjid and the tomb of Salim Chishti, next door, are a living place of worship and free to enter."],
-      ["h3", "In the royal complex"],
-      ["ul", [
-        "Diwan-i-Aam, the hall of public audience",
-        "Diwan-i-Khas, with its single carved pillar where Akbar is said to have debated with scholars of every faith",
-        "Panch Mahal, a five-storey open pavilion stepping up like a wedding cake",
-        "Jodha Bai's palace, the largest of the residences, mixing Hindu and Islamic design",
-        "The Anup Talao pool and the Pachisi court, laid out like a giant game board"
-      ]],
-      ["h3", "In the mosque complex"],
-      ["ul", [
-        "Buland Darwaza, the 54-metre victory gate — one of the tallest gateways in the world",
-        "The white marble tomb of Salim Chishti, where visitors tie threads to the screens with a wish",
-        "The Jama Masjid courtyard, one of the largest in India"
-      ]],
-      ["h2", "Fatehpur Sikri ticket price and timings"],
-      ["p", "The ASI's published rate for the royal complex is ₹50 for Indians and ₹610 for foreign visitors, with children under 15 free. It is open from sunrise to sunset every day, including Fridays — which makes it a good Friday plan when the Taj Mahal is closed."],
-      ["tip", "Unofficial 'guides' gather at the Buland Darwaza steps. If you are not with a licensed guide, a polite and firm no is enough."],
-      ["h2", "How to fit it in"],
-      ["p", "Most people see Fatehpur Sikri on the road between Agra and Jaipur — it sits right on the route, so it costs very little extra time. Our [Golden Triangle tours](golden-triangle-tour-packages.html) and the [same day Agra tour from Jaipur](tours/same-day-agra-tour-from-jaipur.html) stop here. From Agra itself, a half-day trip works well in the morning before the heat."],
-      ["tours", ["3-days-golden-triangle-private-tour", "same-day-agra-tour-from-jaipur", "agra-local-sightseeing-tour"]],
-      ["faq", [
-        ["How far is Fatehpur Sikri from Agra?", "About 37 km — an hour by car."],
-        ["How much time do I need at Fatehpur Sikri?", "Two hours covers both the royal complex and the mosque with a guide."],
-        ["Is Fatehpur Sikri open on Friday?", "Yes. It is open every day from sunrise to sunset."]
-      ]]
-    ]
-  },
-  {
-    slug: "mathura-vrindavan-from-agra",
-    title: "Mathura and Vrindavan day trip from Agra: temples, timings and tips",
-    date: "2026-09-16", readMins: 7, img: "premMandir",
-    excerpt: "Krishna's birthplace and the town where he grew up, an hour from Agra. Which temples to see, when they open, and how to combine them with the Taj Mahal.",
-    keywords: "mathura vrindavan tour, agra to mathura vrindavan, mathura vrindavan day trip, prem mandir, banke bihari temple, agra mathura vrindavan tour package",
-    body: [
-      ["p", "Mathura is about 55 km from Agra on the Delhi road, and Vrindavan is 12 km beyond it. Together they are the heart of Braj, the land of Krishna's childhood, and one of the most loved pilgrimage regions in India. A day trip from Agra — or a stop on the way from Delhi — fits both in comfortably."],
-      ["h2", "In Mathura"],
-      ["ul", [
-        "Shri Krishna Janmabhoomi, built over the site held to be Krishna's birthplace",
-        "Dwarkadhish Temple, in the old city, famous for its painted ceilings and swing festival",
-        "Vishram Ghat on the Yamuna, where an evening aarti is held with lamps and bells"
-      ]],
-      ["h2", "In Vrindavan"],
-      ["ul", [
-        "Banke Bihari Temple, the most revered shrine in Vrindavan and usually packed with devotees",
-        "Prem Mandir, a white marble temple that lights up in changing colours every evening",
-        "ISKCON's Krishna Balaram Mandir, calm and welcoming to visitors from abroad",
-        "Radha Raman and Nidhivan, among the oldest and most atmospheric sites in town"
-      ]],
-      ["h2", "Temple timings: plan around the midday break"],
-      ["p", "Most Vrindavan temples close in the middle of the day — usually from about noon until 4 or 5 pm — and timings shift between summer and winter. Banke Bihari in particular keeps short opening windows. The best plan is to arrive by 9 am or after 4:30 pm, and to see Prem Mandir as the lights come on after dark."],
-      ["tip", "Phones and cameras are not allowed inside some temples, including the Krishna Janmabhoomi complex. Leave them in the car with your driver."],
-      ["h2", "Holi in Braj"],
-      ["p", "Holi here is celebrated for a week or more, from the Lathmar Holi of Barsana and Nandgaon to the flower Holi at Banke Bihari. It is unforgettable and very crowded — book cars and hotels well ahead and ask us about the safest way to see it."],
-      ["h2", "How to combine it with the Taj Mahal"],
-      ["ul", [
-        "From Agra: a full day — Mathura in the morning, Vrindavan in the afternoon, back by 9 pm after Prem Mandir",
-        "From Delhi to Agra: stop in Vrindavan and Mathura on the way, reaching Agra in the evening",
-        "With the elephants: the Wildlife SOS elephant centre is just outside Mathura — see our [sunrise tour with elephant conservation](tours/taj-mahal-sunrise-with-elephant-conservation.html)"
-      ]],
-      ["tours", ["mathura-vrindavan-day-tour-from-agra", "taj-mahal-sunrise-with-elephant-conservation"]],
-      ["faq", [
-        ["How far is Mathura from Agra?", "About 55 km, roughly an hour and a quarter by car. Vrindavan is another 12 km."],
-        ["Can I do Agra, Mathura and Vrindavan in one day?", "From Delhi it is a very long day. We recommend Mathura and Vrindavan on the way to Agra, with an overnight stay and the Taj Mahal at sunrise the next morning."],
-        ["What is the dress code for the temples?", "Modest clothing covering shoulders and knees. Shoes are left outside, so wear something easy to slip off."]
-      ]]
-    ]
-  },
-  {
-    slug: "what-to-eat-in-agra",
-    title: "What to eat in Agra: petha, bedai, dalmoth and Mughlai food",
-    date: "2026-09-12", readMins: 5, img: "craftsShop",
-    excerpt: "The sweets, breakfasts and Mughlai dishes Agra is known for, where locals eat them and how to eat street food safely on a short visit.",
-    keywords: "agra food, famous food of agra, agra petha, bedai jalebi agra, street food agra, where to eat in agra",
-    body: [
-      ["p", "Agra's food is as Mughal as its monuments. The kitchens that fed the emperors left rich, slow-cooked dishes behind, and the old city has kept its own breakfasts and sweets for centuries. Here is what to look for."],
-      ["h2", "Petha"],
-      ["p", "Agra's most famous sweet: translucent pieces of ash gourd cooked in sugar syrup. The plain white one is the classic; kesar (saffron), paan and chocolate versions are everywhere now. Boxes of petha are the standard gift to take home, and the shops along the main roads near the Taj sell little else."],
-      ["h2", "Bedai and jalebi"],
-      ["p", "The old-city breakfast: bedai, a crisp fried bread stuffed with spiced lentils, served with a sharp potato curry, followed by hot jalebi straight from the oil. It is eaten standing up before 10 am, and it is the best rupee-for-flavour meal in Agra."],
-      ["h2", "Dalmoth"],
-      ["p", "A spiced, crunchy mix of fried lentils and nuts, Agra's savoury answer to petha. It keeps well and travels well."],
-      ["h2", "Mughlai food"],
-      ["p", "Korma, biryani, kebabs and breads cooked in tandoors — Agra does them in the old style. For a special evening, the five-star hotels near the Taj's East Gate serve excellent Mughlai menus, some with a view of the dome."],
-      ["h2", "Eating street food safely"],
-      ["ul", [
-        "Choose stalls that are busy with locals and cook to order in front of you",
-        "Eat food that is hot, fried or freshly cooked; skip cut fruit and salads on the street",
-        "Drink sealed bottled water; our cars carry it for you all day",
-        "Ask your guide — on our tours they will happily point you to the places they eat themselves"
-      ]],
-      ["tours", ["agra-local-sightseeing-tour", "2-days-taj-mahal-overnight-tour"]],
-      ["faq", [
-        ["What is Agra famous for in food?", "Petha (an ash gourd sweet), dalmoth, the bedai and jalebi breakfast, and Mughlai dishes like korma and kebabs."],
-        ["Where can I buy petha in Agra?", "Sweet shops across the city and along the roads leading to the Taj Mahal sell petha in gift boxes."]
-      ]]
-    ]
-  },
+  
+  
+  
+  
+  
   {
     slug: "taj-mahal-guide-and-avoiding-touts",
     title: "Hiring a Taj Mahal guide in Agra, and how to avoid the touts",

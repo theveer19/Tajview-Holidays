@@ -845,14 +845,14 @@ function postBodyHTML(post) {
 
 /* Conversion CTA shown at the end of every article (static build + client) */
 function postCtaHTML(post) {
-  const msg = "Hello Tajview Holidays, I just read your guide and would like to plan a private Taj Mahal tour. Please share options and a quote.";
+  const msg = "Hello Tajview Holidays, I am planning a trip to India and would like a private Taj Mahal tour. Please share options and a quote.";
   return `
     <aside class="post-cta" style="margin:2.5rem 0 1rem;padding:1.75rem 1.5rem;border:1px solid #e6e1d4;border-radius:16px;background:#faf6ec;text-align:center">
-      <h2 style="margin:0 0 .5rem">Planning your Taj Mahal trip?</h2>
-      <p style="max-width:54ch;margin:0 auto 1.25rem;color:#4a4a4a">Tajview Holidays is a local Agra tour operator since 2000. Get a private Taj Mahal &amp; Agra tour with a car, driver and licensed guide — fixed written prices, hotel pickup and 24/7 WhatsApp support.</p>
+      <h2 style="margin:0 0 .5rem">Visiting from abroad? Let us handle the Taj Mahal for you</h2>
+      <p style="max-width:56ch;margin:0 auto 1.25rem;color:#4a4a4a">Tajview Holidays is a licensed Agra tour operator, running private tours for international travellers since 2000 — an English-speaking guide, a private air-conditioned car with hotel pickup from Delhi or Agra, skip-the-hassle ticketing, fixed prices in writing and 24/7 WhatsApp support. No commission shops, no deposit to hold a date.</p>
       <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center">
-        <a class="btn btn--gold" href="taj-mahal-tour-packages.html">View Taj Mahal tours</a>
-        <a class="btn btn--rose" href="${waLink(msg)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+        <a class="btn btn--gold" href="taj-mahal-tour-packages.html">See private Taj Mahal tours</a>
+        <a class="btn btn--rose" href="${waLink(msg)}" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
       </div>
     </aside>`;
 }
