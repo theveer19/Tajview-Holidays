@@ -5,11 +5,9 @@
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
 
-    { "source": "/journal/delhi-to-agra-by-car.html", "destination": "/tours/taj-mahal-day-tour-from-delhi.html", "permanent": true },
-    { "source": "/journal/delhi-to-agra-car-train-or-bus.html", "destination": "/tours/taj-mahal-day-tour-from-delhi.html", "permanent": true },
-    { "source": "/journal/taj-mahal-ticket-price-and-timings.html", "destination": "/journal/how-to-book-taj-mahal-tickets-online.html", "permanent": true },
+    { "source": "/journal/delhi-to-agra-by-car.html", "destination": "/journal/delhi-to-agra-car-train-or-bus.html", "permanent": true },
     { "source": "/journal/what-to-eat-in-agra.html", "destination": "/journal/best-places-to-visit-in-agra.html", "permanent": true },
-    { "source": "/journal/mathura-vrindavan-from-agra.html", "destination": "/tours/mathura-vrindavan-day-tour-from-agra.html", "permanent": true },
+    { "source": "/journal/mathura-vrindavan-from-agra.html", "destination": "/journal/best-places-to-visit-in-agra.html", "permanent": true },
     { "source": "/journal/fatehpur-sikri-from-agra.html", "destination": "/journal/best-places-to-visit-in-agra.html", "permanent": true },
     { "source": "/journal/agra-fort-guide.html", "destination": "/journal/best-places-to-visit-in-agra.html", "permanent": true },
     { "source": "/journal/taj-mahal-night-viewing.html", "destination": "/journal/best-time-to-visit-taj-mahal.html", "permanent": true },
