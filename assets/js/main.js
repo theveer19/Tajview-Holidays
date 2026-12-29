@@ -1,6 +1,7 @@
 /* ==========================================================================
    Tajview Holidays — behaviour
-   Depends on data.js (SITE, TOURS, COLLECTIONS, CITIES, REVIEWS, PARTNERS)
+   Depends on site-data.js, the light copy of data.js written by tools/build.js.
+   All page content is already in the HTML. This file only adds behaviour.
    ========================================================================== */
 
 /* Prices are stored in rupees. money() returns a span the currency switcher can
@@ -15,22 +16,6 @@ const esc = str => String(str).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&l
    so these root-relative paths work from anywhere on the site. */
 const tourUrl = slug => "tours/" + slug + ".html";
 const postUrl = slug => "journal/" + slug + ".html";
-/* [link text](url) inside article paragraphs */
-const inline = str => esc(str).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
-
-/* ------------------------------------------------- responsive images -- */
-/* Every photo exists at 800w and 1600w. This builds the <img> so the browser
-   picks the smaller file on a phone and the larger one on a wide screen. */
-function photo(base, alt, sizes, opts) {
-  opts = opts || {};
-  if (/\.(svg|png|jpe?g|webp)$/i.test(base)) {
-    return `<img src="${base}" alt="${esc(alt)}" decoding="async"` +
-           (opts.eager ? ' fetchpriority="high">' : ' loading="lazy">');
-  }
-  const eager = opts.eager ? ' fetchpriority="high"' : ' loading="lazy"';
-  return `<img src="${base}-800.webp" srcset="${base}-800.webp 800w, ${base}-1600.webp 1600w" ` +
-         `sizes="${sizes}" alt="${esc(alt)}" decoding="async"${eager}>`;
-}
 
 /* ------------------------------------------- currency and language tools -- */
 const CURRENCIES = {
@@ -197,9 +182,25 @@ function initHeader() {
   }
 
   if (toggle && nav) {
-    toggle.addEventListener("click", () => {
-      const open = nav.classList.toggle("is-open");
+    const setNav = open => {
+      nav.classList.toggle("is-open", open);
+      document.documentElement.classList.toggle("nav-open", open);
       toggle.setAttribute("aria-expanded", String(open));
+      if (lenis) open ? lenis.stop() : lenis.start();
+    };
+    toggle.addEventListener("click", () => setNav(!nav.classList.contains("is-open")));
+    /* Back to a wide screen, or on to another page: never leave the panel open */
+    window.matchMedia("(min-width: 1181px)").addEventListener("change", () => setNav(false));
+    window.addEventListener("pageshow", () => setNav(false));
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { setNav(false); toggle.focus(); }
+      /* keep Tab inside the open panel */
+      if (e.key === "Tab" && nav.classList.contains("is-open")) {
+        const f = [toggle].concat(qsa("a, button, select", nav).filter(x => x.offsetParent !== null));
+        const i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+        else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
+      }
     });
   }
 
@@ -215,7 +216,7 @@ function initHeader() {
 
   /* Hover only where hovering means something: a real pointer on a wide screen.
      Touch devices report (hover: none) and keep the tap behaviour below. */
-  const canHover = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 901px)");
+  const canHover = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 1181px)");
   let closeTimer;
 
   qsa(".has-sub").forEach(item => {
@@ -256,7 +257,8 @@ function initHeader() {
       const parent = btn.closest(".has-sub");
       const wasOpen = parent.classList.contains("is-open");
       closeAllMenus(parent);
-      setMenu(parent, !wasOpen);
+      /* with a mouse, hovering has already opened it: a click must not shut it again */
+      setMenu(parent, e.detail > 0 && canHover.matches ? true : !wasOpen);
     });
   });
 
@@ -272,10 +274,6 @@ function initHeader() {
   document.addEventListener("keydown", e => {
     if (e.key === "Escape") {
       closeAllMenus();
-      if (nav && nav.classList.contains("is-open")) {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-      }
     }
   });
 
@@ -307,166 +305,6 @@ function initCardLinks() {
   });
 }
 
-/* --------------------------------------------------------- tour cards -- */
-function tourCard(tour) {
-  const book = waLink(`Hello Tajview Holidays, I would like to book the ${tour.title}. Please share availability and the final quotation.`);
-  return `
-    <article class="tour-card" data-href="${tourUrl(tour.slug)}">
-      <a class="tour-card__media" href="${tourUrl(tour.slug)}" aria-label="View the ${esc(tour.title)}">
-        ${photo(tour.img, tour.title, "(max-width: 700px) 100vw, 360px")}
-        <span class="tour-card__days">${esc(tour.durationLabel)}</span>
-        <span class="tour-card__route">${esc(tour.route)}</span>
-        <span class="tour-card__view" aria-hidden="true">View tour</span>
-      </a>
-      <div class="tour-card__body">
-        <h3><a href="${tourUrl(tour.slug)}">${esc(tour.title)}</a></h3>
-        <p>${esc(tour.summary)}</p>
-        <div class="tour-card__meta">
-          <div class="tour-card__price">
-            <b>${money(tour.price)}</b>
-            <span>per person, private tour</span>
-          </div>
-          <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="${tourUrl(tour.slug)}">View tour</a>
-            <a class="btn btn--rose btn--sm" href="${book}" target="_blank" rel="noopener">Book</a>
-          </div>
-        </div>
-      </div>
-    </article>`;
-}
-
-const FEATURED = ["taj-mahal-day-tour-from-delhi", "taj-mahal-sunrise-tour-from-delhi", "taj-mahal-tour-by-gatimaan-express",
-                  "3-days-golden-triangle-private-tour", "taj-mahal-luxury-car-tour-from-delhi",
-                  "13-days-classic-rajasthan-cultural-tour"];
-const featuredToursHTML = () => FEATURED.map(s => TOURS.find(t => t.slug === s)).filter(Boolean).map(tourCard).join("");
-const gtToursHTML = () => TOURS.filter(t => t.cat === "golden-triangle").map(tourCard).join("");
-
-function renderFeaturedTours() {
-  const host = qs("#featuredTours");
-  if (host) host.innerHTML = featuredToursHTML();
-}
-
-function renderGoldenTriangle() {
-  const host = qs("#gtTours");
-  if (!host) return;
-  host.innerHTML = gtToursHTML();
-}
-
-/* -------------------------------------------------- home page sections -- */
-function renderCollections() {
-  const host = qs("#collections");
-  if (host) host.innerHTML = collectionsHTML();
-}
-function collectionsHTML() {
-  return COLLECTIONS.map(c => `
-    <a class="collection" href="${(COLLECTION_PAGES[c.cat] || {}).file || ("tours.html?cat=" + c.cat)}">
-      ${photo(c.img, c.title, "(max-width: 700px) 50vw, 220px")}
-      <figcaption>
-        <b>${esc(c.title)}</b>
-        <span>${esc(c.note)}</span>
-      </figcaption>
-    </a>`).join("");
-}
-
-function cityHref(name) {
-  const key = Object.keys(CITY_PAGES).find(k => CITY_PAGES[k].name === name ||
-                                               name.toLowerCase().includes(CITY_PAGES[k].name.toLowerCase()));
-  return key ? CITY_PAGES[key].file : "tours.html?q=" + encodeURIComponent(name);
-}
-
-function renderCities() {
-  const host = qs("#cities");
-  if (host) host.innerHTML = citiesHTML();
-}
-function citiesHTML() {
-  return CITIES.map(c => `
-    <a class="city" href="${cityHref(c.name)}">
-      ${photo(c.img, "Tours in " + c.name, "(max-width: 700px) 50vw, 260px")}
-      <span>${esc(c.name)}</span>
-    </a>`).join("");
-}
-
-function renderReviews() {
-  const rail = qs("#reviewRail");
-  if (!rail) return;
-  rail.innerHTML = reviewsHTML();
-
-  const step = () => rail.firstElementChild ? rail.firstElementChild.getBoundingClientRect().width + 20 : 320;
-  const prev = qs("#railPrev"), next = qs("#railNext");
-  if (prev) prev.addEventListener("click", () => rail.scrollBy({ left: -step(), behavior: "smooth" }));
-  if (next) next.addEventListener("click", () => rail.scrollBy({ left:  step(), behavior: "smooth" }));
-}
-
-function reviewsHTML() {
-  return REVIEWS.map(r => `
-    <blockquote class="review">
-      <div class="stars" aria-label="5 out of 5">★★★★★</div>
-      <p>${esc(r.text)}</p>
-      <footer><b>${esc(r.name)}</b><span>${esc(r.from)}</span></footer>
-    </blockquote>`).join("");
-}
-
-function renderHomeFaq() {
-  const host = qs("#homeFaq");
-  if (!host) return;
-  host.innerHTML = faqBlock(HOME_FAQS);
-}
-
-function renderPartners() {
-  const host = qs("#partnerTrack");
-  if (!host) return;
-  const card = p => `<li class="partner-card"><img src="${esc(p.logo)}" alt="${esc(p.name)}" loading="lazy" decoding="async"></li>`;
-  const row = PARTNERS.map(card).join("");
-  /* Two identical lists side by side, so the marquee loops without a gap */
-  host.innerHTML = `<ul>${row}${row}</ul><ul aria-hidden="true">${row}${row}</ul>`;
-}
-
-/* -------------------------------------------- golden triangle selector -- */
-function initDurationTabs() {
-  const tabs = qs("#durationTabs");
-  const panel = qs("#durationPanel");
-  if (!tabs || !panel) return;
-
-  /* tabs stay readable: the short routes here, the longer ones in the grid below */
-  const gt = TOURS.filter(t => t.cat === "golden-triangle" && t.days <= 7);
-
-  const paint = tour => {
-    if (!tour) {
-      panel.innerHTML = `
-        <h3>Build it around your own dates</h3>
-        <p>Tell us how many days you have, the hotel style you like and what you would rather skip. We send back a day-by-day plan and a fixed quotation, usually within a few hours.</p>
-        <a class="btn btn--gold" data-wa="Hello Tajview Holidays, I would like a custom Golden Triangle itinerary." href="#">Ask for a custom plan</a>`;
-      initSiteDetails();
-      return;
-    }
-    panel.innerHTML = `
-      <h3>${esc(tour.title)}</h3>
-      <p>${esc(tour.summary)}</p>
-      <div class="itin-facts">
-        <div><b>${tour.nights} nights</b><span>Handpicked hotels with breakfast</span></div>
-        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
-        <div><b>${esc(tour.route)}</b><span>Pickup and drop in Delhi</span></div>
-      </div>
-      <ol class="day-list">
-        ${tour.itinerary.map(d => `<li><span class="day-no">${esc(d.time.replace(/^Day /, ""))}</span><span><b>${esc(d.title)}</b><br>${esc(d.text)}</span></li>`).join("")}
-      </ol>
-      <a class="btn btn--gold" href="${tourUrl(tour.slug)}">See the full itinerary</a>`;
-  };
-
-  tabs.innerHTML = gt.map((t, i) =>
-    `<button role="tab" aria-selected="${i === 0}" data-slug="${t.slug}">${esc(t.durationLabel)}</button>`
-  ).join("") + `<button role="tab" aria-selected="false" data-slug="custom">Custom</button>`;
-
-  tabs.addEventListener("click", e => {
-    const btn = e.target.closest("button");
-    if (!btn) return;
-    qsa("button", tabs).forEach(b => b.setAttribute("aria-selected", String(b === btn)));
-    paint(TOURS.find(t => t.slug === btn.dataset.slug));
-  });
-
-  paint(gt[0]);
-}
-
 /* ------------------------------------------------------------ counters -- */
 function initCounters() {
   const nums = qsa("[data-count]");
@@ -494,28 +332,65 @@ function initCounters() {
   nums.forEach(n => io.observe(n));
 }
 
+
+/* ------------------------------------------------- finding the right tour -- */
+/* Shared by the Explore Finder and the tour listing. ?dest=agra,jaipur&days=6 */
+function readSelection() {
+  const p = new URLSearchParams(location.search);
+  const dests = p.getAll("dest").join(",").split(",").filter(k => DESTS[k]);
+  const days = Math.min(14, Math.max(0, parseInt(p.get("days"), 10) || 0));
+  return { dests: [...new Set(dests)], days };
+}
+function selectionQuery(dests, days) {
+  const q = [];
+  if (dests.length) q.push("dest=" + dests.join(","));
+  if (days) q.push("days=" + days);
+  return q.length ? "?" + q.join("&") : "";
+}
+const NUM = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen"];
+const listWords = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+/* Only real tours come back. Exact means the same places and the same number of days;
+   anything else is labelled with exactly how it differs. */
+function matchTours(dests, days) {
+  return TOURS.map((t, i) => {
+    const missing = dests.filter(d => !t.dests.includes(d));
+    const extra = dests.length ? t.dests.filter(d => !dests.includes(d)) : [];
+    const diff = !days ? 0 : days >= 14 ? Math.min(0, t.days - 14) : t.days - days;
+    if (dests.length && missing.length === dests.length) return null;
+    const exact = !missing.length && !extra.length && !diff && !(dests.length && t.beyond);
+    const notes = [];
+    if (days) notes.push((t.days === 1 ? "1 day" : t.days + " days") + (diff ? " - " + (NUM[Math.abs(diff)] || Math.abs(diff)) + " day" + (Math.abs(diff) > 1 ? "s" : "") + (diff < 0 ? " less" : " more") : ""));
+    if (missing.length) notes.push("does not include " + listWords(missing.map(d => DESTS[d])));
+    if (extra.length) notes.push("also visits " + listWords(extra.map(d => DESTS[d])));
+    if (!exact && !missing.length && !extra.length && !diff) notes.push("also visits places beyond these");
+    return { tour: t, exact, note: exact ? "Exact match" : notes.join(", "), score: missing.length * 12 + extra.length * 3 + Math.abs(diff) * 2.2 + (t.beyond && dests.length ? 2 : 0) + i * .001 };
+  }).filter(Boolean).sort((a, b) => (b.exact - a.exact) || a.score - b.score);
+}
+
 /* ------------------------------------------------------- tours listing -- */
+/* All tours are already in the page. Filtering hides, sorts and labels them. */
 function initToursPage() {
   const grid = qs("#tourGrid");
   if (!grid) return;
+  const rows = new Map(qsa(".tour-row", grid).map(el => [el.dataset.slug, el]));
+  const catSel = qs("#filterCat"), durSel = qs("#filterDuration"), sortSel = qs("#filterSort"),
+        search = qs("#filterSearch"), count = qs("#filterCount"), empty = qs("#filterEmpty"),
+        note = qs("#filterNote"), clear = qs("#filterClear"), boxes = qsa('#filterDest input[name="dest"]');
 
-  const catSel = qs("#filterCat");
-  const durSel = qs("#filterDuration");
-  const sortSel = qs("#filterSort");
-  const search = qs("#filterSearch");
-  const count = qs("#filterCount");
-
-  const cats = [...new Set(TOURS.map(t => t.cat))];
-  catSel.innerHTML = `<option value="">All collections</option>` +
-    cats.map(c => `<option value="${c}">${esc(TOURS.find(t => t.cat === c).catLabel)}</option>`).join("");
-
-  const params = new URLSearchParams(location.search);
+  const params = new URLSearchParams(location.search), sel = readSelection();
+  let days = sel.days;
   if (params.get("cat")) catSel.value = params.get("cat");
   if (params.get("q")) search.value = params.get("q");
+  boxes.forEach(b => { b.checked = sel.dests.includes(b.value); });
 
   const apply = () => {
     const q = search.value.trim().toLowerCase();
-    let list = TOURS.filter(t => {
+    const dests = boxes.filter(b => b.checked).map(b => b.value);
+    const picked = dests.length || days;
+    let found = picked ? matchTours(dests, days) : TOURS.map(tour => ({ tour, note: "" }));
+    /* with a length chosen in the finder, keep what is genuinely close */
+    if (picked) { const exact = found.filter(f => f.exact); found = exact.concat(found.filter(f => !f.exact).slice(0, days ? Math.max(6, 10 - exact.length) : 99)); }
+    let list = found.filter(({ tour: t }) => {
       if (catSel.value && t.cat !== catSel.value) return false;
       if (durSel.value === "short" && t.days > 1) return false;
       if (durSel.value === "mid" && (t.days < 2 || t.days > 4)) return false;
@@ -523,441 +398,249 @@ function initToursPage() {
       if (q && !(t.title + " " + t.route + " " + t.summary + " " + t.catLabel).toLowerCase().includes(q)) return false;
       return true;
     });
+    if (sortSel.value === "price-asc") list.sort((a, b) => a.tour.price - b.tour.price);
+    if (sortSel.value === "price-desc") list.sort((a, b) => b.tour.price - a.tour.price);
+    if (sortSel.value === "days") list.sort((a, b) => a.tour.days - b.tour.days);
 
-    if (sortSel.value === "price-asc") list.sort((a, b) => a.price - b.price);
-    if (sortSel.value === "price-desc") list.sort((a, b) => b.price - a.price);
-    if (sortSel.value === "days") list.sort((a, b) => a.days - b.days);
-
+    rows.forEach(el => { el.hidden = true; });
+    list.forEach(({ tour, note, exact }) => {
+      const el = rows.get(tour.slug);
+      el.hidden = false;
+      let tag = qs(".tour-row__match", el);
+      if (note) {
+        if (!tag) { tag = document.createElement("p"); tag.className = "tour-row__match"; qs(".tour-card__name", el).prepend(tag); }
+        tag.textContent = note; tag.classList.toggle("is-exact", !!exact);
+      } else if (tag) tag.remove();
+      grid.appendChild(el);
+    });
     count.textContent = list.length === 1 ? "1 tour" : list.length + " tours";
-    grid.innerHTML = list.length
-      ? list.map(tourCard).join("")
-      : `<div class="empty-state"><p>No tour matches those filters yet. Clear one of them, or tell us what you had in mind and we will build it.</p>
-         <a class="btn btn--gold" data-wa="Hello Tajview Holidays, I could not find the tour I wanted on the website. Can you build a custom itinerary?" href="#">Ask for a custom tour</a></div>`;
-    initSiteDetails();
+    empty.hidden = list.length > 0;
+    const exactN = list.filter(l => l.exact).length;
+    note.hidden = !picked;
+    if (picked) {
+      qs("#filterNoteText").textContent = (dests.length ? dests.map(d => DESTS[d]).join(", ") : "Anywhere") + (days ? ", " + (days >= 14 ? "14 days or more" : days === 1 ? "1 day" : days + " days") : "") + ". " +
+        (exactN ? exactN + (exactN === 1 ? " exact match" : " exact matches") + " first, then the closest." : "No exact match, so these are the closest tours we run.");
+      qs("#filterPlan").href = "contact.html" + selectionQuery(dests, days);
+    }
+    if (window.Alive) window.Alive.measure();
   };
-
+  const changed = () => {
+    const dests = boxes.filter(b => b.checked).map(b => b.value);
+    const p = new URLSearchParams(location.search);
+    p.delete("dest"); p.delete("days");
+    const rest = p.toString();
+    const query = selectionQuery(dests, days);
+    history.replaceState(null, "", location.pathname + (query || rest ? (query || "?") + (query && rest ? "&" : "") + rest : ""));
+    apply();
+  };
   [catSel, durSel, sortSel].forEach(el => el.addEventListener("change", apply));
+  boxes.forEach(b => b.addEventListener("change", changed));
   search.addEventListener("input", apply);
+  clear.addEventListener("click", () => { days = 0; boxes.forEach(b => { b.checked = false; }); changed(); search.focus(); });
   apply();
+  /* arriving with a choice already made: go straight to the answers */
+  if (sel.dests.length || sel.days || params.get("cat") || params.get("q")) {
+    requestAnimationFrame(() => setTimeout(() => glideTo(qs("#tourIndex"), true), 60));
+  }
 }
 
-
-/* ------------------------------------------ collection and city pages -- */
-function termsBlock() {
-  return `
-    <div class="terms">
-      <div>
-        <h3>Included in every package</h3>
-        <ul class="tick-list">${PACKAGE_TERMS.included.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-      </div>
-      <div>
-        <h3>Not included</h3>
-        <ul class="tick-list tick-list--no">${PACKAGE_TERMS.excluded.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-      </div>
-    </div>`;
+/* Old ?tour= and ?post= links move to the page of their own */
+function initOldLinks() {
+  const p = new URLSearchParams(location.search);
+  if (qs("#tourDetail") && !document.body.dataset.tour) {
+    const t = TOURS.find(x => x.slug === p.get("tour"));
+    if (t) location.replace(tourUrl(t.slug));
+  }
+  if (qs("#blogPost") && !document.body.dataset.post && POSTS.includes(p.get("post"))) location.replace(postUrl(p.get("post")));
 }
 
-function faqBlock(faqs) {
-  return faqs.map(([q, a]) => `
-    <details class="accordion">
-      <summary>${esc(q)}</summary>
-      <div class="acc-body acc-body--flush">${esc(a)}</div>
-    </details>`).join("");
-}
-
-/* Collection pages: same day tours and multi-day tours under their own headings,
-   so "same day" only ever appears above tours that really finish the same day. */
-const SAME_DAY_NOTE = "Out in the morning, back at your hotel the same evening — no overnight stay needed.";
-const MULTI_DAY_NOTE = "Tours with hotel nights built in, so every stop gets proper time instead of a rush.";
-const NOTE_GOES_WITH = { varanasi: "multi" };
-
-const collectionTours = key => {
-  const c = COLLECTION_PAGES[key];
-  return TOURS.filter(t => t.cat === key || (c.also || []).includes(t.slug));
-};
-const durationTours = key => {
-  const d = DURATION_PAGES[key];
-  return TOURS.filter(t => t.days >= d.min && t.days <= d.max).sort((a, b) => a.days - b.days);
-};
-const cityTours = key => {
-  const c = CITY_PAGES[key];
-  return TOURS.filter(t =>
-    c.match.some(m => (t.route + " " + t.title + " " + t.summary).toLowerCase().includes(m.toLowerCase())));
-};
-const cityToursHTML = key => {
-  const c = CITY_PAGES[key], tours = cityTours(key);
-  return tours.length ? tours.map(tourCard).join("")
-    : `<div class="empty-state"><p>No set tour covers ${esc(c.name)} on its own yet — we build these to order.</p>
-       <a class="btn btn--gold" href="contact.html">Ask for a ${esc(c.name)} itinerary</a></div>`;
-};
-
-function renderCollectionGroups(key, c, tours) {
-  (qs("#collectionShell") || qs("#collectionTours").closest(".shell")).innerHTML = collectionGroupsHTML(key, c, tours);
-}
-
-function collectionGroupsHTML(key, c, tours) {
-  const place = key === "same-day" ? "" : c.place || c.title.replace(/\s*tour packages?$/i, "").trim();
-  const rank = t => { const i = (c.order || []).indexOf(t.slug); return i < 0 ? 999 : i; };
-  const same = tours.filter(t => t.days <= 1).sort((a, b) => rank(a) - rank(b));
-  const multi = tours.filter(t => t.days > 1).sort((a, b) => a.days - b.days);
-  const both = same.length && multi.length;
-  const noteFor = NOTE_GOES_WITH[key] || "same";
-  const groups = [];
-  if (same.length) groups.push({
-    kind: "same",
-    title: place ? `Choose your same day ${place} tour package` : "Choose your same day tour package",
-    note: !both || noteFor === "same" ? c.note : SAME_DAY_NOTE,
-    tours: same,
+/* --------------------------------------------- golden triangle selector -- */
+function initDurationTabs() {
+  const tabs = qsa('#durationTabs [role="tab"]');
+  if (!tabs.length) return;
+  const show = (tab, focus) => {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      qs("#" + t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+    if (window.Alive) window.Alive.measure();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => show(t));
+    t.addEventListener("keydown", e => {
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      show(tabs[(to + tabs.length) % tabs.length], true);
+    });
   });
-  if (multi.length) groups.push({
-    kind: "multi",
-    title: both ? `Choose your multi-day ${place} tour package` : `Choose your ${place} tour package`,
-    note: !both || noteFor === "multi" ? c.note : MULTI_DAY_NOTE,
-    tours: multi,
+  show(tabs[0]);
+}
+
+/* ------------------------------------------------------------- reviews -- */
+/* One at a time. Moves on by itself until the visitor touches it. */
+function initReviews() {
+  const rail = qs("#reviewRail");
+  if (!rail) return;
+  const items = qsa(".review", rail), prev = qs("#railPrev"), next = qs("#railNext"), count = qs("#reviewCount");
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const at = () => Math.round(rail.scrollLeft / rail.clientWidth);
+  const go = i => rail.scrollTo({ left: ((i + items.length) % items.length) * rail.clientWidth, behavior: still ? "auto" : "smooth" });
+  let timer = 0, held = still, seen = false;
+  const tick = () => { clearInterval(timer); if (!held && seen) timer = setInterval(() => go(at() + 1), 6500); };
+  const hold = () => { held = true; clearInterval(timer); };
+  prev.addEventListener("click", () => { hold(); go(at() - 1); });
+  next.addEventListener("click", () => { hold(); go(at() + 1); });
+  ["pointerdown", "wheel", "touchstart", "keydown", "focusin"].forEach(ev => rail.addEventListener(ev, hold, { passive: true }));
+  rail.addEventListener("mouseenter", () => clearInterval(timer));
+  rail.addEventListener("mouseleave", tick);
+  rail.addEventListener("scroll", () => { if (count) count.textContent = (at() + 1) + " / " + items.length; }, { passive: true });
+  new IntersectionObserver(es => { seen = es[0].isIntersecting; seen ? tick() : clearInterval(timer); }, { threshold: .4 }).observe(rail);
+  dragScroll(rail);
+}
+/* Grab and pull a horizontal rail with the mouse. Touch already does this. */
+function dragScroll(rail) {
+  let x = 0, left = 0, down = false, moved = 0;
+  rail.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse" || e.button) return; down = true; moved = 0; x = e.clientX; left = rail.scrollLeft; });
+  window.addEventListener("pointermove", e => {
+    if (!down) return;
+    moved = Math.max(moved, Math.abs(e.clientX - x));
+    if (moved > 5) { rail.classList.add("is-dragging"); rail.scrollLeft = left - (e.clientX - x); }
   });
-  const count = n => n === 1 ? "1 tour" : n + " tours";
-  return groups.map((g, i) => `
-    <div class="tour-group tour-group--${g.kind}"${i ? "" : ' id="collectionGroups"'}>
-      <div class="section-head">
-        <div class="inlay-rule"><i></i></div>
-        <h2>${esc(g.title)}</h2>
-        <p${i ? "" : ' id="collectionNote"'}>${esc(g.note)}</p>
-      </div>
-      <p class="filter-count"${i ? "" : ' id="collectionCount"'}>${count(g.tours.length)}</p>
-      <div class="tour-grid"${i ? "" : ' id="collectionTours"'}>${g.tours.map(tourCard).join("")}</div>
-    </div>`).join("");
+  window.addEventListener("pointerup", () => { if (!down) return; down = false; setTimeout(() => rail.classList.remove("is-dragging"), 0); });
+  rail.addEventListener("click", e => { if (moved > 5) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
 }
 
-function initCollectionPage() {
-  const key = document.body.dataset.collection;
-  if (!key || !COLLECTION_PAGES[key]) return;
-  const c = COLLECTION_PAGES[key];
-  const tours = collectionTours(key);
-
-  qs("#pageLead").textContent = c.lead;
-  qs("#pageIntro").textContent = c.intro;
-  renderCollectionGroups(key, c, tours);
-  qs("#collectionTerms").innerHTML = termsBlock();
-  qs("#collectionFaq").innerHTML = faqBlock(c.faqs);
-  initSiteDetails();
+/* ------------------------------------------------------- phone action bar -- */
+/* WhatsApp and Plan my tour within thumb reach. Steps aside for any form or ticket
+   that has its own button, so it never covers one. */
+function initActionBar() {
+  const bar = qs("#actionBar"), float = qs(".wa-float");
+  const busy = new Set(), targets = qsa("form[data-enquiry], .hero__fold, .finder__results, .covers__stub, .site-footer");
+  if (!targets.length) return;
+  const set = () => { [bar, float].forEach(el => el && el.classList.toggle("is-away", busy.size > 0)); };
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? busy.add(e.target) : busy.delete(e.target)); set(); }, { rootMargin: "0px 0px -8% 0px" });
+  targets.forEach(t => io.observe(t));
 }
 
-function initDurationPage() {
-  const key = document.body.dataset.duration;
-  if (!key || !DURATION_PAGES[key]) return;
-  const d = DURATION_PAGES[key];
-  const tours = durationTours(key);
-
-  qs("#pageLead").textContent = d.lead;
-  qs("#pageIntro").textContent = d.intro;
-  qs("#durationNote").textContent = d.note;
-  qs("#durationTours").innerHTML = tours.map(tourCard).join("");
-  qs("#durationCount").textContent = tours.length === 1 ? "1 tour" : tours.length + " tours";
-  qs("#durationTerms").innerHTML = termsBlock();
-  initSiteDetails();
+/* Opens the journey film. The player is only downloaded when someone asks for it. */
+function openFilm(opts) {
+  if (window.JourneyFilm) return window.JourneyFilm.open(opts);
+  const main = qs('script[src*="main.js"]');
+  const load = name => new Promise((ok, no) => {
+    const s = document.createElement("script");
+    s.src = main.src.replace("main.js", name); s.onload = ok; s.onerror = no; document.head.appendChild(s);
+  });
+  return Promise.all([load("journeys.js"), load("film.js")]).then(() => window.JourneyFilm.open(opts));
+}
+function initFilmButtons() {
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-film]");
+    if (b) openFilm({ slug: b.dataset.film, from: b });
+  });
 }
 
-function initCityPage() {
-  const key = document.body.dataset.city;
-  if (!key || !CITY_PAGES[key]) return;
-  const c = CITY_PAGES[key];
-  const tours = cityTours(key);
+/* ------------------------------------------------------- smooth scroll -- */
+/* Lenis (assets/js/lenis.min.js) eases mouse-wheel and trackpad scrolling.
+   It drives the real page scroll, so sticky headers, scroll events and the
+   reveal observers keep working. Touch screens and reduced-motion users keep
+   the browser's own scrolling, and the library is not even downloaded for them. */
+let lenis = null;
+function initSmoothScroll() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
 
-  qs("#pageLead").textContent = c.lead;
-  qs("#pageIntro").textContent = c.intro;
-  qs("#cityWelcome").innerHTML = c.welcome.map(para => `<p>${esc(para)}</p>`).join("");
-  qs("#cityTours").innerHTML = cityToursHTML(key);
-  qs("#cityCount").textContent = tours.length === 1 ? "1 tour includes " + c.name : tours.length + " tours include " + c.name;
-  qs("#cityFaq").innerHTML = faqBlock(c.faqs);
-  const hero = qs("#cityHeroImg");
-  if (hero && IMG[c.img]) {
-    hero.src = /\.(svg|png|jpe?g|webp)$/i.test(IMG[c.img]) ? IMG[c.img] : IMG[c.img] + "-1600.webp";
-  }
-  initSiteDetails();
+  const main = qs('script[src*="main.js"]');
+  const src = main ? main.src.replace("main.js", "lenis.min.js") : "assets/js/lenis.min.js";
+  const script = document.createElement("script");
+  script.src = src;
+  script.async = true;
+  script.onload = () => {
+    if (typeof Lenis === "undefined") return;
+    lenis = new Lenis({
+      lerp: 0.085,            /* lower = longer, silkier glide */
+      wheelMultiplier: 0.95,
+      smoothWheel: true,
+      autoRaf: true
+    });
+    /* panels that scroll on their own keep native scrolling */
+    qsa("#primaryNav, .sub-menu, textarea, select, dialog").forEach(el => el.setAttribute("data-lenis-prevent", ""));
+  };
+  document.head.appendChild(script);
 }
 
-/* -------------------------------------------------------- tour detail -- */
-/* Pure template: also used by tools/build.js to pre-render each tour page */
-function tourDetailHTML(tour) {
-  const book = waLink(`Hello Tajview Holidays, I would like to book the ${tour.title} (${tour.durationLabel}). Please share availability and the final quotation.`);
-  return `
-    <div class="detail-layout">
-      <div class="detail-body">
-        <div class="chip-row">
-          <span class="chip">${esc(tour.durationLabel)}</span>
-          <span class="chip">${esc(tour.catLabel)}</span>
-          <span class="chip">Private tour</span>
-          <span class="chip">Licensed guide</span>
-        </div>
-
-        <p style="font-size:var(--fs-md)">${esc(tour.summary)}</p>
-
-        <h2>At a glance</h2>
-        <dl class="facts">
-          ${(tour.facts || [
-              ["Duration", tour.durationLabel],
-              ["Route", tour.route],
-              ["Tour type", "Private — your party only"],
-              ["Guide", "Licensed, English speaking"]
-            ]).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}
-        </dl>
-
-        <h2>What makes this one worth it</h2>
-        <ul class="tick-list">
-          ${tour.highlights.map(h => `<li>${esc(h)}</li>`).join("")}
-        </ul>
-
-        <h2>${tour.days > 1 ? "Your day by day" : "Your tour schedule"}</h2>
-        <ol class="timeline">
-          ${tour.itinerary.map(d => `
-            <li class="timeline__step">
-              <span class="timeline__time">${esc(d.time)}</span>
-              <h3 class="timeline__title">${esc(d.title)}</h3>
-              <p class="timeline__text">${esc(d.text)}</p>
-            </li>`).join("")}
-        </ol>
-
-        <h2>What the price covers</h2>
-        <ul class="tick-list">${tour.includes.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-
-        <h2>What it does not cover</h2>
-        <ul class="tick-list tick-list--no">${tour.excludes.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-
-        ${tour.faqs ? `
-          <h2>Questions people ask</h2>
-          ${tour.faqs.map(([q, a]) => `
-            <details class="accordion">
-              <summary>${esc(q)}</summary>
-              <div class="acc-body acc-body--flush">${esc(a)}</div>
-            </details>`).join("")}` : ""}
-
-        <h2>On the route</h2>
-        <div class="gallery-grid">
-          ${tour.gallery.map(k => photo(IMG[k], tour.title, "(max-width: 700px) 100vw, 300px")).join("")}
-        </div>
-      </div>
-
-      <aside class="booking-card">
-        <div class="price">${money(tour.price)}</div>
-        <p class="price-note">per person, based on two travellers sharing</p>
-        <ul>
-          <li>Duration <span>${esc(tour.durationLabel)}</span></li>
-          <li>Route <span>${esc(tour.route)}</span></li>
-          <li>Group <span>Private, your party only</span></li>
-          <li>Guide <span>Licensed, English speaking</span></li>
-        </ul>
-        <div class="booking-actions">
-          <a class="btn btn--rose btn--block" href="${book}" target="_blank" rel="noopener">Book on WhatsApp</a>
-          ${tour.viator ? `<a class="btn btn--outline btn--block" href="${esc(tour.viator)}" target="_blank" rel="noopener">Book on Viator — verified reviews ★</a>` : ""}
-          <a class="btn btn--outline btn--block" href="contact.html?tour=${tour.slug}">Request a quotation</a>
-          <a class="btn btn--outline btn--block" data-site-email href="#"></a>
-        </div>
-        <p class="form-note">Prices move with the season and your hotel choice. We confirm a fixed figure before you pay anything.</p>
-      </aside>
-    </div>`;
+/* Glide to a section, landing below the sticky header */
+function glideTo(target, jump) {
+  if (!target) return;
+  const header = qs("#siteHeader");
+  const top = target.getBoundingClientRect().top + window.scrollY - (header ? header.offsetHeight : 0) - 12;
+  const still = jump || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (lenis && !still) { lenis.scrollTo(top, { duration: 1.2 }); return; }
+  if (lenis) { lenis.scrollTo(top, { immediate: true }); return; }
+  window.scrollTo({ top, behavior: still ? "auto" : "smooth" });
+}
+function initSmoothAnchors() {
+  qsa('a[href*="#"]').forEach(a => {
+    a.addEventListener("click", e => {
+      /* pages in folders carry <base>, so compare the full address */
+      const u = new URL(a.href, document.baseURI);
+      if (u.hash.length < 2 || u.pathname !== location.pathname) return;
+      const target = document.getElementById(decodeURIComponent(u.hash.slice(1)));
+      if (!target) return;
+      e.preventDefault();
+      glideTo(target);
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    });
+  });
 }
 
-function tourHeroImg(tour) {
-  const isFile = /\.(svg|png|jpe?g|webp)$/i.test(tour.img);
-  return isFile ? { src: tour.img, srcset: "" } :
-    { src: tour.img + "-1600.webp", srcset: `${tour.img}-800.webp 800w, ${tour.img}-1600.webp 1600w` };
-}
-
-function catPage(cat) {
-  return (COLLECTION_PAGES[cat] || {}).file || ("tours.html?cat=" + cat);
-}
-
-function initTourDetail() {
-  const root = qs("#tourDetail");
-  if (!root) return;
-
-  const fixed = document.body.dataset.tour;
-  const slug = fixed || new URLSearchParams(location.search).get("tour");
-  const tour = TOURS.find(t => t.slug === slug);
-
-  /* old ?tour= links move to the tour's own page */
-  if (tour && !fixed) { location.replace(tourUrl(tour.slug)); return; }
-
-  if (!tour) {
-    root.innerHTML = `<div class="empty-state"><h2>We could not find that tour</h2>
-      <p>It may have been renamed. Browse the full collection instead.</p>
-      <a class="btn btn--gold" href="tours.html">See all tours</a></div>`;
-    return;
-  }
-
-  if (qs("#tourHero")) {
-    const heroImg = qs("#tourHeroImg"), img = tourHeroImg(tour);
-    heroImg.src = img.src;
-    if (img.srcset) { heroImg.srcset = img.srcset; heroImg.sizes = "100vw"; }
-    heroImg.alt = tour.title;
-    qs("#tourHeroTitle").textContent = tour.title;
-    qs("#tourHeroRoute").textContent = tour.route + " · " + tour.durationLabel;
-    qs("#tourCrumb").textContent = tour.catLabel;
-    qs("#tourCrumb").href = catPage(tour.cat);
-  }
-
-  root.innerHTML = tourDetailHTML(tour);
-  initSiteDetails();
-}
-
-
-/* ---------------------------------------------------------------- blog -- */
-function fmtDate(iso) {
-  return new Date(iso + "T00:00:00").toLocaleDateString("en-GB",
-    { day: "numeric", month: "long", year: "numeric" });
-}
-
-function postCardHTML(post, sizes, withExcerpt) {
-  return `
-    <article class="post-card">
-      <a class="post-card__media" href="${postUrl(post.slug)}">
-        ${photo(IMG[post.img], post.title, sizes)}
-      </a>
-      <div class="post-card__body">
-        <p class="post-meta">${fmtDate(post.date)}${withExcerpt ? " · " + post.readMins + " min read" : ""}</p>
-        <h3><a href="${postUrl(post.slug)}">${esc(post.title)}</a></h3>
-        ${withExcerpt ? `<p>${esc(post.excerpt)}</p>
-        <a class="link-more" href="${postUrl(post.slug)}">Read it</a>` : ""}
-      </div>
-    </article>`;
-}
-
-const blogListHTML = () => BLOG_POSTS.slice().sort((a, b) => b.date.localeCompare(a.date))
-  .map(p => postCardHTML(p, "(max-width: 700px) 100vw, 380px", true)).join("");
-
-/* Article body blocks: ["p", text] ["h2", text] ["h3", text] ["ul", [..]] ["ol", [..]]
-   ["tip", text] ["faq", [[q, a], ..]] ["tours", [slug, ..]] — text may hold [links](url) */
-function postBodyHTML(post) {
-  return post.body.map(([tag, val]) => {
-    if (tag === "ul") return `<ul class="tick-list">${val.map(li => `<li>${inline(li)}</li>`).join("")}</ul>`;
-    if (tag === "ol") return `<ol class="article-steps">${val.map(li => `<li>${inline(li)}</li>`).join("")}</ol>`;
-    if (tag === "h2") return `<h2>${esc(val)}</h2>`;
-    if (tag === "h3") return `<h3>${esc(val)}</h3>`;
-    if (tag === "tip") return `<aside class="article-tip">${inline(val)}</aside>`;
-    if (tag === "faq") return `<h2>Frequently asked questions</h2>` + val.map(([q, a]) => `
-      <details class="accordion">
-        <summary>${esc(q)}</summary>
-        <div class="acc-body acc-body--flush">${inline(a)}</div>
-      </details>`).join("");
-    if (tag === "tours") return `<div class="tour-grid article-tours">${val.map(sl => TOURS.find(t => t.slug === sl)).filter(Boolean).map(tourCard).join("")}</div>`;
-    return `<p>${inline(val)}</p>`;
-  }).join("") + postCtaHTML(post);
-}
-
-/* Conversion CTA shown at the end of every article (static build + client) */
-function postCtaHTML(post) {
-  const msg = "Hello Tajview Holidays, I am planning a trip to India and would like a private Taj Mahal tour. Please share options and a quote.";
-  return `
-    <aside class="post-cta" style="margin:2.5rem 0 1rem;padding:1.75rem 1.5rem;border:1px solid #e6e1d4;border-radius:16px;background:#faf6ec;text-align:center">
-      <h2 style="margin:0 0 .5rem">Visiting from abroad? Let us handle the Taj Mahal for you</h2>
-      <p style="max-width:56ch;margin:0 auto 1.25rem;color:#4a4a4a">Tajview Holidays is a licensed Agra tour operator, running private tours for international travellers since 2000 — an English-speaking guide, a private air-conditioned car with hotel pickup from Delhi or Agra, skip-the-hassle ticketing, fixed prices in writing and 24/7 WhatsApp support. No commission shops, no deposit to hold a date.</p>
-      <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center">
-        <a class="btn btn--gold" href="taj-mahal-tour-packages.html">See private Taj Mahal tours</a>
-        <a class="btn btn--rose" href="${waLink(msg)}" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
-      </div>
-    </aside>`;
-}
-
-function morePostsHTML(post) {
-  const pool = BLOG_POSTS.filter(p => p.slug !== post.slug);
-  const i = BLOG_POSTS.findIndex(p => p.slug === post.slug);
-  const picks = [1, 2, 3].map(k => pool[(i + k - 1 + pool.length) % pool.length]).filter(Boolean);
-  return picks.map(p => postCardHTML(p, "(max-width: 700px) 100vw, 300px", false)).join("");
-}
-
-function initBlogList() {
-  const host = qs("#blogList");
-  if (!host) return;
-  host.innerHTML = blogListHTML();
-}
-
-function initBlogPost() {
-  const root = qs("#blogPost");
-  if (!root) return;
-  const fixed = document.body.dataset.post;
-  const slug = fixed || new URLSearchParams(location.search).get("post");
-  const post = BLOG_POSTS.find(p => p.slug === slug);
-
-  if (post && !fixed) { location.replace(postUrl(post.slug)); return; }
-
-  if (!post) {
-    root.innerHTML = `<div class="empty-state"><h2>We could not find that article</h2>
-      <a class="btn btn--gold" href="blog.html">Back to the blog</a></div>`;
-    return;
-  }
-
-  qs("#postTitle").textContent = post.title;
-  qs("#postMeta").textContent = fmtDate(post.date) + " · " + post.readMins + " min read";
-  const hero = qs("#postHeroImg");
-  if (hero) {
-    const src = IMG[post.img];
-    hero.src = /\.(svg|png|jpe?g|webp)$/i.test(src) ? src : src + "-1600.webp";
-    hero.alt = post.title;
-  }
-  root.innerHTML = postBodyHTML(post);
-  qs("#postMore").innerHTML = morePostsHTML(post);
-  initSiteDetails();
-}
-
-/* --------------------------------------------------------------- fleet -- */
-/* -------------------------------------------------------- review links -- */
-/* Home page: Google / TripAdvisor buttons, shown only when SITE has the URL */
-function initReviewLinks() {
-  const host = qs("#reviewLinks");
-  if (!host) return;
-  const links = [
-    [SITE.googleReviewUrl, "Read our Google reviews"],
-    [SITE.tripadvisorUrl, "Read us on TripAdvisor"]
-  ].filter(([url]) => url);
-  host.innerHTML = links
-    .map(([url, label]) => `<a class="btn btn--outline btn--sm" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`)
-    .join("");
-}
-
-/* ------------------------------------------------------------ payments -- */
-/* Contact page: payment methods and the deposit note, both from PAYMENT in data.js */
-function initPayments() {
-  if (typeof PAYMENT === "undefined") return;
-  const list = qs("#paymentMethods");
-  const note = qs("#paymentNote");
-  if (list) {
-    list.innerHTML = PAYMENT.methods
-      .map(([name, text]) => `<div><dt>${esc(name)}</dt><dd>${esc(text)}</dd></div>`).join("");
-  }
-  if (note) note.textContent = PAYMENT.note;
-}
-
-function initFleet() {
-  const host = qs("#fleetGrid");
-  if (!host) return;
-  host.innerHTML = FLEET.map(v => `
-    <article class="fleet-card">
-      <h3>${esc(v.name)}</h3>
-      <p class="fleet-spec">${esc(v.seats)} · ${esc(v.bags)}</p>
-      <p>${esc(v.best)}</p>
-      <dl class="fleet-rates">
-        <div><dt>Per day, local</dt><dd>${money(v.perDay)}</dd></div>
-        <div><dt>Per km, outstation</dt><dd>${money(v.perKm)}</dd></div>
-      </dl>
-      <a class="btn btn--outline btn--sm btn--block" data-wa="Hello Tajview Holidays, I would like to hire a ${v.name}. Please share availability and rates." href="#" target="_blank" rel="noopener">Ask about this vehicle</a>
-    </article>`).join("");
-  initSiteDetails();
+/* A hairline under the header showing how far through the page you are. */
+function initScrollProgress() {
+  const bar = qs("#scrollProgress");
+  if (!bar) return;
+  let ticking = false;
+  const frame = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = "scaleX(" + (max > 0 ? window.scrollY / max : 0) + ")";
+    ticking = false;
+  };
+  window.addEventListener("scroll", () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+  }, { passive: true });
+  window.addEventListener("resize", frame, { passive: true });
+  frame();
 }
 
 /* -------------------------------------------------------------- forms -- */
+/* Finder and film hand over the chosen places and days in words */
+function planText(dests, days) {
+  const names = dests.map(k => DESTS[k]).join(", ");
+  return "I would like to visit: " + (names || "open to suggestions") + (days ? ". Days: " + (days >= 14 ? "14 or more" : days) : "") + ".";
+}
+function prefillForm(form, sel, tour) {
+  sel = sel || readSelection();
+  const box = qs("[name=message]", form), pick = qs("[name=tour]", form);
+  if (box && (sel.dests.length || sel.days) && (!box.value || /^I would like to visit:/.test(box.value))) box.value = planText(sel.dests, sel.days);
+  if (pick && tour) pick.value = tour.title;
+}
+
 function initForms() {
   qsa("form[data-enquiry]").forEach(form => {
-    /* Fill the tour dropdown, if the form has one */
+    /* The dropdown is already in the page. Pick the tour this page or link is about. */
     const tourSel = qs("[name=tour]", form);
     if (tourSel) {
-      tourSel.innerHTML = `<option value="">Not sure yet — suggest something</option>` +
-        TOURS.map(t => `<option value="${esc(t.title)}">${esc(t.title)}</option>`).join("");
       const pre = document.body.dataset.tour || new URLSearchParams(location.search).get("tour");
       if (pre) {
         const match = TOURS.find(t => t.slug === pre);
         if (match) tourSel.value = match.title;
       }
     }
+
+    prefillForm(form);
 
     form.addEventListener("submit", e => {
       e.preventDefault();
@@ -986,173 +669,22 @@ function initForms() {
 }
 
 
-/* ============================================================== motion == */
-/* One observer for the whole page. Elements rise into place once and are then
-   released, so nothing keeps running as you scroll. */
-function initReveals() {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  const groups = [
-    [".section-head", 0],
-    [".tour-card", 60], [".collection", 55], [".city", 55],
-    [".why", 60], [".post-card", 60], [".fleet-card", 60],
-    [".about-media", 0], [".itin-media", 0], [".form-card", 0],
-    [".terms", 0], [".facts", 0], [".assurance li", 45], [".trust li", 45]
-  ];
-
-  groups.forEach(([sel, stagger]) => {
-    const seen = new Map();
-    qsa(sel).forEach(el => {
-      if (el.closest(".hero")) return;          /* the hero has its own entrance */
-      el.setAttribute("data-reveal", "");
-      if (stagger) {
-        /* index within the element's own grid, so each row starts again at 0 */
-        const parent = el.parentElement;
-        const n = seen.get(parent) || 0;
-        seen.set(parent, n + 1);
-        el.style.setProperty("--i", Math.min(n, 5));
-      }
-    });
-  });
-
-  const io = new IntersectionObserver((entries, obs) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("is-in");
-      obs.unobserve(entry.target);
-    });
-  }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-
-  qsa("[data-reveal]").forEach(el => io.observe(el));
-}
-
-/* The hero photograph drifts at a quarter of the scroll speed, and the words
-   fade as they leave. Both stop as soon as the hero is off screen. */
-function initHeroParallax() {
-  const hero = qs(".hero");
-  const bg = qs(".hero-bg");
-  const copy = qs(".hero-copy");
-  if (!hero || !bg) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  let ticking = false;
-  const frame = () => {
-    const y = window.scrollY;
-    const h = hero.offsetHeight;
-    if (y < h) {
-      /* `translate` is its own property, so it does not fight the scale
-         animation running on the same element. */
-      bg.style.translate = "0 " + (y * 0.25).toFixed(1) + "px";
-      if (copy) {
-        copy.style.opacity = String(Math.max(0, 1 - (y / (h * 0.65))));
-        copy.style.translate = "0 " + (y * 0.08).toFixed(1) + "px";
-      }
-    }
-    ticking = false;
-  };
-  window.addEventListener("scroll", () => {
-    if (!ticking) { ticking = true; requestAnimationFrame(frame); }
-  }, { passive: true });
-  frame();
-}
-
-/* A hairline under the header showing how far through the page you are. */
-function initScrollProgress() {
-  const bar = qs("#scrollProgress");
-  if (!bar) return;
-  let ticking = false;
-  const frame = () => {
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.transform = "scaleX(" + (max > 0 ? window.scrollY / max : 0) + ")";
-    ticking = false;
-  };
-  window.addEventListener("scroll", () => {
-    if (!ticking) { ticking = true; requestAnimationFrame(frame); }
-  }, { passive: true });
-  window.addEventListener("resize", frame, { passive: true });
-  frame();
-}
-
-/* In-page links glide rather than jump, and land below the sticky header. */
-/* --------------------------------------------------------- smooth scroll -- */
-/* Lenis (assets/js/lenis.min.js) eases mouse-wheel and trackpad scrolling.
-   It drives the real page scroll, so sticky headers, scroll events and the
-   reveal observers keep working. Touch screens and reduced-motion users keep
-   the browser's own scrolling, and the library is not even downloaded for them. */
-let lenis = null;
-function initSmoothScroll() {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-
-  const main = qs('script[src*="main.js"]');
-  const src = main ? main.src.replace(/main\.js(\?.*)?$/, "lenis.min.js") : "assets/js/lenis.min.js";
-  const script = document.createElement("script");
-  script.src = src;
-  script.async = true;
-  script.onload = () => {
-    if (typeof Lenis === "undefined") return;
-    lenis = new Lenis({
-      lerp: 0.085,            /* lower = longer, silkier glide */
-      wheelMultiplier: 0.95,
-      smoothWheel: true,
-      autoRaf: true
-    });
-    /* panels that scroll on their own keep native scrolling */
-    qsa("#primaryNav, .sub-menu, textarea, select, .review-rail").forEach(el => el.setAttribute("data-lenis-prevent", ""));
-  };
-  document.head.appendChild(script);
-}
-
-function initSmoothAnchors() {
-  qsa('a[href^="#"]').forEach(a => {
-    a.addEventListener("click", e => {
-      const id = a.getAttribute("href");
-      if (id.length < 2) return;
-      const target = document.querySelector(id);
-      if (!target) return;
-      e.preventDefault();
-      const header = qs("#siteHeader");
-      const offset = (header ? header.offsetHeight : 0) + 12;
-      const top = target.getBoundingClientRect().top + window.scrollY - offset;
-      if (lenis) { lenis.scrollTo(top, { duration: 1.4 }); return; }
-      window.scrollTo({
-        top,
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
-      });
-    });
-  });
-}
-
 /* --------------------------------------------------------------- boot -- */
 document.addEventListener("DOMContentLoaded", () => {
+  initOldLinks();
   initCardLinks();
   initHeader();
   initSiteTools();
   initSiteDetails();
-  renderCollections();
-  renderFeaturedTours();
-  renderGoldenTriangle();
-  renderCities();
-  renderReviews();
-  renderPartners();
-  renderHomeFaq();
   initDurationTabs();
   initCounters();
   initToursPage();
-  initCollectionPage();
-  initDurationPage();
-  initCityPage();
-  initTourDetail();
-  initBlogList();
-  initBlogPost();
-  initFleet();
-  initPayments();
-  initReviewLinks();
+  initReviews();
   initForms();
+  initActionBar();
+  initFilmButtons();
   initScrollProgress();
-  initHeroParallax();
   initSmoothScroll();
   initSmoothAnchors();
-  /* reveals last: every grid above has rendered by now */
-  initReveals();
+  repriceAll();
 });

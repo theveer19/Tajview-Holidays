@@ -13,7 +13,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#332E8A">
+<meta name="theme-color" content="#10182E">
+<link rel="preload" as="image" href="assets/img/photos/hero-taj-1500.webp" imagesrcset="assets/img/photos/hero-taj-1000.webp 1000w, assets/img/photos/hero-taj-1500.webp 1500w, assets/img/photos/hero-taj-2200.webp 2200w" imagesizes="(max-width: 900px) 185vw, 130vh" fetchpriority="high">
 <meta name="geo.region" content="IN-UP">
 <meta name="geo.placename" content="Agra">
 <meta property="og:site_name" content="Tajview Holidays">
@@ -32,10 +33,9 @@
 <meta name="twitter:image" content="https://tajviewholidays.com/assets/img/og/taj-pool.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["TravelAgency","LocalBusiness"],"@id":"https://tajviewholidays.com/#agency","name":"Tajview Holidays","url":"https://tajviewholidays.com/","logo":"https://tajviewholidays.com/assets/img/logo.png","image":"https://tajviewholidays.com/assets/img/photos/taj-pool-1600.webp","description":"Private Taj Mahal, Agra, Golden Triangle, Rajasthan and wildlife tours run from Agra since 2000.","email":"info@tajviewholidays.com","sameAs":["https://www.viator.com/tours/New-Delhi/Private-Taj-Mahal-and-Agra-Day-Tour-from-Delhi-with-5-Star-Lunch/d804-5680550P6","https://www.viator.com/tours/New-Delhi/Private-Taj-Mahal-Day-Tour-from-Delhi-by-Superfast-Train/d804-5680550P5"],"foundingDate":"2000","priceRange":"₹₹","address":{"@type":"PostalAddress","addressLocality":"Agra","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"areaServed":["Agra","Delhi","Jaipur","Rajasthan","Uttar Pradesh","India"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","availableLanguage":["English","Hindi"],"areaServed":"IN"},"knowsAbout":["Taj Mahal tours","Same day Agra tours","Golden Triangle tours","Rajasthan tours","Wildlife safaris in India"]},{"@type":"WebSite","@id":"https://tajviewholidays.com/#website","url":"https://tajviewholidays.com/","name":"Tajview Holidays","publisher":{"@id":"https://tajviewholidays.com/#agency"},"potentialAction":{"@type":"SearchAction","target":"https://tajviewholidays.com/tours.html?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are your tours really private?","acceptedAnswer":{"@type":"Answer","text":"Yes, every one. The car carries your party and nobody else, and the departure time is whatever you choose. We do not run shared coaches at all."}},{"@type":"Question","name":"Do I pay a deposit to get an itinerary?","acceptedAnswer":{"@type":"Answer","text":"No. You get a written day-by-day plan with named hotels and a fixed price before any money changes hands. If it is not right, we rework it."}},{"@type":"Question","name":"Will the driver stop at shops for commission?","acceptedAnswer":{"@type":"Answer","text":"No. That practice is why most people distrust Indian tour operators, and we do not take a cut from any shop. If you want to shop, say so and we take you somewhere good."}},{"@type":"Question","name":"What is the best time of year to visit?","acceptedAnswer":{"@type":"Answer","text":"October to March is the comfortable season. December and January bring morning fog around Delhi and Agra. April to June is hot, which makes sunrise starts essential rather than optional."}},{"@type":"Question","name":"Is the Taj Mahal closed on any day?","acceptedAnswer":{"@type":"Answer","text":"Yes, every Friday. We plan itineraries around it, and if your dates are fixed we will tell you before you book rather than after."}},{"@type":"Question","name":"Can you handle dietary needs and mobility limits?","acceptedAnswer":{"@type":"Answer","text":"Usually, with notice. Tell us at the enquiry stage — most things can be arranged in advance and very few can be fixed on the day."}},{"@type":"Question","name":"How much does a same day Agra tour from Delhi cost?","acceptedAnswer":{"@type":"Answer","text":"Our private same day Agra tour by car starts from ₹7,900 per person, including the car, driver, a licensed guide, tolls and parking. The Gatimaan Express train tour starts from ₹11,500. Every quote is fixed before you pay."}},{"@type":"Question","name":"Do you offer Agra local sightseeing if we are already in Agra?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our Agra local sightseeing tour picks you up from any Agra hotel or railway station and covers the Taj Mahal, Agra Fort, the Baby Taj and sunset at Mehtab Bagh with a licensed guide."}},{"@type":"Question","name":"What happens if a flight is delayed?","acceptedAnswer":{"@type":"Answer","text":"Tell us and we reshape the day. The driver and guide are ours, not a subcontracted agency, so changing the plan is a phone call rather than a renegotiation."}}]}]}</script>
 <!-- seo:end -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" href="assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=d17f8715">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -44,11 +44,8 @@
 <header class="site-header" id="siteHeader">
   <div class="shell header-inner">
     <a class="brand" href="index.html" aria-label="Tajview Holidays, premium private tours">
-      <picture>
-        <source srcset="assets/img/logo.webp" type="image/webp">
-        <img class="brand-logo" src="assets/img/logo.png"
-             alt="Tajview Holidays — Premium Private Tour" width="900" height="183">
-      </picture>
+      <img class="brand-logo brand-logo--dark" src="assets/img/logo-head-dark.webp" alt="Tajview Holidays — Premium Private Tour" width="900" height="183">
+      <img class="brand-logo brand-logo--light" src="assets/img/logo-head-light.webp" alt="" width="900" height="183">
     </a>
 
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
@@ -61,6 +58,7 @@
         <li class="has-sub">
           <button class="sub-toggle" aria-expanded="false">Tour packages <i class="chev"></i></button>
           <ul class="sub-menu">
+            <li><a href="tours.html">All tours</a></li>
             <li><a href="taj-mahal-tour-packages.html">Taj Mahal tour packages</a></li>
             <li><a href="same-day-tour-packages.html">Same day tour packages</a></li>
             <li><a href="golden-triangle-tour-packages.html">Golden Triangle tour packages</a></li>
@@ -95,7 +93,6 @@
             <li><a href="11-15-days-tour-packages.html">11 to 15 days tour packages</a></li>
           </ul>
         </li>
-        <li><a href="tours.html">All tours</a></li>
         <li><a href="blog.html">Journal</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -103,691 +100,963 @@
     </nav>
 
     <div class="header-cta">
-      <a class="btn btn--outline btn--sm" data-site-email href="#"></a>
-      <a class="btn btn--gold btn--sm" href="contact.html">Plan my tour</a>
+      <a class="btn btn--line btn--sm" data-site-email href="mailto:info@tajviewholidays.com">info@tajviewholidays.com</a>
+      <a class="btn btn--terra btn--sm" href="contact.html">Plan my tour</a>
     </div>
   </div>
   <div id="scrollProgress"></div>
 </header>
 
+<!-- the sun crossing the edge of the screen as the page moves through the day -->
+
 <main id="main">
 
-<!-- ============================================================= hero -->
-<section class="hero">
-  <img class="hero-bg"
-       src="assets/img/photos/taj-hero-1800.webp"
-       srcset="assets/img/photos/taj-hero-1200.webp 1200w,
-               assets/img/photos/taj-hero-1800.webp 1800w,
-               assets/img/photos/taj-hero-2560.webp 2560w"
-       sizes="100vw"
-       alt="The Taj Mahal across its garden on a clear morning"
-       fetchpriority="high" decoding="async">
+<!-- ================================================ 5:12, before dawn: hero + finder -->
+<section class="hero" data-time="05:12" data-melt="#10182E">
+  <div class="hero__scene" aria-hidden="true">
+    <div class="hero__sky"></div>
+    <div class="hero__rose"></div>
+    <div class="hero__gold"></div>
+    <div class="hero__tint"></div>
+    <div class="hero__tint"></div>
+    <div class="hero__sun"></div>
+    <img class="hero__taj" src="assets/img/photos/hero-taj-1500.webp"
+         srcset="assets/img/photos/hero-taj-1000.webp 1000w, assets/img/photos/hero-taj-1500.webp 1500w, assets/img/photos/hero-taj-2200.webp 2200w"
+         sizes="(max-width: 900px) 270vw, 130vh" width="2200" height="1467"
+         alt="" fetchpriority="high" decoding="async">
+    <div class="hero__scrim"></div>
+  </div>
 
-  <div class="shell hero-inner">
-    <div class="hero-copy">
-      <p class="kicker">Private tours from Agra since 2000</p>
-      <h1>Taj Mahal &amp; Agra tours, <em>on your own clock</em></h1>
+  <div class="hero__fold">
+  <div class="shell hero-copy">
+    <p class="kicker">Private tours from Agra since 2000</p>
+    <h1>Taj Mahal &amp; Agra tours, <em>on your own clock</em></h1>
+    <h2 class="hero-ask" id="finderAsk">Where do you want to <em>explore?</em></h2>
+    <script>/* headline letters rise into focus once; skipped for reduced motion */
+    (function(h){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var n=0,t=h.firstChild,f=document.createDocumentFragment();h.setAttribute("aria-label",h.textContent);
+    t.textContent.split(" ").forEach(function(w){if(!w)return;var s=document.createElement("span");s.className="wd";w.split("").forEach(function(c){var l=document.createElement("span");l.className="lt";l.style.setProperty("--l",n++);l.textContent=c;s.appendChild(l)});f.appendChild(s);f.appendChild(document.createTextNode(" "))});
+    h.replaceChild(f,t);h.lastElementChild.style.setProperty("--l",n);h.classList.add("rise")})(document.getElementById("finderAsk"))</script>
+  </div>
+
+  <form class="finder" id="finder" action="tours.html" method="get" aria-label="Explore Finder">
+    <fieldset class="finder__places" aria-labelledby="finderAsk finderTip">
+      <p class="shell finder__tip" id="finderTip">Tap to choose more than one place.</p>
+      <div class="finder__rail" id="finderCards">
+    <label class="dest w-delhi" style="--k:-5.0">
+      <input type="checkbox" name="dest" value="delhi">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/delhi.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Delhi</span>
+      </span>
+    </label>
+    <label class="dest w-agra" style="--k:-4.0">
+      <input type="checkbox" name="dest" value="agra">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/agra.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Agra</span>
+      </span>
+    </label>
+    <label class="dest w-jaipur" style="--k:-3.0">
+      <input type="checkbox" name="dest" value="jaipur">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/jaipur.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Jaipur</span>
+      </span>
+    </label>
+    <label class="dest w-forest" style="--k:-2.0">
+      <input type="checkbox" name="dest" value="ranthambore">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/ranthambore.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Ranthambore</span>
+      </span>
+    </label>
+    <label class="dest w-pushkar" style="--k:-1.0">
+      <input type="checkbox" name="dest" value="pushkar">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/pushkar.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Pushkar</span>
+      </span>
+    </label>
+    <label class="dest w-jodhpur" style="--k:0.0">
+      <input type="checkbox" name="dest" value="jodhpur">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/jodhpur.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Jodhpur</span>
+      </span>
+    </label>
+    <label class="dest w-jaisalmer" style="--k:1.0">
+      <input type="checkbox" name="dest" value="jaisalmer">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/jaisalmer.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Jaisalmer</span>
+      </span>
+    </label>
+    <label class="dest w-udaipur" style="--k:2.0">
+      <input type="checkbox" name="dest" value="udaipur">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/udaipur.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Udaipur</span>
+      </span>
+    </label>
+    <label class="dest w-varanasi" style="--k:3.0">
+      <input type="checkbox" name="dest" value="varanasi">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/varanasi.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Varanasi</span>
+      </span>
+    </label>
+    <label class="dest w-amritsar" style="--k:4.0">
+      <input type="checkbox" name="dest" value="amritsar">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/amritsar.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Amritsar</span>
+      </span>
+    </label>
+    <label class="dest w-kerala" style="--k:5.0">
+      <input type="checkbox" name="dest" value="kerala">
+      <span class="dest__card">
+        <span class="dest__ring" aria-hidden="true"></span>
+        <span class="dest__photo"><img src="assets/img/finder/kerala.webp" alt="" width="324" height="540" decoding="async"></span>
+        <span class="dest__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+        <span class="dest__name">Kerala</span>
+      </span>
+    </label></div>
+      <button type="button" class="rail-go rail-go--prev js-only" id="railPrev" aria-label="Earlier places" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="rail-go js-only" id="railNext" aria-label="More places" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </fieldset>
+
+    <div class="shell finder__two">
+      <div class="finder__days">
+        <h2 id="finderDaysLabel">For how many days?</h2>
+        <div class="finder__arc">
+          <svg viewBox="0 0 400 132" aria-hidden="true">
+            <path class="arc__base" d="M20 122A180 92 0 0 1 380 122"/>
+            <path class="arc__fill" id="finderArcFill" pathLength="1" d="M20 122A180 92 0 0 1 380 122"/>
+            <path class="arc__land" d="M0 122H400"/>
+            <g id="finderSun" class="arc__sun"><circle r="19" class="arc__halo"/><circle r="11"/><text id="finderTime" y="38" text-anchor="middle">5:47 AM</text></g>
+          </svg>
+          <input type="range" id="finderDays" name="days" min="1" max="14" step="1" value="6" aria-labelledby="finderDaysLabel">
+        </div>
+        <div class="finder__step js-only">
+          <button type="button" id="finderLess" aria-label="One day less"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+          <b id="finderVal" aria-hidden="true">Any length</b>
+          <button type="button" id="finderMore" aria-label="One day more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+          <button type="button" id="finderAny" class="finder__any" hidden>Any length</button>
+        </div>
+      </div>
+
+      <div class="finder__pass" id="finderPass">
+      <span class="finder__ghost" id="finderBig" aria-hidden="true">?</span>
+      <div class="finder__ticket ticket">
+        <div class="ticket__map"><svg id="finderMap" viewBox="0 0 420 285" aria-hidden="true"></svg><span class="stamp" aria-hidden="true"><i>Private</i><i>Tour</i></span></div>
+        <div class="ticket__body">
+          <p class="ticket__label">Your route</p>
+          <p class="ticket__route" id="ticketRoute">Anywhere in India</p>
+          <dl class="ticket__facts">
+            <div><dt>Days</dt><dd id="ticketDays">Any</dd></div>
+            <div><dt id="ticketCountLabel">Private tours</dt><dd id="ticketCount">62</dd></div>
+          </dl>
+          <p class="ticket__note" id="ticketNote">Pick a place or two and your route draws itself here.</p>
+        </div>
+        <div class="ticket__stub">
+          <a class="btn btn--terra js-only" id="finderShow" href="tours.html">Show my tours</a>
+          <button type="button" class="btn btn--line js-only" id="finderWatch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"/></svg>Watch your journey</button>
+          <noscript><button class="btn btn--terra" type="submit">Show my tours</button></noscript>
+          <p class="ticket__links"><a class="link-more js-only" id="finderPlan" href="contact.html" hidden>Custom plan</a> <a class="link-more" href="tours.html">Explore all tours</a></p>
+        </div>
+      </div>
+      </div>
+    </div>
+    <p class="sr-only" id="finderLive" aria-live="polite"></p>
+  </form>
+  </div>
+
+  <div class="ticket-bar js-only" id="ticketBar">
+    <button type="button" id="barTicket"><b id="barRoute">Anywhere in India</b><span id="barFacts">62 private tours</span></button>
+    <button type="button" class="btn btn--terra btn--sm" id="barShow">Show my tours</button>
+  </div>
+  <div class="shell"><div class="finder__results" id="finderResults" hidden></div></div>
+
+  <div class="shell hero-foot">
+    <div>
       <p class="hero-lede">No coach, no fixed group, no queue you did not choose. A chauffeur, a licensed guide and an itinerary shaped around how early you are willing to get up.</p>
       <div class="hero-actions">
-        <a class="btn btn--gold" href="contact.html">Plan my tour</a>
-        <a class="btn btn--ghost" href="tours.html">Browse the tours</a>
-      </div>
-      <div class="hero-proof">
-        <div><b data-count="26" data-suffix="+">26+</b><span>Years running tours</span></div>
-        <div><b data-count="9000" data-suffix="+">9000+</b><span>Travellers hosted</span></div>
-        <div><b>24 / 7</b><span>Support on the road</span></div>
+        <a class="btn btn--solid" href="contact.html">Plan my tour</a>
+        <a class="btn btn--line" href="tours.html">Browse the tours</a>
       </div>
     </div>
+    <div class="hero-proof">
+      <div><b data-count="26" data-suffix="+">26+</b><span>Years running tours</span></div>
+      <div><b data-count="9000" data-suffix="+">9000+</b><span>Travellers hosted</span></div>
+      <div><b>24 / 7</b><span>Support on the road</span></div>
+    </div>
   </div>
-
-  <a class="hero-scroll" href="#collections-section" aria-label="See the tour collections">
-    <span></span>
-  </a>
 </section>
 
-<!-- ============================================================ trust -->
-<section class="trust">
+<!-- ======================================================= 5:47, first light: trust -->
+<section class="trust section" data-time="05:47" data-melt="#F7F0E1" aria-label="What you can count on">
+  <div class="trust-track"><ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13l2-5h14l2 5v5h-3a2 2 0 11-4 0H8a2 2 0 11-4 0H3v-5z"/></svg><div><b>Private car and chauffeur</b><span>Your party only, door to door</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Licensed local guides</b><span>Government-badged, English speaking</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10z"/></svg><div><b>WhatsApp, day or night</b><span>One number for the whole trip</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg><div><b>Hotels we have slept in</b><span>Checked, not just listed</span></div></li>
+  </ul></div>
+  <button type="button" class="trust-pause" id="trustPause" hidden>Pause</button>
+</section>
+
+<!-- ================================================================ collections -->
+<section class="section band-sand" id="collections-section" data-time="07:30">
   <div class="shell">
-    <ul>
-      <li>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13l2-5h14l2 5v5h-3a2 2 0 11-4 0H8a2 2 0 11-4 0H3v-5z"/></svg>
-        <div><b>Private car and chauffeur</b><span>Your party only, door to door</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
-        <div><b>Licensed local guides</b><span>Government-badged, English speaking</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10z"/></svg>
-        <div><b>WhatsApp, day or night</b><span>One number for the whole trip</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg>
-        <div><b>Hotels we have slept in</b><span>Checked, not just listed</span></div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============================================================ about -->
-<section class="section">
-  <div class="shell about-grid">
-    <div class="about-media">
-      <img src="assets/img/photos/office-800.webp" srcset="assets/img/photos/office-800.webp 800w, assets/img/photos/office-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 440px" alt="The Tajview Holidays office" loading="lazy" decoding="async">
-      <div class="about-years"><b data-count="26">26</b><span>Years in Agra</span></div>
-    </div>
-    <div>
-      <p class="kicker">Who you are booking with</p>
-      <h2>A small Agra outfit that has been doing this a long time</h2>
-      <p>We started in 2000 with one car and a guide licence. The work has not changed much since: meet people at their hotel, show them the Taj Mahal properly, and get them where they are going next without a fuss.</p>
-      <p>What that means in practice is boring in the best way. The driver knows which gate to use on a Friday. The guide knows when to stop talking. The quotation you get is the amount you pay.</p>
-      <div class="stat-row">
-        <div><b data-count="9000" data-suffix="+">9000+</b><span>Guests hosted</span></div>
-        <div><b data-count="40" data-suffix="+">40+</b><span>Countries</span></div>
-        <div><b>4.9 / 5</b><span>Average guest rating</span></div>
-      </div>
-      <p style="margin-top:1.6rem"><a class="link-more" href="about.html">More about how we work</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- ====================================================== collections -->
-<section class="section band-sand" id="collections-section">
-  <div class="shell">
-    <div class="section-head">
-      <div class="inlay-rule"><i></i></div>
+    <div class="section-head section-head--split">
       <h2>Eight ways to see India with us</h2>
       <p>Pick the shape of the trip first — a single morning, a three-city loop, or two weeks across the desert — and we fill in the rest around your dates.</p>
     </div>
-    <div class="collection-grid" id="collections">
+  </div>
+  <div class="arcade" id="collections">
     <a class="collection" href="taj-mahal-tour-packages.html">
-      <img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="Taj Mahal tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="1067" alt="Taj Mahal tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>Taj Mahal tour packages</b>
         <span>Sunrise, day and overnight</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="same-day-tour-packages.html">
-      <img src="assets/img/photos/sikandra-800.webp" srcset="assets/img/photos/sikandra-800.webp 800w, assets/img/photos/sikandra-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="Same day tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/sikandra-800.webp" srcset="assets/img/photos/sikandra-800.webp 800w, assets/img/photos/sikandra-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1280" height="720" alt="Same day tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>Same day tour packages</b>
         <span>Back to Delhi by night</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="golden-triangle-tour-packages.html">
-      <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="Golden Triangle tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="1067" alt="Golden Triangle tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>Golden Triangle tour packages</b>
         <span>Delhi, Agra and Jaipur</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="new-delhi-tour-packages.html">
-      <img src="assets/img/photos/india-gate-800.webp" srcset="assets/img/photos/india-gate-800.webp 800w, assets/img/photos/india-gate-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="New Delhi tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/india-gate-800.webp" srcset="assets/img/photos/india-gate-800.webp 800w, assets/img/photos/india-gate-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="1067" alt="New Delhi tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>New Delhi tour packages</b>
         <span>Old city to New Delhi</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="jaipur-tour-packages.html">
-      <img src="assets/img/photos/hawa-mahal-800.webp" srcset="assets/img/photos/hawa-mahal-800.webp 800w, assets/img/photos/hawa-mahal-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="Jaipur tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/hawa-mahal-800.webp" srcset="assets/img/photos/hawa-mahal-800.webp 800w, assets/img/photos/hawa-mahal-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="900" alt="Jaipur tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>Jaipur tour packages</b>
         <span>Forts, palaces, bazaars</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="rajasthan-tour-packages.html">
-      <img src="assets/img/photos/mehrangarh-800.webp" srcset="assets/img/photos/mehrangarh-800.webp 800w, assets/img/photos/mehrangarh-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="Rajasthan tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/mehrangarh-800.webp" srcset="assets/img/photos/mehrangarh-800.webp 800w, assets/img/photos/mehrangarh-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="1068" alt="Rajasthan tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>Rajasthan tour packages</b>
         <span>Desert cities and havelis</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="south-india-tour-packages.html">
-      <img src="assets/img/photos/kerala-houseboat-800.webp" srcset="assets/img/photos/kerala-houseboat-800.webp 800w, assets/img/photos/kerala-houseboat-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="South India tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/kerala-houseboat-800.webp" srcset="assets/img/photos/kerala-houseboat-800.webp 800w, assets/img/photos/kerala-houseboat-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="1067" alt="South India tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>South India tour packages</b>
         <span>Temples, backwaters, tea hills</span>
-      </figcaption>
+      </span>
     </a>
     <a class="collection" href="wildlife-tour-packages.html">
-      <img src="assets/img/photos/leopard-800.webp" srcset="assets/img/photos/leopard-800.webp 800w, assets/img/photos/leopard-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 220px" alt="Wildlife tour packages" decoding="async" loading="lazy">
-      <figcaption>
+      <span class="arch"><img src="assets/img/photos/leopard-800.webp" srcset="assets/img/photos/leopard-800.webp 800w, assets/img/photos/leopard-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 260px" width="1600" height="1067" alt="Wildlife tour packages" decoding="async" loading="lazy"></span>
+      <span class="collection__cap">
         <b>Wildlife tour packages</b>
         <span>Tigers, leopards and jungle safaris</span>
-      </figcaption>
+      </span>
     </a></div>
-  </div>
 </section>
 
-<!-- =================================================== featured tours -->
-<section class="section">
+<!-- =========================================================== the tours people book -->
+<section class="section tours-lead" data-time="10:15" data-melt="#C98A4B">
   <div class="shell">
-    <div class="section-head">
-      <div class="inlay-rule"><i></i></div>
+    <div class="section-head section-head--split">
       <h2>The tours people actually book</h2>
-      <p>Six itineraries that fill up first, with the pacing and the pickup times that make them work.</p>
+      <p>Six itineraries that fill up first, with the pacing and the pickup times that make them work. <br><a class="link-more" href="tours.html">See all tours</a></p>
     </div>
-    <div class="tour-grid" id="featuredTours">
-    <article class="tour-card" data-href="tours/taj-mahal-day-tour-from-delhi.html">
-      <a class="tour-card__media" href="tours/taj-mahal-day-tour-from-delhi.html" aria-label="View the Taj Mahal day tour from Delhi by car">
-        <img src="assets/img/photos/taj-garden-800.webp" srcset="assets/img/photos/taj-garden-800.webp 800w, assets/img/photos/taj-garden-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="Taj Mahal day tour from Delhi by car" decoding="async" loading="lazy">
-        <span class="tour-card__days">1 day</span>
-        <span class="tour-card__route">Delhi · Agra · Delhi</span>
+  </div>
+</section>
+<div class="tour-chapters" id="featuredTours">
+    <article class="tour-card tour-chapter w-agra" data-href="tours/taj-mahal-day-tour-from-delhi.html" data-slug="taj-mahal-day-tour-from-delhi" data-melt="#C98A4B">
+      <a class="tour-card__media" href="tours/taj-mahal-day-tour-from-delhi.html" aria-label="View the Taj Mahal day tour from Delhi by car" tabindex="-1">
+        <img src="assets/img/photos/taj-garden-800.webp" srcset="assets/img/photos/taj-garden-800.webp 800w, assets/img/photos/taj-garden-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="1600" height="1067" alt="Taj Mahal day tour from Delhi by car" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/taj-mahal-day-tour-from-delhi.html">Taj Mahal day tour from Delhi by car</a></h3>
-        <p>Leave Delhi after dawn, spend the day with the Taj Mahal and Agra Fort, and sleep in your own hotel the same night.</p>
+        <p class="tour-card__days"><b>1</b> <span>day</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Delhi</p>
+          <h3><a href="tours/taj-mahal-day-tour-from-delhi.html">Taj Mahal day tour from Delhi by car</a></h3>
+          <p class="tour-card__sum">Leave Delhi after dawn, spend the day with the Taj Mahal and Agra Fort, and sleep in your own hotel the same night.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="7900">≈ $89</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/taj-mahal-day-tour-from-delhi.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20day%20tour%20from%20Delhi%20by%20car.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/taj-mahal-day-tour-from-delhi.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20day%20tour%20from%20Delhi%20by%20car.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/taj-mahal-sunrise-tour-from-delhi.html">
-      <a class="tour-card__media" href="tours/taj-mahal-sunrise-tour-from-delhi.html" aria-label="View the Taj Mahal sunrise tour from Delhi">
-        <img src="assets/img/photos/taj-sunrise-800.webp" srcset="assets/img/photos/taj-sunrise-800.webp 800w, assets/img/photos/taj-sunrise-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="Taj Mahal sunrise tour from Delhi" decoding="async" loading="lazy">
-        <span class="tour-card__days">1 day</span>
-        <span class="tour-card__route">Delhi · Agra · Sunrise</span>
+    <article class="tour-card tour-chapter w-pushkar" data-href="tours/taj-mahal-sunrise-tour-from-delhi.html" data-slug="taj-mahal-sunrise-tour-from-delhi" data-melt="#A2483B">
+      <a class="tour-card__media" href="tours/taj-mahal-sunrise-tour-from-delhi.html" aria-label="View the Taj Mahal sunrise tour from Delhi" tabindex="-1">
+        <img src="assets/img/photos/taj-sunrise-800.webp" srcset="assets/img/photos/taj-sunrise-800.webp 800w, assets/img/photos/taj-sunrise-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="1600" height="1200" alt="Taj Mahal sunrise tour from Delhi" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/taj-mahal-sunrise-tour-from-delhi.html">Taj Mahal sunrise tour from Delhi</a></h3>
-        <p>A 3 am start from Delhi puts you at the Taj Mahal for first light, the thinnest crowds and the softest photographs — and back in Delhi by mid-afternoon.</p>
+        <p class="tour-card__days"><b>1</b> <span>day</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Sunrise</p>
+          <h3><a href="tours/taj-mahal-sunrise-tour-from-delhi.html">Taj Mahal sunrise tour from Delhi</a></h3>
+          <p class="tour-card__sum">A 3 am start from Delhi puts you at the Taj Mahal for first light, the thinnest crowds and the softest photographs — and back in Delhi by mid-afternoon.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="9400">≈ $106</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/taj-mahal-sunrise-tour-from-delhi.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20sunrise%20tour%20from%20Delhi.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/taj-mahal-sunrise-tour-from-delhi.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20sunrise%20tour%20from%20Delhi.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/taj-mahal-tour-by-gatimaan-express.html">
-      <a class="tour-card__media" href="tours/taj-mahal-tour-by-gatimaan-express.html" aria-label="View the Taj Mahal tour by Gatimaan Express train">
-        <img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="Taj Mahal tour by Gatimaan Express train" decoding="async" loading="lazy">
-        <span class="tour-card__days">1 day</span>
-        <span class="tour-card__route">Delhi · Train · Agra</span>
+    <article class="tour-card tour-chapter w-varanasi" data-href="tours/taj-mahal-tour-by-gatimaan-express.html" data-slug="taj-mahal-tour-by-gatimaan-express" data-melt="#E39A1F">
+      <a class="tour-card__media" href="tours/taj-mahal-tour-by-gatimaan-express.html" aria-label="View the Taj Mahal tour by Gatimaan Express train" tabindex="-1">
+        <img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="1600" height="1067" alt="Taj Mahal tour by Gatimaan Express train" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/taj-mahal-tour-by-gatimaan-express.html">Taj Mahal tour by Gatimaan Express train</a></h3>
-        <p>India's fastest train covers Delhi to Agra in 100 minutes, so the whole monument day happens without a long road run.</p>
+        <p class="tour-card__days"><b>1</b> <span>day</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Train · Agra</p>
+          <h3><a href="tours/taj-mahal-tour-by-gatimaan-express.html">Taj Mahal tour by Gatimaan Express train</a></h3>
+          <p class="tour-card__sum">India's fastest train covers Delhi to Agra in 100 minutes, so the whole monument day happens without a long road run.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="11500">≈ $130</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/taj-mahal-tour-by-gatimaan-express.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20tour%20by%20Gatimaan%20Express%20train.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/taj-mahal-tour-by-gatimaan-express.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20tour%20by%20Gatimaan%20Express%20train.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/3-days-golden-triangle-private-tour.html">
-      <a class="tour-card__media" href="tours/3-days-golden-triangle-private-tour.html" aria-label="View the 3 days Golden Triangle private tour">
-        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="3 days Golden Triangle private tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">3 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+    <article class="tour-card tour-chapter w-triangle" data-href="tours/3-days-golden-triangle-private-tour.html" data-slug="3-days-golden-triangle-private-tour" data-melt="#D9A441">
+      <a class="tour-card__media" href="tours/3-days-golden-triangle-private-tour.html" aria-label="View the 3 days Golden Triangle private tour" tabindex="-1">
+        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="1600" height="1067" alt="3 days Golden Triangle private tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/3-days-golden-triangle-private-tour.html">3 days Golden Triangle private tour</a></h3>
-        <p>The classic route at its briskest: Delhi's monuments, a sunrise Taj Mahal and Jaipur's forts in three well-planned days.</p>
+        <p class="tour-card__days"><b>3</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/3-days-golden-triangle-private-tour.html">3 days Golden Triangle private tour</a></h3>
+          <p class="tour-card__sum">The classic route at its briskest: Delhi's monuments, a sunrise Taj Mahal and Jaipur's forts in three well-planned days.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="32500">≈ $367</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/3-days-golden-triangle-private-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%203%20days%20Golden%20Triangle%20private%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/3-days-golden-triangle-private-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%203%20days%20Golden%20Triangle%20private%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/taj-mahal-luxury-car-tour-from-delhi.html">
-      <a class="tour-card__media" href="tours/taj-mahal-luxury-car-tour-from-delhi.html" aria-label="View the Taj Mahal luxury car tour from Delhi">
-        <img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="Taj Mahal luxury car tour from Delhi" decoding="async" loading="lazy">
-        <span class="tour-card__days">1 day</span>
-        <span class="tour-card__route">Delhi · Agra · Delhi</span>
+    <article class="tour-card tour-chapter w-delhi" data-href="tours/taj-mahal-luxury-car-tour-from-delhi.html" data-slug="taj-mahal-luxury-car-tour-from-delhi" data-melt="#7A2E2E">
+      <a class="tour-card__media" href="tours/taj-mahal-luxury-car-tour-from-delhi.html" aria-label="View the Taj Mahal luxury car tour from Delhi" tabindex="-1">
+        <img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="1600" height="1067" alt="Taj Mahal luxury car tour from Delhi" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/taj-mahal-luxury-car-tour-from-delhi.html">Taj Mahal luxury car tour from Delhi</a></h3>
-        <p>The same-day Agra run in a chauffeur-driven luxury car, with a 5-star lunch and door-to-door pickup anywhere in Delhi NCR.</p>
+        <p class="tour-card__days"><b>1</b> <span>day</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Delhi</p>
+          <h3><a href="tours/taj-mahal-luxury-car-tour-from-delhi.html">Taj Mahal luxury car tour from Delhi</a></h3>
+          <p class="tour-card__sum">The same-day Agra run in a chauffeur-driven luxury car, with a 5-star lunch and door-to-door pickup anywhere in Delhi NCR.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="16500">≈ $186</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/taj-mahal-luxury-car-tour-from-delhi.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20luxury%20car%20tour%20from%20Delhi.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/taj-mahal-luxury-car-tour-from-delhi.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%20Taj%20Mahal%20luxury%20car%20tour%20from%20Delhi.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/13-days-classic-rajasthan-cultural-tour.html">
-      <a class="tour-card__media" href="tours/13-days-classic-rajasthan-cultural-tour.html" aria-label="View the 13 days classic Rajasthan cultural tour">
-        <img src="assets/img/photos/jaisalmer-city-800.webp" srcset="assets/img/photos/jaisalmer-city-800.webp 800w, assets/img/photos/jaisalmer-city-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="13 days classic Rajasthan cultural tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">13 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur · Bikaner · Jaisalmer · Jodhpur · Udaipur</span>
+    <article class="tour-card tour-chapter w-rajasthan" data-href="tours/13-days-classic-rajasthan-cultural-tour.html" data-slug="13-days-classic-rajasthan-cultural-tour" data-melt="#5E1F24">
+      <a class="tour-card__media" href="tours/13-days-classic-rajasthan-cultural-tour.html" aria-label="View the 13 days classic Rajasthan cultural tour" tabindex="-1">
+        <img src="assets/img/photos/jaisalmer-800.webp" srcset="assets/img/photos/jaisalmer-800.webp 800w, assets/img/photos/jaisalmer-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="1600" height="874" alt="13 days classic Rajasthan cultural tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/13-days-classic-rajasthan-cultural-tour.html">13 days classic Rajasthan cultural tour</a></h3>
-        <p>The full desert circuit — Bikaner, a night in a Jaisalmer desert camp, Mehrangarh and Udaipur — with the Taj Mahal at the start.</p>
+        <p class="tour-card__days"><b>13</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur · Bikaner · Jaisalmer · Jodhpur · Udaipur</p>
+          <h3><a href="tours/13-days-classic-rajasthan-cultural-tour.html">13 days classic Rajasthan cultural tour</a></h3>
+          <p class="tour-card__sum">The full desert circuit — Bikaner, a night in a Jaisalmer desert camp, Mehrangarh and Udaipur — with the Taj Mahal at the start.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="162000">≈ $1,831</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/13-days-classic-rajasthan-cultural-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%2013%20days%20classic%20Rajasthan%20cultural%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/13-days-classic-rajasthan-cultural-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%2013%20days%20classic%20Rajasthan%20cultural%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article></div>
-    <p style="margin-top:2rem"><a class="link-more" href="tours.html">See all tours</a></p>
+
+<!-- ===================================================== 12:00, midday: golden triangle -->
+<section class="gt" data-time="12:00" data-melt="#D9A441">
+  <div class="gt-scene">
+    <div class="gt-pin">
+      <div class="shell gt-head">
+        <div class="section-head">
+          <h2>Golden Triangle, cut to the time you have</h2>
+          <p>Delhi, Agra and Jaipur work at three days and they work at six. The difference is how much of each city you actually get to stand in.</p>
+        </div>
+      </div>
+      <ol class="gt-stops">
+        <li class="gt-stop is-on"><b>Delhi</b><span class="arch"><img src="assets/img/photos/india-gate-800.webp" srcset="assets/img/photos/india-gate-800.webp 800w, assets/img/photos/india-gate-1600.webp 1600w" sizes="(max-width: 900px) 80vw, 460px" width="1600" height="1066" alt="India Gate in Delhi" loading="lazy" decoding="async"></span></li>
+        <li class="gt-stop"><b>Agra</b><span class="arch"><img src="assets/img/photos/taj-pool-800.webp" srcset="assets/img/photos/taj-pool-800.webp 800w, assets/img/photos/taj-pool-1600.webp 1600w" sizes="(max-width: 900px) 80vw, 460px" width="1600" height="1067" alt="The Taj Mahal and its long pool in Agra" loading="lazy" decoding="async"></span></li>
+        <li class="gt-stop"><b>Jaipur</b><span class="arch"><img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 900px) 80vw, 460px" width="1600" height="1066" alt="Amber Fort above Maota Lake in Jaipur" loading="lazy" decoding="async"></span></li>
+      </ol>
+      <svg class="gt-route" viewBox="0 0 1000 120" aria-hidden="true">
+        <path class="gt-route__base" d="M40 84Q270-20 500 74T960 60"/>
+        <path class="gt-route__draw" d="M40 84Q270-20 500 74T960 60"/>
+        <circle cx="40" cy="84" r="6"/><circle cx="500" cy="74" r="6"/><circle cx="960" cy="60" r="6"/>
+        <g class="gt-route__sun" transform="translate(40 84)"><circle r="22"/><circle r="11"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="shell gt-plans">
+    <div class="duration-tabs" id="durationTabs" role="tablist" aria-label="Golden Triangle length"><button role="tab" type="button" id="gt-tab-0" aria-controls="gt-panel-0" aria-selected="true">3 days</button><button role="tab" type="button" id="gt-tab-1" aria-controls="gt-panel-1" aria-selected="false" tabindex="-1">4 days</button><button role="tab" type="button" id="gt-tab-2" aria-controls="gt-panel-2" aria-selected="false" tabindex="-1">5 days</button><button role="tab" type="button" id="gt-tab-3" aria-controls="gt-panel-3" aria-selected="false" tabindex="-1">6 days</button><button role="tab" type="button" id="gt-tab-4" aria-controls="gt-panel-4" aria-selected="false" tabindex="-1">7 days</button><button role="tab" type="button" id="gt-tab-5" aria-controls="gt-panel-5" aria-selected="false" tabindex="-1">2 days</button><button role="tab" type="button" id="gt-tab-6" aria-controls="gt-panel-6" aria-selected="false" tabindex="-1">7 days</button><button role="tab" type="button" id="gt-tab-custom" aria-controls="gt-panel-custom" aria-selected="false" tabindex="-1">Custom</button></div>
+    <div class="paper" id="durationPanel">
+    <div class="itin-panel" role="tabpanel" id="gt-panel-0" aria-labelledby="gt-tab-0">
+      <h3>3 days Golden Triangle private tour</h3>
+      <p>The classic route at its briskest: Delhi's monuments, a sunrise Taj Mahal and Jaipur's forts in three well-planned days.</p>
+      <div class="itin-facts">
+        <div><b>2 nights</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no">1</span><span><b>Delhi sightseeing, then on to Agra</b><br>Pickup at 9 am from your hotel or the airport. Old Delhi first — Jama Masjid, a cycle-rickshaw through Chandni Chowk, a walk through the Khari Baoli spice market and a photo stop outside the Red Fort. Then New Delhi — Humayun's Tomb, India Gate, a drive past Parliament House and Rashtrapati Bhavan, Qutub Minar and the Lotus Temple. In the evening, about three hours on the expressway to Agra. Overnight in Agra.</span></li><li><span class="day-no">2</span><span><b>Taj Mahal at sunrise, Agra Fort and the road to Jaipur</b><br>The Taj Mahal at first light, then back to the hotel for breakfast and checkout. Agra Fort — its palaces, audience halls and views of the Taj — then west towards Jaipur with a stop at Fatehpur Sikri and the Buland Darwaza. About four hours in all. Overnight in Jaipur.</span></li><li><span class="day-no">3</span><span><b>Jaipur, then back to Delhi</b><br>Breakfast and checkout. Amber Fort on its hill above the Aravallis, a photo stop at Jal Mahal on Man Sagar Lake, the Hawa Mahal and its 953 windows, the City Palace and the Jantar Mantar observatory. Then about four hours back to Delhi, with drop-off around 8 pm.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/3-days-golden-triangle-private-tour.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-1" aria-labelledby="gt-tab-1">
+      <h3>4 days Golden Triangle classic tour</h3>
+      <p>The three cities with a full day for Jaipur — Delhi on the way out, the Taj at sunrise, Fatehpur Sikri on the road, and the drive home timed to your flight.</p>
+      <div class="itin-facts">
+        <div><b>3 nights</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no">1</span><span><b>Old and New Delhi, then Agra</b><br>Breakfast and checkout at 9 am. New Delhi in the morning — Qutub Minar, Humayun's Tomb, the Lotus Temple, India Gate and a drive past Parliament House. Lunch, then Old Delhi — Jama Masjid, a cycle-rickshaw through Chandni Chowk, a walk through the Khari Baoli spice market and a photo stop outside the Red Fort. About three hours to Agra. Overnight in Agra.</span></li><li><span class="day-no">2</span><span><b>Taj Mahal at sunrise, Agra Fort and Fatehpur Sikri</b><br>The Taj Mahal at sunrise, then breakfast and checkout. Agra Fort, once the emperors' residence, then on to Jaipur with a stop at Fatehpur Sikri, the city Akbar built and left. Overnight in Jaipur.</span></li><li><span class="day-no">3</span><span><b>A full day in Jaipur</b><br>Breakfast at 8 am or later. Amber Fort, a photo stop at Jal Mahal, the Hawa Mahal, the City Palace, the Jantar Mantar observatory and the painted arches of Patrika Gate. Overnight in Jaipur.</span></li><li><span class="day-no">4</span><span><b>Back to Delhi</b><br>Breakfast and checkout timed to your flight, then five to six hours back to Delhi with drop-off at the airport or your hotel. You can also finish in Jaipur — just tell us.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/4-days-golden-triangle-classic-tour.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-2" aria-labelledby="gt-tab-2">
+      <h3>5 days Golden Triangle discovery tour</h3>
+      <p>An arrival day to land properly, then Delhi, the Taj at sunrise, Fatehpur Sikri and two nights in Jaipur — the three cities without the rush.</p>
+      <div class="itin-facts">
+        <div><b>4 nights</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no">1</span><span><b>Arrive in Delhi</b><br>Our representative meets you at the airport and takes you to your hotel. The evening is yours. Overnight in Delhi.</span></li><li><span class="day-no">2</span><span><b>Old and New Delhi, then Agra</b><br>Breakfast and checkout at 9 am. New Delhi — Qutub Minar, Humayun's Tomb, the Lotus Temple, India Gate and a drive past Parliament House. Lunch, then Old Delhi — Jama Masjid, a cycle-rickshaw through Chandni Chowk, a walk through the Khari Baoli spice market and a photo stop outside the Red Fort. About three hours to Agra. Overnight in Agra.</span></li><li><span class="day-no">3</span><span><b>Taj Mahal at sunrise and the road to Jaipur</b><br>The Taj Mahal at sunrise, then back for breakfast and checkout. Agra Fort, then about four hours to Jaipur with a stop at Fatehpur Sikri. Overnight in Jaipur.</span></li><li><span class="day-no">4</span><span><b>Jaipur city tour</b><br>Breakfast at 8 am or later. Amber Fort, a photo stop at Jal Mahal, the Hawa Mahal, the City Palace, the Jantar Mantar and Patrika Gate. Overnight in Jaipur.</span></li><li><span class="day-no">5</span><span><b>Back to Delhi</b><br>Breakfast and checkout timed to your flight, then the drive to Delhi and drop-off at the airport. Finishing in Jaipur instead is easy to arrange.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/5-days-golden-triangle-discovery-tour.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-3" aria-labelledby="gt-tab-3">
+      <h3>6 days Golden Triangle heritage tour</h3>
+      <p>Six days and heritage hotels: a full day for Delhi, sunset and sunrise at the Taj, Fatehpur Sikri on the way west and a whole day in Jaipur.</p>
+      <div class="itin-facts">
+        <div><b>5 nights</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no">1</span><span><b>Arrive in Delhi</b><br>Our representative meets you and takes you to your hotel. Time to rest. Overnight in Delhi.</span></li><li><span class="day-no">2</span><span><b>Old and New Delhi</b><br>Pickup at 9 am. Old Delhi — Jama Masjid, a cycle-rickshaw through Chandni Chowk, a walk through the Khari Baoli spice market and a photo stop outside the Red Fort. Then New Delhi — Humayun's Tomb, India Gate, Parliament House, Qutub Minar and the Lotus Temple. Overnight in Delhi.</span></li><li><span class="day-no">3</span><span><b>To Agra — the Baby Taj and Mehtab Bagh</b><br>Breakfast and checkout at 10 am, about three hours to Agra. Itimad-ud-Daulah in the afternoon, then sunset at Mehtab Bagh with the Taj across the Yamuna. Overnight in Agra.</span></li><li><span class="day-no">4</span><span><b>Sunrise Taj Mahal, Agra Fort and Fatehpur Sikri</b><br>The Taj Mahal at sunrise, breakfast and checkout, then Agra Fort. On to Jaipur — about four hours — stopping at Fatehpur Sikri, the old Mughal capital. Overnight in Jaipur.</span></li><li><span class="day-no">5</span><span><b>Jaipur city tour</b><br>Amber Fort on its hill, a photo stop at Jal Mahal, the Hawa Mahal, the City Palace and the Jantar Mantar, with Patrika Gate in the late-afternoon light. Overnight in Jaipur.</span></li><li><span class="day-no">6</span><span><b>Back to Delhi</b><br>Checkout at 11 am and four to five hours back to Delhi, arriving around 3 to 4 pm at your hotel or the airport.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/6-days-golden-triangle-heritage-tour.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-4" aria-labelledby="gt-tab-4">
+      <h3>7 days Golden Triangle tour with Ranthambore</h3>
+      <p>The classic route with two tiger safaris folded in — Delhi, the Taj Mahal, Ranthambore National Park and Jaipur, in one private journey.</p>
+      <div class="itin-facts">
+        <div><b>6 nights</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Ranthambore · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no">1</span><span><b>Arrive in Delhi</b><br>Arrive in Delhi, meet our representative and transfer to your hotel. Evening at leisure.</span></li><li><span class="day-no">2</span><span><b>Old and New Delhi with your guide</b><br>New Delhi from 9 am — Humayun's Tomb, Qutub Minar, Lotus Temple, India Gate and a drive past Parliament House. After lunch, Old Delhi: Jama Masjid, a rickshaw ride through Chandni Chowk, the spice market and the Red Fort from outside.</span></li><li><span class="day-no">3</span><span><b>To Agra, the Baby Taj and Mehtab Bagh</b><br>Checkout at 10 am and drive to Agra. Itimad-ud-Daulah, the Baby Taj, then Mehtab Bagh for sunset across the river.</span></li><li><span class="day-no">4</span><span><b>Sunrise Taj Mahal, Agra Fort, on to Ranthambore</b><br>Taj Mahal at sunrise. After breakfast and checkout, Agra Fort, then the drive to Ranthambore with a stop at Fatehpur Sikri.</span></li><li><span class="day-no">5</span><span><b>Two tiger safaris in Ranthambore</b><br>Morning and afternoon safaris in Ranthambore National Park by shared Gypsy, looking for Bengal tigers, deer and wild boar.</span></li><li><span class="day-no">6</span><span><b>To Jaipur — City Palace and Hawa Mahal</b><br>Drive to Jaipur, about 150 km. On arrival, City Palace, Hawa Mahal, Jantar Mantar and Patrika Gate.</span></li><li><span class="day-no">7</span><span><b>Amber Fort, Jal Mahal and the return to Delhi</b><br>Amber Fort and Jal Mahal, time for gemstones, block print and blue pottery, then the drive back to Delhi by 7 or 8 pm.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/7-days-golden-triangle-with-ranthambore.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-5" aria-labelledby="gt-tab-5">
+      <h3>2 days Golden Triangle tour</h3>
+      <p>The tightest version of the route: Agra on day one, Jaipur on day two, back in Delhi by night. Long days, but all three cities in a weekend.</p>
+      <div class="itin-facts">
+        <div><b>1 night</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no is-long">1 · 7:00 AM</span><span><b>Delhi to Agra</b><br>Pickup from your hotel, the airport or any address in Delhi NCR, and about three hours to Agra in a private AC car.</span></li><li><span class="day-no is-long">1 · 10:00 AM</span><span><b>Taj Mahal and Agra Fort</b><br>Meet your guide in Agra for the Taj Mahal, then Agra Fort, the red sandstone fortress of the Mughals.</span></li><li><span class="day-no is-long">1 · Afternoon</span><span><b>On to Jaipur</b><br>About four hours west to Jaipur. Check in. Overnight in Jaipur.</span></li><li><span class="day-no is-long">2 · 9:00 AM</span><span><b>Amber Fort and Jal Mahal</b><br>Breakfast and checkout. Amber Fort — with an elephant ride up to the gate if one is available — then a photo stop at Jal Mahal, the water palace.</span></li><li><span class="day-no is-long">2 · Midday</span><span><b>City Palace, Jantar Mantar and Hawa Mahal</b><br>The City Palace, the Jantar Mantar observatory and the Hawa Mahal.</span></li><li><span class="day-no is-long">2 · Afternoon</span><span><b>Back to Delhi</b><br>The drive back to Delhi, arriving in the evening at your hotel or chosen address.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/2-days-golden-triangle-tour.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-6" aria-labelledby="gt-tab-6">
+      <h3>7 days Golden Triangle tour</h3>
+      <p>Three cities over a full week, with two nights in each and days that end before dark. The version for people who dislike being hurried.</p>
+      <div class="itin-facts">
+        <div><b>6 nights</b><span>Handpicked hotels with breakfast</span></div>
+        <div><b>Private car</b><span>Chauffeur for the whole route</span></div>
+        <div><b>Delhi · Agra · Jaipur</b><span>Pickup and drop in Delhi</span></div>
+      </div>
+      <ol class="day-list">
+        <li><span class="day-no">1</span><span><b>Arrive in Delhi</b><br>Arrive in Delhi, transfer to your hotel, evening at leisure.</span></li><li><span class="day-no">2</span><span><b>Old Delhi in the morning, New Delhi after lunch</b><br>Old Delhi in the morning — Jama Masjid, a rickshaw through Chandni Chowk, the spice market — then New Delhi's monuments in the afternoon.</span></li><li><span class="day-no">3</span><span><b>To Agra — Agra Fort and Mehtab Bagh</b><br>Drive to Agra. Agra Fort in the afternoon, sunset at Mehtab Bagh.</span></li><li><span class="day-no">4</span><span><b>Sunrise Taj Mahal and a free afternoon</b><br>Taj Mahal at sunrise, Itimad-ud-Daulah after breakfast, and a free afternoon for the marble inlay workshops.</span></li><li><span class="day-no">5</span><span><b>Fatehpur Sikri, Chand Baori and on to Jaipur</b><br>To Jaipur via Fatehpur Sikri and the Chand Baori stepwell.</span></li><li><span class="day-no">6</span><span><b>Amber Fort, the stepwell and Nahargarh at sunset</b><br>Amber Fort at opening, Panna Meena stepwell, City Palace and Jantar Mantar, sunset at Nahargarh.</span></li><li><span class="day-no">7</span><span><b>A free morning, then back to Delhi</b><br>A free morning for the bazaars, then the drive back to Delhi.</span></li>
+      </ol>
+      <a class="btn btn--solid" href="tours/7-days-golden-triangle-tour.html">See the full itinerary</a>
+    </div>
+    <div class="itin-panel" role="tabpanel" id="gt-panel-custom" aria-labelledby="gt-tab-custom">
+      <h3>Build it around your own dates</h3>
+      <p>Tell us how many days you have, the hotel style you like and what you would rather skip. We send back a day-by-day plan and a fixed quotation, usually within a few hours.</p>
+      <a class="btn btn--solid" data-wa="Hello Tajview Holidays, I would like a custom Golden Triangle itinerary." target="_blank" rel="noopener" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20a%20custom%20Golden%20Triangle%20itinerary.">Ask for a custom plan</a>
+    </div></div>
   </div>
 </section>
-
-<!-- =============================== golden triangle duration selector -->
-<section class="section band-dark jali-veil">
-  <div class="shell">
-    <div class="section-head">
-      <div class="inlay-rule"><i></i></div>
-      <h2>Golden Triangle, cut to the time you have</h2>
-      <p>Delhi, Agra and Jaipur work at three days and they work at six. The difference is how much of each city you actually get to stand in.</p>
-    </div>
-
-    <div class="itin">
-      <div class="itin-media">
-        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" alt="Amber Fort above Maota Lake in Jaipur" loading="lazy" decoding="async">
-      </div>
-      <div>
-        <div class="duration-tabs" id="durationTabs" role="tablist" aria-label="Golden Triangle length"></div>
-        <div class="itin-panel" id="durationPanel"></div>
-      </div>
-    </div>
-
-    <div class="tour-grid" id="gtTours" style="margin-top:3rem">
-    <article class="tour-card" data-href="tours/3-days-golden-triangle-private-tour.html">
-      <a class="tour-card__media" href="tours/3-days-golden-triangle-private-tour.html" aria-label="View the 3 days Golden Triangle private tour">
-        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="3 days Golden Triangle private tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">3 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+<section class="tour-index band-sand" data-time="13:30"><div class="shell" id="gtTours">
+    <article class="tour-card tour-row w-triangle" data-href="tours/3-days-golden-triangle-private-tour.html" data-slug="3-days-golden-triangle-private-tour">
+      <a class="tour-card__media" href="tours/3-days-golden-triangle-private-tour.html" aria-label="View the 3 days Golden Triangle private tour" tabindex="-1">
+        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1067" alt="3 days Golden Triangle private tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/3-days-golden-triangle-private-tour.html">3 days Golden Triangle private tour</a></h3>
-        <p>The classic route at its briskest: Delhi's monuments, a sunrise Taj Mahal and Jaipur's forts in three well-planned days.</p>
+        <p class="tour-card__days"><b>3</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/3-days-golden-triangle-private-tour.html">3 days Golden Triangle private tour</a></h3>
+          <p class="tour-card__sum">The classic route at its briskest: Delhi's monuments, a sunrise Taj Mahal and Jaipur's forts in three well-planned days.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="32500">≈ $367</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/3-days-golden-triangle-private-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%203%20days%20Golden%20Triangle%20private%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/3-days-golden-triangle-private-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%203%20days%20Golden%20Triangle%20private%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/4-days-golden-triangle-classic-tour.html">
-      <a class="tour-card__media" href="tours/4-days-golden-triangle-classic-tour.html" aria-label="View the 4 days Golden Triangle classic tour">
-        <img src="assets/img/photos/hawa-mahal-close-800.webp" srcset="assets/img/photos/hawa-mahal-close-800.webp 800w, assets/img/photos/hawa-mahal-close-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="4 days Golden Triangle classic tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">4 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+    <article class="tour-card tour-row w-temple" data-href="tours/4-days-golden-triangle-classic-tour.html" data-slug="4-days-golden-triangle-classic-tour">
+      <a class="tour-card__media" href="tours/4-days-golden-triangle-classic-tour.html" aria-label="View the 4 days Golden Triangle classic tour" tabindex="-1">
+        <img src="assets/img/photos/hawa-mahal-close-800.webp" srcset="assets/img/photos/hawa-mahal-close-800.webp 800w, assets/img/photos/hawa-mahal-close-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="900" alt="4 days Golden Triangle classic tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/4-days-golden-triangle-classic-tour.html">4 days Golden Triangle classic tour</a></h3>
-        <p>The three cities with a full day for Jaipur — Delhi on the way out, the Taj at sunrise, Fatehpur Sikri on the road, and the drive home timed to your flight.</p>
+        <p class="tour-card__days"><b>4</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/4-days-golden-triangle-classic-tour.html">4 days Golden Triangle classic tour</a></h3>
+          <p class="tour-card__sum">The three cities with a full day for Jaipur — Delhi on the way out, the Taj at sunrise, Fatehpur Sikri on the road, and the drive home timed to your flight.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="41900">≈ $473</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/4-days-golden-triangle-classic-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%204%20days%20Golden%20Triangle%20classic%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/4-days-golden-triangle-classic-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%204%20days%20Golden%20Triangle%20classic%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/5-days-golden-triangle-discovery-tour.html">
-      <a class="tour-card__media" href="tours/5-days-golden-triangle-discovery-tour.html" aria-label="View the 5 days Golden Triangle discovery tour">
-        <img src="assets/img/photos/india-gate-800.webp" srcset="assets/img/photos/india-gate-800.webp 800w, assets/img/photos/india-gate-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="5 days Golden Triangle discovery tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">5 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+    <article class="tour-card tour-row w-delhi" data-href="tours/5-days-golden-triangle-discovery-tour.html" data-slug="5-days-golden-triangle-discovery-tour">
+      <a class="tour-card__media" href="tours/5-days-golden-triangle-discovery-tour.html" aria-label="View the 5 days Golden Triangle discovery tour" tabindex="-1">
+        <img src="assets/img/photos/india-gate-800.webp" srcset="assets/img/photos/india-gate-800.webp 800w, assets/img/photos/india-gate-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1067" alt="5 days Golden Triangle discovery tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/5-days-golden-triangle-discovery-tour.html">5 days Golden Triangle discovery tour</a></h3>
-        <p>An arrival day to land properly, then Delhi, the Taj at sunrise, Fatehpur Sikri and two nights in Jaipur — the three cities without the rush.</p>
+        <p class="tour-card__days"><b>5</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/5-days-golden-triangle-discovery-tour.html">5 days Golden Triangle discovery tour</a></h3>
+          <p class="tour-card__sum">An arrival day to land properly, then Delhi, the Taj at sunrise, Fatehpur Sikri and two nights in Jaipur — the three cities without the rush.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="52400">≈ $592</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/5-days-golden-triangle-discovery-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%205%20days%20Golden%20Triangle%20discovery%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/5-days-golden-triangle-discovery-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%205%20days%20Golden%20Triangle%20discovery%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/6-days-golden-triangle-heritage-tour.html">
-      <a class="tour-card__media" href="tours/6-days-golden-triangle-heritage-tour.html" aria-label="View the 6 days Golden Triangle heritage tour">
-        <img src="assets/img/photos/humayun-tomb-800.webp" srcset="assets/img/photos/humayun-tomb-800.webp 800w, assets/img/photos/humayun-tomb-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="6 days Golden Triangle heritage tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">6 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+    <article class="tour-card tour-row w-forest" data-href="tours/6-days-golden-triangle-heritage-tour.html" data-slug="6-days-golden-triangle-heritage-tour">
+      <a class="tour-card__media" href="tours/6-days-golden-triangle-heritage-tour.html" aria-label="View the 6 days Golden Triangle heritage tour" tabindex="-1">
+        <img src="assets/img/photos/humayun-tomb-800.webp" srcset="assets/img/photos/humayun-tomb-800.webp 800w, assets/img/photos/humayun-tomb-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1500" height="1000" alt="6 days Golden Triangle heritage tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/6-days-golden-triangle-heritage-tour.html">6 days Golden Triangle heritage tour</a></h3>
-        <p>Six days and heritage hotels: a full day for Delhi, sunset and sunrise at the Taj, Fatehpur Sikri on the way west and a whole day in Jaipur.</p>
+        <p class="tour-card__days"><b>6</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/6-days-golden-triangle-heritage-tour.html">6 days Golden Triangle heritage tour</a></h3>
+          <p class="tour-card__sum">Six days and heritage hotels: a full day for Delhi, sunset and sunrise at the Taj, Fatehpur Sikri on the way west and a whole day in Jaipur.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="64800">≈ $732</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/6-days-golden-triangle-heritage-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%206%20days%20Golden%20Triangle%20heritage%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/6-days-golden-triangle-heritage-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%206%20days%20Golden%20Triangle%20heritage%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/7-days-golden-triangle-with-ranthambore.html">
-      <a class="tour-card__media" href="tours/7-days-golden-triangle-with-ranthambore.html" aria-label="View the 7 days Golden Triangle tour with Ranthambore">
-        <img src="assets/img/photos/jaswant-thada-800.webp" srcset="assets/img/photos/jaswant-thada-800.webp 800w, assets/img/photos/jaswant-thada-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="7 days Golden Triangle tour with Ranthambore" decoding="async" loading="lazy">
-        <span class="tour-card__days">7 days</span>
-        <span class="tour-card__route">Delhi · Agra · Ranthambore · Jaipur</span>
+    <article class="tour-card tour-row w-forest" data-href="tours/7-days-golden-triangle-with-ranthambore.html" data-slug="7-days-golden-triangle-with-ranthambore">
+      <a class="tour-card__media" href="tours/7-days-golden-triangle-with-ranthambore.html" aria-label="View the 7 days Golden Triangle tour with Ranthambore" tabindex="-1">
+        <img src="assets/img/photos/jaswant-thada-800.webp" srcset="assets/img/photos/jaswant-thada-800.webp 800w, assets/img/photos/jaswant-thada-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1000" alt="7 days Golden Triangle tour with Ranthambore" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/7-days-golden-triangle-with-ranthambore.html">7 days Golden Triangle tour with Ranthambore</a></h3>
-        <p>The classic route with two tiger safaris folded in — Delhi, the Taj Mahal, Ranthambore National Park and Jaipur, in one private journey.</p>
+        <p class="tour-card__days"><b>7</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Ranthambore · Jaipur</p>
+          <h3><a href="tours/7-days-golden-triangle-with-ranthambore.html">7 days Golden Triangle tour with Ranthambore</a></h3>
+          <p class="tour-card__sum">The classic route with two tiger safaris folded in — Delhi, the Taj Mahal, Ranthambore National Park and Jaipur, in one private journey.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="86500">≈ $977</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/7-days-golden-triangle-with-ranthambore.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%207%20days%20Golden%20Triangle%20tour%20with%20Ranthambore.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/7-days-golden-triangle-with-ranthambore.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%207%20days%20Golden%20Triangle%20tour%20with%20Ranthambore.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/8-days-golden-triangle-with-udaipur.html">
-      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-udaipur.html" aria-label="View the 8 days Golden Triangle tour with Udaipur">
-        <img src="assets/img/photos/udaipur-lake-800.webp" srcset="assets/img/photos/udaipur-lake-800.webp 800w, assets/img/photos/udaipur-lake-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="8 days Golden Triangle tour with Udaipur" decoding="async" loading="lazy">
-        <span class="tour-card__days">8 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur · Udaipur</span>
+    <article class="tour-card tour-row w-udaipur" data-href="tours/8-days-golden-triangle-with-udaipur.html" data-slug="8-days-golden-triangle-with-udaipur">
+      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-udaipur.html" aria-label="View the 8 days Golden Triangle tour with Udaipur" tabindex="-1">
+        <img src="assets/img/photos/udaipur-lake-800.webp" srcset="assets/img/photos/udaipur-lake-800.webp 800w, assets/img/photos/udaipur-lake-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1000" alt="8 days Golden Triangle tour with Udaipur" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/8-days-golden-triangle-with-udaipur.html">8 days Golden Triangle tour with Udaipur</a></h3>
-        <p>Delhi, Agra and Jaipur at a steady pace, then Udaipur's lakes and palaces to finish, with the flight home from there.</p>
+        <p class="tour-card__days"><b>8</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur · Udaipur</p>
+          <h3><a href="tours/8-days-golden-triangle-with-udaipur.html">8 days Golden Triangle tour with Udaipur</a></h3>
+          <p class="tour-card__sum">Delhi, Agra and Jaipur at a steady pace, then Udaipur's lakes and palaces to finish, with the flight home from there.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="98000">≈ $1,107</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/8-days-golden-triangle-with-udaipur.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Udaipur.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/8-days-golden-triangle-with-udaipur.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Udaipur.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html">
-      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html" aria-label="View the 8 days Golden Triangle tour with Pushkar and Jodhpur">
-        <img src="assets/img/photos/umaid-bhawan-800.webp" srcset="assets/img/photos/umaid-bhawan-800.webp 800w, assets/img/photos/umaid-bhawan-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="8 days Golden Triangle tour with Pushkar and Jodhpur" decoding="async" loading="lazy">
-        <span class="tour-card__days">8 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur · Pushkar · Jodhpur</span>
+    <article class="tour-card tour-row w-jodhpur" data-href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html" data-slug="8-days-golden-triangle-with-pushkar-jodhpur">
+      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html" aria-label="View the 8 days Golden Triangle tour with Pushkar and Jodhpur" tabindex="-1">
+        <img src="assets/img/photos/mehrangarh-800.webp" srcset="assets/img/photos/mehrangarh-800.webp 800w, assets/img/photos/mehrangarh-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1068" alt="8 days Golden Triangle tour with Pushkar and Jodhpur" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html">8 days Golden Triangle tour with Pushkar and Jodhpur</a></h3>
-        <p>The classic three cities, then the temple town of Pushkar and the blue streets below Mehrangarh Fort in Jodhpur.</p>
+        <p class="tour-card__days"><b>8</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur · Pushkar · Jodhpur</p>
+          <h3><a href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html">8 days Golden Triangle tour with Pushkar and Jodhpur</a></h3>
+          <p class="tour-card__sum">The classic three cities, then the temple town of Pushkar and the blue streets below Mehrangarh Fort in Jodhpur.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="96500">≈ $1,090</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Pushkar%20and%20Jodhpur.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/8-days-golden-triangle-with-pushkar-jodhpur.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Pushkar%20and%20Jodhpur.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html">
-      <a class="tour-card__media" href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html" aria-label="View the 10 days Golden Triangle tour with Jodhpur and Udaipur">
-        <img src="assets/img/photos/blue-city-800.webp" srcset="assets/img/photos/blue-city-800.webp 800w, assets/img/photos/blue-city-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="10 days Golden Triangle tour with Jodhpur and Udaipur" decoding="async" loading="lazy">
-        <span class="tour-card__days">10 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur · Pushkar · Jodhpur · Udaipur</span>
+    <article class="tour-card tour-row w-udaipur" data-href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html" data-slug="10-days-golden-triangle-with-jodhpur-udaipur">
+      <a class="tour-card__media" href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html" aria-label="View the 10 days Golden Triangle tour with Jodhpur and Udaipur" tabindex="-1">
+        <img src="assets/img/photos/blue-city-800.webp" srcset="assets/img/photos/blue-city-800.webp 800w, assets/img/photos/blue-city-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1052" alt="10 days Golden Triangle tour with Jodhpur and Udaipur" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html">10 days Golden Triangle tour with Jodhpur and Udaipur</a></h3>
-        <p>Ten days from the Taj Mahal to Lake Pichola, through Pushkar, Mehrangarh and the Ranakpur temples, finishing with a flight out of Udaipur.</p>
+        <p class="tour-card__days"><b>10</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur · Pushkar · Jodhpur · Udaipur</p>
+          <h3><a href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html">10 days Golden Triangle tour with Jodhpur and Udaipur</a></h3>
+          <p class="tour-card__sum">Ten days from the Taj Mahal to Lake Pichola, through Pushkar, Mehrangarh and the Ranakpur temples, finishing with a flight out of Udaipur.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="124000">≈ $1,401</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%2010%20days%20Golden%20Triangle%20tour%20with%20Jodhpur%20and%20Udaipur.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/10-days-golden-triangle-with-jodhpur-udaipur.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%2010%20days%20Golden%20Triangle%20tour%20with%20Jodhpur%20and%20Udaipur.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/2-days-golden-triangle-tour.html">
-      <a class="tour-card__media" href="tours/2-days-golden-triangle-tour.html" aria-label="View the 2 days Golden Triangle tour">
-        <img src="assets/img/photos/fatehpur-sikri-800.webp" srcset="assets/img/photos/fatehpur-sikri-800.webp 800w, assets/img/photos/fatehpur-sikri-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="2 days Golden Triangle tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">2 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+    <article class="tour-card tour-row w-jaipur" data-href="tours/2-days-golden-triangle-tour.html" data-slug="2-days-golden-triangle-tour">
+      <a class="tour-card__media" href="tours/2-days-golden-triangle-tour.html" aria-label="View the 2 days Golden Triangle tour" tabindex="-1">
+        <img src="assets/img/photos/fatehpur-sikri-800.webp" srcset="assets/img/photos/fatehpur-sikri-800.webp 800w, assets/img/photos/fatehpur-sikri-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1280" height="720" alt="2 days Golden Triangle tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/2-days-golden-triangle-tour.html">2 days Golden Triangle tour</a></h3>
-        <p>The tightest version of the route: Agra on day one, Jaipur on day two, back in Delhi by night. Long days, but all three cities in a weekend.</p>
+        <p class="tour-card__days"><b>2</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/2-days-golden-triangle-tour.html">2 days Golden Triangle tour</a></h3>
+          <p class="tour-card__sum">The tightest version of the route: Agra on day one, Jaipur on day two, back in Delhi by night. Long days, but all three cities in a weekend.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="24900">≈ $281</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/2-days-golden-triangle-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%202%20days%20Golden%20Triangle%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/2-days-golden-triangle-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%202%20days%20Golden%20Triangle%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/7-days-golden-triangle-tour.html">
-      <a class="tour-card__media" href="tours/7-days-golden-triangle-tour.html" aria-label="View the 7 days Golden Triangle tour">
-        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="7 days Golden Triangle tour" decoding="async" loading="lazy">
-        <span class="tour-card__days">7 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur</span>
+    <article class="tour-card tour-row w-triangle" data-href="tours/7-days-golden-triangle-tour.html" data-slug="7-days-golden-triangle-tour">
+      <a class="tour-card__media" href="tours/7-days-golden-triangle-tour.html" aria-label="View the 7 days Golden Triangle tour" tabindex="-1">
+        <img src="assets/img/photos/amber-fort-800.webp" srcset="assets/img/photos/amber-fort-800.webp 800w, assets/img/photos/amber-fort-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1067" alt="7 days Golden Triangle tour" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/7-days-golden-triangle-tour.html">7 days Golden Triangle tour</a></h3>
-        <p>Three cities over a full week, with two nights in each and days that end before dark. The version for people who dislike being hurried.</p>
+        <p class="tour-card__days"><b>7</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur</p>
+          <h3><a href="tours/7-days-golden-triangle-tour.html">7 days Golden Triangle tour</a></h3>
+          <p class="tour-card__sum">Three cities over a full week, with two nights in each and days that end before dark. The version for people who dislike being hurried.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="74500">≈ $842</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/7-days-golden-triangle-tour.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%207%20days%20Golden%20Triangle%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/7-days-golden-triangle-tour.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%207%20days%20Golden%20Triangle%20tour.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/8-days-golden-triangle-with-varanasi.html">
-      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-varanasi.html" aria-label="View the 8 days Golden Triangle tour with Varanasi">
-        <img src="assets/img/photos/varanasi-ghats-800.webp" srcset="assets/img/photos/varanasi-ghats-800.webp 800w, assets/img/photos/varanasi-ghats-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="8 days Golden Triangle tour with Varanasi" decoding="async" loading="lazy">
-        <span class="tour-card__days">8 days</span>
-        <span class="tour-card__route">Delhi · Jaipur · Agra · Varanasi</span>
+    <article class="tour-card tour-row w-varanasi" data-href="tours/8-days-golden-triangle-with-varanasi.html" data-slug="8-days-golden-triangle-with-varanasi">
+      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-varanasi.html" aria-label="View the 8 days Golden Triangle tour with Varanasi" tabindex="-1">
+        <img src="assets/img/photos/varanasi-ghats-800.webp" srcset="assets/img/photos/varanasi-ghats-800.webp 800w, assets/img/photos/varanasi-ghats-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1067" alt="8 days Golden Triangle tour with Varanasi" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/8-days-golden-triangle-with-varanasi.html">8 days Golden Triangle tour with Varanasi</a></h3>
-        <p>Delhi, Jaipur and a full day in Agra, then the Vande Bharat east to the Ganga — the evening aarti, a sunrise boat and Sarnath — and a flight home.</p>
+        <p class="tour-card__days"><b>8</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Jaipur · Agra · Varanasi</p>
+          <h3><a href="tours/8-days-golden-triangle-with-varanasi.html">8 days Golden Triangle tour with Varanasi</a></h3>
+          <p class="tour-card__sum">Delhi, Jaipur and a full day in Agra, then the Vande Bharat east to the Ganga — the evening aarti, a sunrise boat and Sarnath — and a flight home.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="104000">≈ $1,175</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/8-days-golden-triangle-with-varanasi.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Varanasi.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/8-days-golden-triangle-with-varanasi.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Varanasi.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
     </article>
-    <article class="tour-card" data-href="tours/8-days-golden-triangle-with-amritsar.html">
-      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-amritsar.html" aria-label="View the 8 days Golden Triangle tour with Amritsar">
-        <img src="assets/img/photos/golden-temple-800.webp" srcset="assets/img/photos/golden-temple-800.webp 800w, assets/img/photos/golden-temple-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 360px" alt="8 days Golden Triangle tour with Amritsar" decoding="async" loading="lazy">
-        <span class="tour-card__days">8 days</span>
-        <span class="tour-card__route">Delhi · Agra · Jaipur · Amritsar</span>
+    <article class="tour-card tour-row w-amritsar" data-href="tours/8-days-golden-triangle-with-amritsar.html" data-slug="8-days-golden-triangle-with-amritsar">
+      <a class="tour-card__media" href="tours/8-days-golden-triangle-with-amritsar.html" aria-label="View the 8 days Golden Triangle tour with Amritsar" tabindex="-1">
+        <img src="assets/img/photos/golden-temple-800.webp" srcset="assets/img/photos/golden-temple-800.webp 800w, assets/img/photos/golden-temple-1600.webp 1600w" sizes="(max-width: 700px) 30vw, 420px" width="1600" height="1067" alt="8 days Golden Triangle tour with Amritsar" decoding="async" loading="lazy">
         <span class="tour-card__view" aria-hidden="true">View tour</span>
       </a>
       <div class="tour-card__body">
-        <h3><a href="tours/8-days-golden-triangle-with-amritsar.html">8 days Golden Triangle tour with Amritsar</a></h3>
-        <p>The classic route plus two days in Amritsar — a flight from Jaipur, the Wagah border ceremony that evening, then the Golden Temple and Jallianwala Bagh.</p>
+        <p class="tour-card__days"><b>8</b> <span>days</span></p>
+        <div class="tour-card__name">
+          <p class="tour-card__route">Delhi · Agra · Jaipur · Amritsar</p>
+          <h3><a href="tours/8-days-golden-triangle-with-amritsar.html">8 days Golden Triangle tour with Amritsar</a></h3>
+          <p class="tour-card__sum">The classic route plus two days in Amritsar — a flight from Jaipur, the Wagah border ceremony that evening, then the Golden Temple and Jallianwala Bagh.</p>
+        </div>
         <div class="tour-card__meta">
           <div class="tour-card__price">
             <b><span class="money" translate="no" data-inr="99500">≈ $1,124</span></b>
             <span>per person, private tour</span>
           </div>
           <div class="tour-card__actions">
-            <a class="btn btn--outline btn--sm" href="tours/8-days-golden-triangle-with-amritsar.html">View tour</a>
-            <a class="btn btn--rose btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Amritsar.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
+            <a class="btn btn--solid btn--sm" href="tours/8-days-golden-triangle-with-amritsar.html">View tour</a>
+            <a class="btn btn--line btn--sm" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20book%20the%208%20days%20Golden%20Triangle%20tour%20with%20Amritsar.%20Please%20share%20availability%20and%20the%20final%20quotation." target="_blank" rel="noopener">Book</a>
           </div>
         </div>
       </div>
-    </article></div>
-  </div>
-</section>
+    </article></div></section>
 
-<!-- =========================================================== cities -->
-<section class="section">
+<!-- =============================================================== afternoon: cities -->
+<section class="section cities" data-time="15:00">
   <div class="shell">
-    <div class="section-head">
-      <div class="inlay-rule"><i></i></div>
+    <div class="section-head section-head--split">
       <h2>Start from a city</h2>
       <p>Each one has a different reason to be on your route. Open any city to see the tours that include it.</p>
     </div>
-    <div class="city-grid" id="cities">
-    <a class="city" href="agra-tours.html">
-      <img src="assets/img/photos/taj-garden-800.webp" srcset="assets/img/photos/taj-garden-800.webp 800w, assets/img/photos/taj-garden-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 260px" alt="Tours in Agra" decoding="async" loading="lazy">
-      <span>Agra</span>
-    </a>
-    <a class="city" href="delhi-tours.html">
-      <img src="assets/img/photos/humayun-tomb-800.webp" srcset="assets/img/photos/humayun-tomb-800.webp 800w, assets/img/photos/humayun-tomb-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 260px" alt="Tours in New Delhi" decoding="async" loading="lazy">
-      <span>New Delhi</span>
-    </a>
-    <a class="city" href="jaipur-tours.html">
-      <img src="assets/img/photos/hawa-mahal-800.webp" srcset="assets/img/photos/hawa-mahal-800.webp 800w, assets/img/photos/hawa-mahal-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 260px" alt="Tours in Jaipur" decoding="async" loading="lazy">
-      <span>Jaipur</span>
-    </a>
-    <a class="city" href="jodhpur-tours.html">
-      <img src="assets/img/photos/blue-city-800.webp" srcset="assets/img/photos/blue-city-800.webp 800w, assets/img/photos/blue-city-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 260px" alt="Tours in Jodhpur" decoding="async" loading="lazy">
-      <span>Jodhpur</span>
-    </a>
-    <a class="city" href="udaipur-tours.html">
-      <img src="assets/img/photos/udaipur-800.webp" srcset="assets/img/photos/udaipur-800.webp 800w, assets/img/photos/udaipur-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 260px" alt="Tours in Udaipur" decoding="async" loading="lazy">
-      <span>Udaipur</span>
-    </a>
-    <a class="city" href="jaisalmer-tours.html">
-      <img src="assets/img/photos/jaisalmer-800.webp" srcset="assets/img/photos/jaisalmer-800.webp 800w, assets/img/photos/jaisalmer-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 260px" alt="Tours in Jaisalmer" decoding="async" loading="lazy">
-      <span>Jaisalmer</span>
-    </a></div>
   </div>
+  <div class="city-rail" id="cities" tabindex="0" role="group" aria-label="Cities, scroll sideways">
+    <a class="city" href="agra-tours.html" draggable="false">
+      <span class="arch"><img draggable="false" src="assets/img/photos/taj-garden-800.webp" srcset="assets/img/photos/taj-garden-800.webp 800w, assets/img/photos/taj-garden-1600.webp 1600w" sizes="(max-width: 700px) 72vw, 380px" width="1600" height="1067" alt="Tours in Agra" decoding="async" loading="lazy"></span>
+      <span class="city__name">Agra</span>
+    </a>
+    <a class="city" href="delhi-tours.html" draggable="false">
+      <span class="arch"><img draggable="false" src="assets/img/photos/humayun-tomb-800.webp" srcset="assets/img/photos/humayun-tomb-800.webp 800w, assets/img/photos/humayun-tomb-1600.webp 1600w" sizes="(max-width: 700px) 72vw, 380px" width="1500" height="1000" alt="Tours in New Delhi" decoding="async" loading="lazy"></span>
+      <span class="city__name">New Delhi</span>
+    </a>
+    <a class="city" href="jaipur-tours.html" draggable="false">
+      <span class="arch"><img draggable="false" src="assets/img/photos/hawa-mahal-800.webp" srcset="assets/img/photos/hawa-mahal-800.webp 800w, assets/img/photos/hawa-mahal-1600.webp 1600w" sizes="(max-width: 700px) 72vw, 380px" width="1600" height="900" alt="Tours in Jaipur" decoding="async" loading="lazy"></span>
+      <span class="city__name">Jaipur</span>
+    </a>
+    <a class="city" href="jodhpur-tours.html" draggable="false">
+      <span class="arch"><img draggable="false" src="assets/img/photos/blue-city-800.webp" srcset="assets/img/photos/blue-city-800.webp 800w, assets/img/photos/blue-city-1600.webp 1600w" sizes="(max-width: 700px) 72vw, 380px" width="1600" height="1052" alt="Tours in Jodhpur" decoding="async" loading="lazy"></span>
+      <span class="city__name">Jodhpur</span>
+    </a>
+    <a class="city" href="udaipur-tours.html" draggable="false">
+      <span class="arch"><img draggable="false" src="assets/img/photos/udaipur-800.webp" srcset="assets/img/photos/udaipur-800.webp 800w, assets/img/photos/udaipur-1600.webp 1600w" sizes="(max-width: 700px) 72vw, 380px" width="1600" height="1067" alt="Tours in Udaipur" decoding="async" loading="lazy"></span>
+      <span class="city__name">Udaipur</span>
+    </a>
+    <a class="city" href="jaisalmer-tours.html" draggable="false">
+      <span class="arch"><img draggable="false" src="assets/img/photos/jaisalmer-800.webp" srcset="assets/img/photos/jaisalmer-800.webp 800w, assets/img/photos/jaisalmer-1600.webp 1600w" sizes="(max-width: 700px) 72vw, 380px" width="1600" height="874" alt="Tours in Jaisalmer" decoding="async" loading="lazy"></span>
+      <span class="city__name">Jaisalmer</span>
+    </a></div>
+  <div class="shell"><div class="city-bar" aria-hidden="true"><i id="cityBar"></i></div></div>
 </section>
 
-<!-- ========================================================== reviews -->
-<section class="section band-dark">
+<!-- ============================================================ golden hour: reviews -->
+<section class="section reviews" data-time="16:50" data-melt="#A2461F">
   <div class="shell">
     <div class="section-head">
-      <div class="inlay-rule"><i></i></div>
       <h2>What guests say afterwards</h2>
       <p>Pulled from reviews left after the trip, lightly trimmed for length.</p>
     </div>
-    <div class="review-rail" id="reviewRail">
+    <div class="review-rail" id="reviewRail" tabindex="0" role="group" aria-label="Guest reviews">
     <blockquote class="review">
-      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
       <p>A calm, well-run day in Agra. Our guide read the pace we wanted and never rushed us at the Taj Mahal.</p>
       <footer><b>Sarah Mitchell</b><span>United Kingdom</span></footer>
     </blockquote>
     <blockquote class="review">
-      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
       <p>The sunrise visit was the highlight of our India trip. Pickup was early, punctual and the car was spotless.</p>
       <footer><b>Michael Thompson</b><span>United States</span></footer>
     </blockquote>
     <blockquote class="review">
-      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
       <p>Taj Mahal, Agra Fort and Hawa Mahal in one smooth run. The driver knew exactly where to park and wait.</p>
       <footer><b>Laura Anderson</b><span>Australia</span></footer>
     </blockquote>
     <blockquote class="review">
-      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
       <p>Jaipur was the surprise of the trip. Hawa Mahal at opening time, almost no crowd, and a guide who kept it interesting.</p>
       <footer><b>Jessica Morgan</b><span>Canada</span></footer>
     </blockquote>
     <blockquote class="review">
-      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
       <p>Quotation matched the final bill to the rupee. Comfortable car, friendly guide, nothing left to chase.</p>
       <footer><b>Robert Hughes</b><span>Ireland</span></footer>
     </blockquote></div>
-    <div id="reviewLinks" style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem"></div>
     <div class="rail-nav">
-      <button id="railPrev" aria-label="Previous reviews">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg>
+      <button type="button" class="js-only" id="railPrev" aria-label="Previous review">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
       </button>
-      <button id="railNext" aria-label="More reviews">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg>
+      <button type="button" class="js-only" id="railNext" aria-label="Next review">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
       </button>
+      <span id="reviewCount" class="js-only" aria-hidden="true">1 / 5</span>
+      <div id="reviewLinks"><a class="btn btn--line btn--sm" href="https://share.google/lE5Lg66ijk17TJlUF" target="_blank" rel="noopener">Read our Google reviews</a></div>
     </div>
   </div>
 </section>
 
-<!-- ========================================================== enquiry -->
-<section class="section band-sand" id="plan">
+<!-- ============================================================= sunset: plan my tour -->
+<section class="section plan" id="plan" data-time="17:50" data-melt="#5E1F24">
   <div class="shell enquiry">
-    <div>
+    <div class="enquiry__say">
       <p class="kicker">Plan my tour</p>
       <h2>Tell us the dates. We will send back a day-by-day plan.</h2>
       <p>You get a written itinerary, the hotels we would use and one fixed price — usually the same day, always before you pay anything.</p>
-      <ul class="tick-list" style="margin-top:1.5rem">
+      <ul class="tick-list">
         <li>No deposit to see a plan</li>
         <li>Change anything before you confirm</li>
         <li>Free cancellation up to 7 days before travel</li>
       </ul>
     </div>
 
-    <form class="form-card" data-enquiry novalidate>
+    <form class="form-card ticket" data-enquiry novalidate>
       <div class="field-grid">
         <div class="field">
           <label for="f-name">Your name</label>
@@ -807,7 +1076,7 @@
         </div>
         <div class="field field--full">
           <label for="f-tour">Which tour</label>
-          <select id="f-tour" name="tour"></select>
+          <select id="f-tour" name="tour"><option value="">Not sure yet — suggest something</option><option value="Taj Mahal day tour from Delhi by car">Taj Mahal day tour from Delhi by car</option><option value="Taj Mahal sunrise tour from Delhi">Taj Mahal sunrise tour from Delhi</option><option value="Taj Mahal tour by Gatimaan Express train">Taj Mahal tour by Gatimaan Express train</option><option value="2 days Taj Mahal overnight tour">2 days Taj Mahal overnight tour</option><option value="3 days Golden Triangle private tour">3 days Golden Triangle private tour</option><option value="4 days Golden Triangle classic tour">4 days Golden Triangle classic tour</option><option value="5 days Golden Triangle discovery tour">5 days Golden Triangle discovery tour</option><option value="6 days Golden Triangle heritage tour">6 days Golden Triangle heritage tour</option><option value="New Delhi private city tour">New Delhi private city tour</option><option value="Jaipur luxury private tour">Jaipur luxury private tour</option><option value="Same day Agra tour from Jaipur">Same day Agra tour from Jaipur</option><option value="Taj Mahal luxury car tour from Delhi">Taj Mahal luxury car tour from Delhi</option><option value="Delhi and Agra 2 day private tour by car">Delhi and Agra 2 day private tour by car</option><option value="7 days Golden Triangle tour with Ranthambore">7 days Golden Triangle tour with Ranthambore</option><option value="8 days Golden Triangle tour with Udaipur">8 days Golden Triangle tour with Udaipur</option><option value="8 days Golden Triangle tour with Pushkar and Jodhpur">8 days Golden Triangle tour with Pushkar and Jodhpur</option><option value="10 days Golden Triangle tour with Jodhpur and Udaipur">10 days Golden Triangle tour with Jodhpur and Udaipur</option><option value="12 days Rajasthan heritage and wildlife tour">12 days Rajasthan heritage and wildlife tour</option><option value="13 days classic Rajasthan cultural tour">13 days classic Rajasthan cultural tour</option><option value="2 days Golden Triangle tour">2 days Golden Triangle tour</option><option value="7 days Golden Triangle tour">7 days Golden Triangle tour</option><option value="Half day Delhi city tour">Half day Delhi city tour</option><option value="Evening Delhi city tour">Evening Delhi city tour</option><option value="Delhi spiritual sites and temple tour">Delhi spiritual sites and temple tour</option><option value="Private Delhi shopping tour">Private Delhi shopping tour</option><option value="Delhi luxury tour – 2 days">Delhi luxury tour – 2 days</option><option value="Old Delhi food tasting tour with Chandni Chowk">Old Delhi food tasting tour with Chandni Chowk</option><option value="2 days Old and New Delhi city tour">2 days Old and New Delhi city tour</option><option value="Jaipur day tour from Delhi by car">Jaipur day tour from Delhi by car</option><option value="Jaipur day tour from Delhi by superfast train">Jaipur day tour from Delhi by superfast train</option><option value="Jaipur private sightseeing with a professional guide">Jaipur private sightseeing with a professional guide</option><option value="Private Jaipur shopping tour">Private Jaipur shopping tour</option><option value="2 days Taj Mahal and Jaipur tour by car">2 days Taj Mahal and Jaipur tour by car</option><option value="Taj Mahal sunrise tour with elephant conservation centre">Taj Mahal sunrise tour with elephant conservation centre</option><option value="8 days Golden Triangle tour with Varanasi">8 days Golden Triangle tour with Varanasi</option><option value="2 days Varanasi spiritual tour">2 days Varanasi spiritual tour</option><option value="8 days Golden Triangle tour with Amritsar">8 days Golden Triangle tour with Amritsar</option><option value="3 days Ranthambore tiger safari tour">3 days Ranthambore tiger safari tour</option><option value="7 days Kerala backwaters and hills tour">7 days Kerala backwaters and hills tour</option><option value="10 days South India temples and backwaters tour">10 days South India temples and backwaters tour</option><option value="Taj Mahal sunrise and Old Delhi tour from Delhi">Taj Mahal sunrise and Old Delhi tour from Delhi</option><option value="Varanasi full day tour">Varanasi full day tour</option><option value="3 days Varanasi tour from Delhi by flight">3 days Varanasi tour from Delhi by flight</option><option value="2 days Jaipur overnight tour from Delhi">2 days Jaipur overnight tour from Delhi</option><option value="5 days Kerala tour">5 days Kerala tour</option><option value="6 days Kerala tour with two nights in Munnar">6 days Kerala tour with two nights in Munnar</option><option value="6 days South India wildlife safari from Bangalore">6 days South India wildlife safari from Bangalore</option><option value="9 days best of Kerala with backwaters and beach">9 days best of Kerala with backwaters and beach</option><option value="10 days luxury Kerala tour in heritage hotels">10 days luxury Kerala tour in heritage hotels</option><option value="13 days South India temple tour">13 days South India temple tour</option><option value="14 days Kerala and Karnataka wildlife tour">14 days Kerala and Karnataka wildlife tour</option><option value="14 days Rajasthan tour with Mumbai">14 days Rajasthan tour with Mumbai</option><option value="15 days royal Rajasthan wildlife and camel safari tour">15 days royal Rajasthan wildlife and camel safari tour</option><option value="8 days North India wildlife tour">8 days North India wildlife tour</option><option value="11 days Central India wildlife tour">11 days Central India wildlife tour</option><option value="11 days Golden Triangle with Jim Corbett tour">11 days Golden Triangle with Jim Corbett tour</option><option value="16 days India wildlife tour, Corbett to Kanha">16 days India wildlife tour, Corbett to Kanha</option><option value="Old Delhi heritage tour by rickshaw and car">Old Delhi heritage tour by rickshaw and car</option><option value="New Delhi sunrise city tour by car">New Delhi sunrise city tour by car</option><option value="New Delhi luxury car city tour">New Delhi luxury car city tour</option><option value="Agra local sightseeing tour by car with guide">Agra local sightseeing tour by car with guide</option><option value="Mathura Vrindavan day tour from Agra">Mathura Vrindavan day tour from Agra</option></select>
         </div>
         <div class="field">
           <label for="f-adults">Adults</label>
@@ -822,22 +1091,21 @@
           <textarea id="f-message" name="message" placeholder="Hotel style, dietary needs, mobility, places you would rather skip"></textarea>
         </div>
       </div>
-      <button class="btn btn--rose btn--block" type="submit" style="margin-top:1.2rem">Send my enquiry</button>
+      <button class="btn btn--terra btn--block" type="submit">Send my enquiry</button>
       <p class="form-status" role="status"></p>
-      <p class="form-note">Sends through WhatsApp so you keep a copy of the conversation. Prefer email? Write to <a data-site-email href="#"></a>.</p>
+      <p class="form-note">Sends through WhatsApp so you keep a copy of the conversation. Prefer email? Write to <a data-site-email href="mailto:info@tajviewholidays.com">info@tajviewholidays.com</a>.</p>
     </form>
   </div>
 </section>
 
-<!-- =========================================================== why us -->
-<section class="section">
+<!-- ======================================================================= dusk: why -->
+<section class="section" data-time="18:40" data-melt="#10403B">
   <div class="shell">
-    <div class="section-head section-head--center">
-      <div class="inlay-rule"><i></i></div>
+    <div class="section-head section-head--split">
       <h2>Why choose Tajview Holidays</h2>
       <p>An Agra-based team since 2000. Here is what that means for your trip — and what you can hold us to.</p>
     </div>
-    <div class="why-grid">
+    <div class="why-grid why-grid--lines">
       <article class="why"><h3>Local experts, not a call centre</h3><p>We live in Agra and have run tours across North India since 2000. The person who plans your trip knows the roads, the monuments and the hotels first-hand.</p></article>
       <article class="why"><h3>100% private, on your clock</h3><p>Your own air-conditioned car, your own chauffeur and your own guide. No coaches, no strangers, no fixed group timings — leave when you are ready.</p></article>
       <article class="why"><h3>Licensed guides in every city</h3><p>Government-approved, English-speaking guides who bring the history to life and know when to let you simply look.</p></article>
@@ -847,12 +1115,10 @@
   </div>
 </section>
 
-
 <!-- ====================================================== seo content -->
-<section class="section seo-copy">
+<section class="section seo-copy" data-melt="#10403B">
   <div class="shell">
-    <div class="section-head section-head--center">
-      <div class="inlay-rule"><i></i></div>
+    <div class="section-head section-head--split">
       <h2>Agra tour packages from a local Agra tour operator</h2>
       <p>Tajview Holidays is a travel agency based in Agra, the home of the Taj Mahal. We have planned private tours of Agra, Delhi, Jaipur and Rajasthan since 2000.</p>
     </div>
@@ -885,12 +1151,12 @@
 </section>
 
 <!-- ============================================================== faq -->
-<section class="section band-sand">
-  <div class="shell" style="max-width:860px">
-    <div class="section-head section-head--center">
-      <div class="inlay-rule"><i></i></div>
+<section class="section" data-melt="#10403B">
+  <div class="shell faq-grid">
+    <div class="section-head">
       <h2>Before you book</h2>
       <p>The questions that come up most often, answered the way we would answer them on the phone.</p>
+      <p><a class="link-more" href="travel-guide.html">Read the full India travel guide</a></p>
     </div>
     <div id="homeFaq">
     <details class="accordion">
@@ -929,22 +1195,18 @@
       <summary>What happens if a flight is delayed?</summary>
       <div class="acc-body acc-body--flush">Tell us and we reshape the day. The driver and guide are ours, not a subcontracted agency, so changing the plan is a phone call rather than a renegotiation.</div>
     </details></div>
-    <p style="text-align:center;margin-top:2.5rem">
-      <a class="link-more" href="travel-guide.html">Read the full India travel guide</a>
-    </p>
   </div>
 </section>
 
 <!-- ========================================================= partners -->
 <section class="partner-strip partners">
   <div class="shell">
-    <div class="section-head section-head--center">
-      <div class="inlay-rule"><i></i></div>
+    <div class="section-head">
       <h2>Our Partners</h2>
       <p>Find, book and review Tajview Holidays on the travel platforms you already trust.</p>
     </div>
+    <div class="partner-track" id="partnerTrack" aria-label="Our partners"><ul><li class="partner-card"><img src="assets/img/partners/tripadvisor.webp" alt="Tripadvisor" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/getyourguide.webp" alt="GetYourGuide" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/viator.webp" alt="Viator" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/expedia.webp" alt="Expedia" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/lonely-planet.webp" alt="Lonely Planet" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/tourradar.webp" alt="TourRadar" loading="lazy" decoding="async"></li></ul></div>
   </div>
-  <div class="partner-track" id="partnerTrack" aria-label="Our partners"></div>
 </section>
 
 </main>
@@ -965,16 +1227,14 @@
 <!-- =========================================================== footer -->
 <footer class="site-footer">
   <div class="shell">
+    <div class="footer-sun" aria-hidden="true"><i></i></div>
     <div class="footer-grid">
       <div>
         <a class="footer-logo" href="index.html" aria-label="Tajview Holidays home">
-          <picture>
-            <source srcset="assets/img/logo.webp" type="image/webp">
-            <img src="assets/img/logo.png" alt="Tajview Holidays — Premium Private Tour" width="900" height="183" loading="lazy" decoding="async">
-          </picture>
+          <img src="assets/img/logo-light.webp" alt="Tajview Holidays — Premium Private Tour" width="900" height="183" loading="lazy" decoding="async">
         </a>
-        <p style="margin-top:.8rem">Private journeys across northern India, run out of Agra since 2000. Chauffeurs, licensed guides and hotels we have actually stayed in.</p>
-        <a class="btn btn--peacock btn--sm" data-wa="Hello Tajview Holidays, I would like to plan a private tour." href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <p>Private journeys across northern India, run out of Agra since 2000. Chauffeurs, licensed guides and hotels we have actually stayed in.</p>
+        <a class="btn btn--line btn--sm" data-wa="Hello Tajview Holidays, I would like to plan a private tour." target="_blank" rel="noopener" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20plan%20a%20private%20tour.">Chat on WhatsApp</a>
       </div>
       <div>
         <h4>Quick links</h4>
@@ -1005,25 +1265,33 @@
       <div>
         <h4>Contact</h4>
         <ul class="footer-contact">
-          <li><b>WhatsApp</b><a data-wa="Hello Tajview Holidays, I would like to plan a private tour." href="https://wa.me/918439555163" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
+          <li><b>WhatsApp</b><a data-wa="Hello Tajview Holidays, I would like to plan a private tour." target="_blank" rel="noopener" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20would%20like%20to%20plan%20a%20private%20tour.">Message us on WhatsApp</a></li>
           <li><b>Email</b><a data-site-email href="mailto:info@tajviewholidays.com">info@tajviewholidays.com</a></li>
           <li><b>Location</b><span>Agra, Uttar Pradesh, India</span></li>
           <li><b>Support</b><span>24/7 tour assistance</span></li>
         </ul>
       </div>
     </div>
+    <p class="footer-word" aria-hidden="true">TAJVIEW</p>
     <div class="footer-bottom">
-      <span>© <span data-year></span> Tajview Holidays. All rights reserved. &nbsp;·&nbsp; Developed by <a class="onet-credit" href="https://onetdigitalsolution.com" target="_blank" rel="noopener" aria-label="OneT Digital Solutions — opens in a new tab"><span class="onet-badge">One<b>T</b></span> Digital Solutions</a></span>
+      <span>© <span data-year>2026</span> Tajview Holidays. All rights reserved. &nbsp;·&nbsp; Developed by <a class="onet-credit" href="https://onetdigitalsolution.com" target="_blank" rel="noopener" aria-label="OneT Digital Solutions — opens in a new tab"><span class="onet-badge">One<b>T</b></span> Digital Solutions</a></span>
       <span><a href="privacy.html">Privacy policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; Agra · Delhi · Jaipur · Rajasthan</span>
     </div>
   </div>
 </footer>
 
-<a class="wa-float" data-wa="Hello Tajview Holidays, I have a question about your tours." href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+<a class="wa-float is-away" data-wa="Hello Tajview Holidays, I have a question about your tours." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20have%20a%20question%20about%20your%20tours.">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.4.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
 </a>
 
-<script src="assets/js/data.js"></script>
-<script src="assets/js/main.js"></script>
+<div class="action-bar" id="actionBar">
+  <a class="action-bar__wa" data-wa="Hello Tajview Holidays, I have a question about your tours." target="_blank" rel="noopener" href="https://wa.me/918439555163?text=Hello%20Tajview%20Holidays%2C%20I%20have%20a%20question%20about%20your%20tours.">WhatsApp</a>
+  <a class="action-bar__plan" href="contact.html">Plan my tour</a>
+</div>
+
+<script src="assets/js/site-data.js?v=42ed59de" defer></script>
+<script src="assets/js/main.js?v=4f8eda20" defer></script>
+<script src="assets/js/alive.js?v=1129a801" defer></script>
+<script src="assets/js/finder.js?v=41ac363c" defer></script>
 </body>
 </html>

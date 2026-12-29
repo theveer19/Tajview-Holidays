@@ -1,3 +1,28 @@
+# Tajview Holidays
+
+## How the redesigned site is put together (December 2026)
+
+All tours, prices, reviews, FAQs and articles still live in `assets/js/data.js`. After any edit run:
+
+    node tools/build.js
+
+| File | What it is |
+|---|---|
+| `assets/js/data.js` | All content. The only place to edit tours and articles |
+| `tools/journal-extra/*.html` | Four articles written by hand, outside data.js. Edit them here, not in `journal/` |
+| `tools/journey.js` | Which city, photo and colour each tour day gets. Also the list of watermarked photos being swapped out (`SWAP`) |
+| `tools/templates.js` | The HTML of tour chapters, tour pages, articles, finder cards |
+| `tools/build.js` | Writes every page, the sitemap, and the two files below |
+| `assets/js/site-data.js`, `assets/js/journeys.js` | Generated. Do not edit |
+| `assets/js/main.js` | Menu, currency, language, filters, forms |
+| `assets/js/alive.js` | Colour melt, sun, arches, scroll scenes |
+| `assets/js/finder.js`, `assets/js/film.js` | Explore Finder and journey film |
+| `assets/css/style.css` | The whole design system, numbered sections |
+
+The notes below are from the earlier version. Where they differ, the table above is right.
+
+---
+
 # Tajview Holidays — website source
 
 A complete rebuild of tajviewholidays.com as a plain static site. No WordPress, no

@@ -12,7 +12,13 @@
    3. Rewrites the <head> of every page: keyword title, description, canonical,
       Open Graph / Twitter tags and schema.org JSON-LD (TravelAgency,
       BreadcrumbList, FAQPage, TouristTrip, BlogPosting, ItemList).
-   4. Regenerates sitemap.xml.
+   4. Works out the journey map (tools/journey.js): which city, photo and colour
+      each day of each tour belongs to, for the finder, film and colour chapters.
+   5. Writes assets/js/site-data.js and journeys.js, light copies of data.js for
+      the browser. Do not edit those two by hand.
+   6. Regenerates sitemap.xml.
+
+   HTML templates live in tools/templates.js. assets/js/main.js is behaviour only.
 
    No npm packages needed — plain Node 16+.
    ========================================================================== */
@@ -30,8 +36,13 @@ const wr = (f, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursiv
 /* ---------------------------------------------- load data.js + main.js -- */
 const noop = () => {};
 const fakeEl = { addEventListener: noop, setAttribute: noop, classList: { add: noop, remove: noop, toggle: noop } };
+const journeys = require("./journey.js");
+const { imageSize } = require("./image-size.js");
+const SIZES = {};
+const SIZE = base => SIZES[base] || (SIZES[base] = imageSize(path.join(ROOT, base + (/\.(svg|png|jpe?g|webp)$/i.test(base) ? "" : "-1600.webp"))));
 const sandbox = {
-  console, Intl, URLSearchParams, Date, Math, JSON, encodeURIComponent,
+  console, SIZE, makeJourneys: journeys, WORLDS: journeys.WORLDS, FINDER: journeys.FINDER, SHOWS: journeys.SHOWS, shown: journeys.shown, PLACES: journeys.P,
+  history: {}, requestAnimationFrame: noop, setInterval: noop, clearInterval: noop, Intl, URLSearchParams, Date, Math, JSON, encodeURIComponent,
   document: { addEventListener: noop, querySelector: () => null, querySelectorAll: () => [], body: { dataset: {} },
               documentElement: fakeEl, createElement: () => fakeEl, head: fakeEl, cookie: "" },
   localStorage: { getItem: () => null, setItem: noop },
@@ -41,13 +52,48 @@ const sandbox = {
 };
 sandbox.window = sandbox;
 vm.createContext(sandbox);
-vm.runInContext(rd("assets/js/data.js") + "\n" + rd("assets/js/main.js") + `
-;globalThis.__ = { SITE, TOURS, IMG, BLOG_POSTS, COLLECTION_PAGES, DURATION_PAGES, CITY_PAGES, HOME_FAQS,
-  tourCard, tourDetailHTML, tourHeroImg, catPage, collectionGroupsHTML, collectionTours, durationTours, cityTours,
-  cityToursHTML, termsBlock, faqBlock, featuredToursHTML, gtToursHTML, collectionsHTML, citiesHTML, reviewsHTML,
-  blogListHTML, postBodyHTML, morePostsHTML, fmtDate, tourUrl, postUrl, esc };`, sandbox, { filename: "site.js" });
+vm.runInContext(rd("assets/js/data.js") + "\nconst JOURNEY = makeJourneys(TOURS, IMG);\n" + rd("assets/js/main.js") + "\n" + rd("tools/templates.js") + `
+;globalThis.__ = { SITE, TOURS, IMG, BLOG_POSTS, COLLECTION_PAGES, DURATION_PAGES, CITY_PAGES, HOME_FAQS, PAYMENT, waLink, JOURNEY,
+  tourDetailHTML, tourHeroImg, tourHeroMetaHTML, routeSpans, relatedToursHTML, catPage, collectionGroupsHTML, collectionTours, durationTours, cityTours,
+  cityToursHTML, chaptersThenRows, rows, termsBlock, faqBlock, featuredToursHTML, gtToursHTML, gtPanelsHTML, collectionsHTML, citiesHTML, reviewsHTML,
+  partnersHTML, reviewLinksHTML, finderCardsHTML, fleetHTML, paymentsHTML, tourOptionsHTML, money,
+  blogListHTML, postCards, postBodyHTML, morePostsHTML, fmtDate, tourUrl, postUrl, esc };`, sandbox, { filename: "site.js" });
 const X = sandbox.__;
-const { SITE, TOURS, IMG, BLOG_POSTS, COLLECTION_PAGES, DURATION_PAGES, CITY_PAGES, HOME_FAQS, esc } = X;
+const { SITE, TOURS, IMG, BLOG_POSTS, COLLECTION_PAGES, DURATION_PAGES, CITY_PAGES, HOME_FAQS, JOURNEY, esc } = X;
+const { WORLDS, P: PLACES, FINDER, SHOWS } = journeys;
+
+/* ------------------------------------------ light data for the browser -- */
+const crypto = require("crypto");
+const inFinder = new Set(FINDER.map(f => f[0]));
+const near = { fatehpur: "agra", mathura: "agra", ranakpur: "udaipur" };
+const finderKey = c => inFinder.has(c) ? c : near[c] || (PLACES[c][2] === "kerala" && !["coorg", "ooty", "coimbatore"].includes(c) ? "kerala" : "");
+const lite = TOURS.map(t => {
+  const j = JOURNEY[t.slug], seen = j.stops.map(finderKey);
+  return { slug: t.slug, title: t.title, cat: t.cat, catLabel: t.catLabel, route: t.route, days: t.days, durationLabel: t.durationLabel, price: t.price, img: journeys.shown(t.img),
+    summary: t.summary, dests: j.dests, order: [...new Set(seen.filter(k => j.dests.includes(k)).concat(j.dests))], world: j.world, beyond: seen.some(k => !k) ? 1 : 0 };
+});
+const J = JSON.stringify;
+wr("assets/js/site-data.js", `/* Written by tools/build.js from data.js and tools/journey.js. Do not edit. */
+const SITE = ${J(SITE)};
+const waLink = text => "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent(text);
+const IMG = ${J(Object.fromEntries(Object.entries(IMG).map(([k, v]) => [k, journeys.shown(v)])))};
+const SHOWS = ${J(SHOWS)};
+const DESTS = ${J(Object.fromEntries(FINDER.map(f => [f[0], f[1]])))};
+const PICS = ${J(Object.fromEntries(FINDER.map(f => [f[0], f[2]])))};
+const GEO = ${J(Object.fromEntries(FINDER.map(f => [f[0], (PLACES[f[0]] || PLACES.kochi).slice(0, 2)])))};
+const JEWEL = ${J(Object.fromEntries(FINDER.map(f => [f[0], f[0] === "kerala" ? "#2F7D5B" : WORLDS[(PLACES[f[0]] || PLACES.kochi)[2]]])))};
+const POSTS = ${J(BLOG_POSTS.map(p => p.slug))};
+const TOURS = ${J(lite)};
+`);
+wr("assets/js/journeys.js", `/* Written by tools/build.js. One entry per tour: d = days [time, title, place, photo, hour], s = film scenes [from, to]. Do not edit. */
+const WORLDS = ${J(WORLDS)};
+const PLACES = ${J(Object.fromEntries(Object.entries(PLACES).map(([k, v]) => [k, [v[0], v[1], v[2], v[4]]])))};
+const JOURNEYS = ${J(Object.fromEntries(TOURS.map(t => [t.slug, { d: JOURNEY[t.slug].days.map(d => [d.time, d.title, d.c, d.img, Math.round(d.h * 10) / 10]), s: JOURNEY[t.slug].scenes.map(s => [s.a, s.b]) }])))};
+`);
+/* ?v= changes when a file changes, so returning visitors never mix old and new */
+const VER = {};
+const ver = f => VER[f] || (VER[f] = crypto.createHash("md5").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8));
+if (/waLink\s*=/.test(rd("assets/js/data.js")) && X.waLink("a b") !== `https://wa.me/${SITE.whatsapp}?text=a%20b`) throw new Error("waLink in data.js changed: update the copy in build.js");
 
 /* --------------------------------------------------------- html helpers -- */
 const VOID = new Set(["img", "input", "meta", "link", "br", "hr", "source", "base"]);
@@ -302,9 +348,10 @@ function headBlock(o) {
     `<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">`,
     `<link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">`,
     `<link rel="manifest" href="site.webmanifest">`,
-    `<meta name="theme-color" content="#332E8A">`,
+    `<meta name="theme-color" content="#10182E">`,
     SITE.googleVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleVerification)}">` : "",
     SITE.bingVerification ? `<meta name="msvalidate.01" content="${esc(SITE.bingVerification)}">` : "",
+    o.url === SITE_URL ? `<link rel="preload" as="image" href="assets/img/photos/hero-taj-1500.webp" imagesrcset="assets/img/photos/hero-taj-1000.webp 1000w, assets/img/photos/hero-taj-1500.webp 1500w, assets/img/photos/hero-taj-2200.webp 2200w" imagesizes="(max-width: 900px) 185vw, 130vh" fetchpriority="high">` : "",
     SITE.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(SITE.ga4Id)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${esc(SITE.ga4Id)}");</script>` : "",
     `<meta name="geo.region" content="IN-UP">`,
     `<meta name="geo.placename" content="Agra">`,
@@ -337,7 +384,38 @@ function applyHead(html, o) {
   const block = (o.base ? `<base href="${o.base}">\n` : "") + headBlock(o) + "\n";
   return html.replace(/(<meta name="viewport"[^>]*>\n?)/, "$1" + block);
 }
+/* Things that used to be filled in by JavaScript: now part of the page itself */
+function finish(html) {
+  const attr = s => s.replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+  html = html.replace(/<a\b[^>]*\bdata-wa="([^"]*)"[^>]*>/g, (m, msg) => m.replace(/\shref="[^"]*"/, "") .replace(/>$/, ` href="${esc(X.waLink(attr(msg)))}">`));
+  html = html.replace(/<a\b([^>]*)\bdata-site-email\b([^>]*)>[^<]*<\/a>/g, (m, a, b) => `<a${(a + "data-site-email" + b).replace(/\shref="[^"]*"/, "")} href="mailto:${SITE.email}">${SITE.email}</a>`);
+  html = html.replace(/<span data-year>[^<]*<\/span>/g, `<span data-year>${TODAY.slice(0, 4)}</span>`);
+  html = html.replace(/(<select\b[^>]*name="tour"[^>]*>)[\s\S]*?<\/select>/g, (m, open) => open + X.tourOptionsHTML() + "</select>");
+  html = html.replace(/(href|src)="(assets\/(?:css|js)\/[\w.-]+?\.(?:css|js))(?:\?v=\w+)?"/g, (m, a, f) => `${a}="${f}?v=${ver(f)}"`);
+  return html;
+}
+const setWorld = (html, w) => html.replace(/<body([^>]*)>/, (m, a) => `<body${a.replace(/\sdata-world="[^"]*"/, "").replace(/\sclass="[^"]*"/, "")} class="w-${w}" data-world="${w}">`);
+const heroMelt = (html, w) => html.replace(/<section class="page-hero([^"]*)"(?: id="tourHero")?[^>]*>/, (m, c) => `<section class="page-hero${c}"${/id="tourHero"/.test(m) ? ' id="tourHero"' : ""} data-melt="${WORLDS[w]}">`);
+const PAGE_WORLD = { "about.html": "jodhpur", "blog.html": "jaipur", "contact.html": "udaipur", "car-rent.html": "forest", "travel-guide.html": "varanasi", "tours.html": "rajasthan",
+  "privacy.html": "delhi", "terms.html": "delhi", "404.html": "delhi" };
+const COL_WORLD = { "taj-mahal": "agra", "same-day": "pushkar", "golden-triangle": "triangle", "south-india": "kerala", wildlife: "forest" };
+const DUR_WORLD = { "1-2": "agra", "3-5": "jaipur", "6-10": "udaipur", "11-15": "rajasthan" };
+/* the arch photo in each page's opening: right size for the screen, no jump while loading */
+const heroPicture = html => html.replace(/<img class="page-hero__bg"[^>]*>/, m => {
+  const base = (/src="([^"]*?)-(?:1600|800)\.webp"/.exec(m) || [])[1];
+  if (!base) return m;
+  const [w, h] = SIZE(base), id = (/\sid="[^"]*"/.exec(m) || [""])[0], alt = (/\salt="([^"]*)"/.exec(m) || ["", ""])[1];
+  return `<img class="page-hero__bg"${id} src="${base}-1600.webp" srcset="${base}-800.webp 800w, ${base}-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="${w}" height="${h}" alt="${alt}" fetchpriority="high" decoding="async">`;
+});
 const current = (html, re) => { const m = re.exec(html); return m ? m[1] : ""; };
+
+/* Articles written by hand rather than in data.js. They keep their own <head> and text
+   exactly, and only borrow the page design. One file each in tools/journal-extra/. */
+const EXTRA = fs.readdirSync(path.join(ROOT, "tools/journal-extra")).filter(f => f.endsWith(".html")).map(f => {
+  const s = rd("tools/journal-extra/" + f).replace(/\r\n/g, "\n");
+  const meta = JSON.parse(/^<!-- (\{.*\}) -->/.exec(s)[1]);
+  return Object.assign(meta, { head: /(<!-- seo:start[\s\S]*?<!-- seo:end -->)/.exec(s)[1], html: s.split("<!-- body -->\n")[1] });
+});
 
 /* ===================================================== 1. root pages ==== */
 const rootPages = fs.readdirSync(ROOT).filter(f => f.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(f));
@@ -369,7 +447,7 @@ for (const file of rootPages) {
   } else if (dur && DURATION_PAGES[dur]) {
     const d = DURATION_PAGES[dur], tours = X.durationTours(dur);
     html = setInner(html, "durationNote", esc(d.note));
-    html = setInner(html, "durationTours", tours.map(X.tourCard).join(""));
+    html = setInner(html, "durationTours", X.chaptersThenRows(tours));
     html = setInner(html, "durationCount", tours.length === 1 ? "1 tour" : tours.length + " tours");
     html = setInner(html, "durationTerms", X.termsBlock());
     o.ld.push(itemList(tours, d.lead));
@@ -400,6 +478,13 @@ for (const file of rootPages) {
     html = setInner(html, "gtTours", X.gtToursHTML());
     html = setInner(html, "collections", X.collectionsHTML());
     html = setInner(html, "cities", X.citiesHTML());
+    const gt = X.gtPanelsHTML();
+    html = setInner(html, "durationTabs", gt.tabs);
+    html = setInner(html, "durationPanel", gt.panels);
+    html = setInner(html, "finderCards", X.finderCardsHTML());
+    html = setInner(html, "ticketCount", String(TOURS.length));
+    html = setInner(html, "partnerTrack", X.partnersHTML());
+    html = setInner(html, "reviewLinks", X.reviewLinksHTML());
     html = setInner(html, "homeFaq", X.faqBlock(HOME_FAQS));
     html = setInner(html, "reviewRail", X.reviewsHTML());
     o.crumbs = null;
@@ -407,11 +492,15 @@ for (const file of rootPages) {
       potentialAction: { "@type": "SearchAction", target: SITE_URL + "tours.html?q={search_term_string}", "query-input": "required name=search_term_string" } },
       faqLd(HOME_FAQS));
   } else if (file === "tours.html") {
-    html = setInner(html, "tourGrid", TOURS.map(X.tourCard).join(""));
+    html = setInner(html, "toursFeatured", X.featuredToursHTML());
+    html = setInner(html, "tourGrid", X.rows(TOURS));
+    const cats = [...new Set(TOURS.map(t => t.cat))];
+    html = setInner(html, "filterCat", `<option value="">All collections</option>` + cats.map(c => `<option value="${c}">${esc(TOURS.find(t => t.cat === c).catLabel)}</option>`).join(""));
+    html = setInner(html, "filterDest", `<legend>Places</legend>` + FINDER.map(f => `<label class="pick"><input type="checkbox" name="dest" value="${f[0]}"><span>${esc(f[1])}</span></label>`).join(""));
     html = setInner(html, "filterCount", TOURS.length + " tours");
     o.ld.push(itemList(TOURS, "All tours"));
   } else if (file === "blog.html") {
-    html = setInner(html, "blogList", X.blogListHTML());
+    html = setInner(html, "blogList", X.blogListHTML(EXTRA.filter(p => p.listed)));
     o.ld.push({ "@type": "Blog", name: "Tajview Holidays travel journal", url: abs("blog.html"), publisher: { "@id": AGENCY_ID },
       blogPost: BLOG_POSTS.map(p => ({ "@type": "BlogPosting", headline: p.title, url: abs(X.postUrl(p.slug)), datePublished: p.date })) });
   } else if (file === "tour.html" || file === "blog-post.html" || file === "404.html") {
@@ -419,14 +508,22 @@ for (const file of rootPages) {
     o.noindex = true; o.url = ""; o.crumbs = null;
   }
 
+  html = setInner(html, "fleetGrid", X.fleetHTML());
+  html = setInner(html, "paymentMethods", X.paymentsHTML());
+  html = setInner(html, "paymentNote", esc(X.PAYMENT.note));
   html = applyHead(html, o);
+  if (file !== "index.html") {
+    const w = city ? PLACES[city][2] : dur ? DUR_WORLD[dur] : col ? COL_WORLD[col] || col : PAGE_WORLD[file] || "delhi";
+    html = heroMelt(setWorld(html, w), w);
+    html = heroPicture(html);
+  }
+  html = finish(html);
   wr(file, html);
   if (index) sitemap.push({ loc: o.url, pri: file === "index.html" ? "1.0" : (col || city ? "0.9" : "0.7") });
 }
 
 /* ======================================================= 2. tour pages === */
 const tourTpl = rd("tour.html");
-fs.rmSync(path.join(ROOT, "tours"), { recursive: true, force: true });
 for (const t of TOURS) {
   const url = X.tourUrl(t.slug);
   let html = tourTpl.replace(/<body([^>]*)>/, (m, a) => `<body${a.replace(/\sdata-tour="[^"]*"/, "")} data-tour="${t.slug}">`);
@@ -434,7 +531,10 @@ for (const t of TOURS) {
   html = setAttrs(html, "tourHeroImg", { src: hero.src, srcset: hero.srcset || null, sizes: hero.srcset ? "100vw" : null,
                                          alt: t.title, fetchpriority: "high" });
   html = setInner(html, "tourHeroTitle", esc(t.title));
-  html = setInner(html, "tourHeroRoute", esc(t.route + " · " + t.durationLabel));
+  html = setInner(html, "tourHeroRoute", X.routeSpans(t));
+  html = setInner(html, "tourHeroMeta", X.tourHeroMetaHTML(t));
+  html = setInner(html, "relatedTours", X.relatedToursHTML(t));
+  html = setInner(html, "barPrice", X.money(t.price));
   html = setInner(html, "tourCrumb", esc(t.catLabel));
   html = setAttrs(html, "tourCrumb", { href: X.catPage(t.cat) });
   html = setInner(html, "tourDetail", X.tourDetailHTML(t));
@@ -468,13 +568,15 @@ for (const t of TOURS) {
         url: abs(url), validFrom: TODAY, seller: { "@id": AGENCY_ID } }
     }, faqLd(t.faqs)]
   };
-  wr(url, applyHead(html, o));
+  const w = JOURNEY[t.slug].world;
+  html = heroPicture(heroMelt(setWorld(html, w), w));
+  html = finish(applyHead(html, o)).replace(`<option value="${esc(t.title)}">`, `<option value="${esc(t.title)}" selected>`);
+  wr(url, html);
   sitemap.push({ loc: o.url, pri: "0.8" });
 }
 
 /* ==================================================== 3. journal pages === */
 const postTpl = rd("blog-post.html");
-fs.rmSync(path.join(ROOT, "journal"), { recursive: true, force: true });
 for (const p of BLOG_POSTS) {
   const url = X.postUrl(p.slug);
   let html = postTpl.replace(/<body([^>]*)>/, (m, a) => `<body${a.replace(/\sdata-post="[^"]*"/, "")} data-post="${p.slug}">`);
@@ -513,8 +615,27 @@ for (const p of BLOG_POSTS) {
       keywords: p.keywords || undefined
     }, faqLd(faq)]
   };
-  wr(url, applyHead(html, o));
+  html = heroPicture(html);
+  wr(url, finish(applyHead(html, o)));
   sitemap.push({ loc: o.url, pri: "0.7" });
+}
+
+for (const p of EXTRA) {
+  const url = X.postUrl(p.slug);
+  let html = postTpl.replace(/<body([^>]*)>/, `<body data-post="${p.slug}">`);
+  html = setAttrs(html, "postHeroImg", { src: p.img + "-1600.webp", alt: p.alt });
+  html = setInner(html, "postTitle", p.title);
+  html = setInner(html, "postMeta", p.meta);
+  html = setInner(html, "blogPost", p.html.replace(/\{\{tours:([^}]*)\}\}/g, (m, l) => `<div class="article-tours">${X.rows(l.split(",").map(s => TOURS.find(t => t.slug === s)).filter(Boolean))}</div>`));
+  html = setInner(html, "postMore", X.postCards(p.more, EXTRA));
+  html = html.replace(/href="#/g, `href="${url}#`);
+  html = applyHead(html, { base: "../", title: "", desc: "" }).replace(/<!-- seo:start[\s\S]*?<!-- seo:end -->/, () => p.head);
+  wr(url, finish(heroPicture(html)));
+  if (p.sitemap) sitemap.push({ loc: abs(url), pri: "0.7" });
+}
+/* Never delete a live page silently: say so instead */
+for (const [dir, known] of [["tours", TOURS.map(t => t.slug)], ["journal", BLOG_POSTS.concat(EXTRA).map(p => p.slug)]]) {
+  fs.readdirSync(path.join(ROOT, dir)).filter(f => !known.includes(f.replace(/\.html$/, ""))).forEach(f => console.warn(`! ${dir}/${f} is not in data.js or tools/journal-extra. Left as it is.`));
 }
 
 /* ========================================================= 4. sitemap ==== */
@@ -528,4 +649,4 @@ ${sitemap.map(s => `  <url>
 </urlset>
 `);
 
-console.log(`Built ${rootPages.length} pages, ${TOURS.length} tour pages, ${BLOG_POSTS.length} articles, ${sitemap.length} sitemap URLs.`);
+console.log(`Built ${rootPages.length} pages, ${TOURS.length} tour pages, ${BLOG_POSTS.length + EXTRA.length} articles, ${sitemap.length} sitemap URLs.`);
