@@ -875,8 +875,10 @@ main .shell>p>.btn{margin-top:1.6rem}
   .hero-foot{align-items:start}
   .nav-toggle{translate:0 -5px}
   /* thumb bar */
-  .wa-float{display:none}
-  .action-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:var(--night);color:var(--ivory);padding-bottom:env(safe-area-inset-bottom);transition:transform .5s var(--ease),visibility .5s}
+  /* phones: the round WhatsApp button everywhere; tour pages keep their price and enquiry bar */
+  .wa-float{right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom))}.wa-float:has(~.action-bar--tour){display:none}
+  .hero-price{display:none}
+  .action-bar--tour{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:var(--night);color:var(--ivory);padding-bottom:env(safe-area-inset-bottom);transition:transform .5s var(--ease),visibility .5s}
   .action-bar.is-away{transform:translateY(110%);visibility:hidden}.nav-open .action-bar{display:none}
   .action-bar a{flex:1;display:grid;place-items:center;min-height:58px;font-weight:700;text-decoration:none;padding:0 .6rem}
   .action-bar__plan{background:var(--kiln)}
