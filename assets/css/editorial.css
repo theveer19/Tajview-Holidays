@@ -962,3 +962,21 @@ body.has-cinematic-hero .site-header:not(.is-solid) .header-cta .btn--terra:hove
     background:linear-gradient(to top,rgba(0,0,0,.72) 0%,rgba(0,0,0,.34) 48%,rgba(0,0,0,.44) 100%);
   }
 }
+
+/* ==========================================================================
+   28 photo frames on phones
+   The photo library is overwhelmingly 3:2 landscape (22 of the 37 photos; the
+   rest run from 4:3 to 16:9). The card frames ask for 4:5 portrait, so
+   object-fit: cover was scaling each photo to the frame height and showing
+   only about half its width - the Taj loses both minarets, a fort loses its
+   gate. On a phone the card is the whole screen, so that crop is the picture.
+   Match the frames to the library at this size and the photo arrives whole.
+   ========================================================================== */
+@media (max-width:760px){
+  .ed-rail__card .photo-frame,
+  .ed-showcase__frame,
+  .tour-card__media{aspect-ratio:3/2}
+}
+/* The arch chapter panels are deliberately tall (height:58svh below 900px), and an
+   explicit height beats aspect-ratio, so they are left as they are. They do still
+   show about half of a landscape photo: changing that means changing the arch. */
