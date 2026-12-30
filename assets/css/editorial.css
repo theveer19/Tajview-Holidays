@@ -460,6 +460,15 @@ html:not(.melt) [data-melt]:is(.section,.gt){background:transparent}
   .ed-showcase__sticky,.ed-showcase__list,.ed-quote__say,.ed-quote__form{grid-column:1/-1}
   .ed-showcase__sticky{position:static}
   .sp7,.sp5{grid-column:1/-1}
+  /* Every child above already spans the full width here, but the grids kept their
+     twelve columns. Eleven 40px gaps come to 440px, more than the ~335px a phone
+     shell has, so the columns collapsed to zero and each child laid itself out at
+     the width of the gaps instead - which is what pushed the whole page sideways.
+     One column at this size removes the arithmetic. */
+  .ed-showcase__grid,.ed-quote__grid,.ed-bento{grid-template-columns:1fr}
+  /* Nothing is sticky at this width any more, so clipping here costs nothing and
+     stops a single wide element from making the entire page scroll sideways. */
+  body{overflow-x:clip}
 }
 @media (max-width:760px){
   :root{--head:64px}
