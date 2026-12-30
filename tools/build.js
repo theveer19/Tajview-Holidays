@@ -351,7 +351,7 @@ function headBlock(o) {
     `<meta name="theme-color" content="#10182E">`,
     SITE.googleVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleVerification)}">` : "",
     SITE.bingVerification ? `<meta name="msvalidate.01" content="${esc(SITE.bingVerification)}">` : "",
-    o.url === SITE_URL ? `<link rel="preload" as="image" href="assets/img/photos/hero-taj-1500.webp" imagesrcset="assets/img/photos/hero-taj-1000.webp 1000w, assets/img/photos/hero-taj-1500.webp 1500w, assets/img/photos/hero-taj-2200.webp 2200w" imagesizes="(max-width: 900px) 185vw, 130vh" fetchpriority="high">` : "",
+    o.url === SITE_URL ? `<link rel="preload" as="image" href="assets/img/photos/taj-sunrise-1600.webp" imagesrcset="assets/img/photos/taj-sunrise-800.webp 800w, assets/img/photos/taj-sunrise-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">` : "",
     SITE.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(SITE.ga4Id)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${esc(SITE.ga4Id)}");</script>` : "",
     `<meta name="geo.region" content="IN-UP">`,
     `<meta name="geo.placename" content="Agra">`,
@@ -391,6 +391,26 @@ function finish(html) {
   html = html.replace(/<a\b([^>]*)\bdata-site-email\b([^>]*)>[^<]*<\/a>/g, (m, a, b) => `<a${(a + "data-site-email" + b).replace(/\shref="[^"]*"/, "")} href="mailto:${SITE.email}">${SITE.email}</a>`);
   html = html.replace(/<span data-year>[^<]*<\/span>/g, `<span data-year>${TODAY.slice(0, 4)}</span>`);
   html = html.replace(/(<select\b[^>]*name="tour"[^>]*>)[\s\S]*?<\/select>/g, (m, open) => open + X.tourOptionsHTML() + "</select>");
+  /* ---- editorial theme (assets/css/editorial.css, assets/js/editorial.js) ----
+     Added here so every page picks it up, rather than being pasted into 34 files.
+     To drop the theme and go back to the old look, delete this block and rebuild. */
+  const FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    + '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?'
+    + 'family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500'
+    + '&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">\n';
+  if (!/assets\/css\/editorial\.css/.test(html)) {
+    html = html.replace(/(<link rel="stylesheet" href="assets\/css\/style\.css(?:\?v=\w+)?">)/,
+      FONTS + '$1\n<link rel="stylesheet" href="assets/css/editorial.css">');
+  }
+  if (!/assets\/js\/editorial\.js/.test(html)) {
+    html = html.replace("</body>", '<script src="assets/js/editorial.js" defer></script>\n</body>');
+  }
+  /* Fraunces is no longer used by the theme, so stop preloading it */
+  html = html.replace(/<link rel="preload" href="assets\/fonts\/fraunces[^>]*>\n?/g, "");
+  /* on paper, the footer wants the dark-ink logo */
+  html = html.replace(/(<a class="footer-logo"[\s\S]*?)assets\/img\/logo-light\.webp/g, "$1assets/img/logo-dark.webp");
+
   html = html.replace(/(href|src)="(assets\/(?:css|js)\/[\w.-]+?\.(?:css|js))(?:\?v=\w+)?"/g, (m, a, f) => `${a}="${f}?v=${ver(f)}"`);
   return html;
 }
@@ -474,6 +494,7 @@ for (const file of rootPages) {
       o.keys = `${c.name.toLowerCase()} tours, ${c.name.toLowerCase()} sightseeing, ${c.name.toLowerCase()} tour packages, ${c.name.toLowerCase()} tour from delhi`;
     }
   } else if (file === "index.html") {
+    html = setInner(html, "edRailTrack", railCards());
     html = setInner(html, "featuredTours", X.featuredToursHTML());
     html = setInner(html, "gtTours", X.gtToursHTML());
     html = setInner(html, "collections", X.collectionsHTML());
@@ -520,6 +541,23 @@ for (const file of rootPages) {
   html = finish(html);
   wr(file, html);
   if (index) sitemap.push({ loc: o.url, pri: file === "index.html" ? "1.0" : (col || city ? "0.9" : "0.7") });
+}
+
+/* The home page's sideways package rail. Written into the HTML rather than
+   drawn by script, so search engines see all 62 tours; the browser only
+   filters them. */
+function railCards() {
+  return TOURS.map(t => {
+    const [w, h] = SIZE(t.img);
+    const scope = t.catLabel.replace(/ tour packages$/i, "");
+    return `<a class="ed-rail__card" href="${X.tourUrl(t.slug)}" data-cat="${esc(t.cat)}">
+      <span class="photo-frame"><img src="${t.img}-800.webp" srcset="${t.img}-800.webp 800w, ${t.img}-1600.webp 1600w" sizes="(max-width: 760px) 76vw, 300px" width="${w}" height="${h}" alt="${esc(t.title)}" loading="lazy" decoding="async"></span>
+      <span class="ed-rail__top"><span class="chip">${esc(t.durationLabel)}</span><span class="ed-rail__scope">${esc(scope)}</span></span>
+      <h3>${esc(t.title)}</h3>
+      <span class="ed-rail__route">${esc(t.route)}</span>
+      <span class="ed-rail__price">${X.money(t.price)} <span>per person</span></span>
+    </a>`;
+  }).join("");
 }
 
 /* ======================================================= 2. tour pages === */
