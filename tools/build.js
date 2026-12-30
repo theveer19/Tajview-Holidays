@@ -128,7 +128,13 @@ function setAttrs(html, id, attrs) {
   }
   return html.slice(0, e.start) + open + html.slice(e.openEnd);
 }
-const plain = s => String(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1").replace(/\s+/g, " ").trim();
+/* plain() strips the article mark-up for meta descriptions and JSON-LD. {inr:N} becomes
+   a rupee figure rather than the money() span, because schema text has to be stable and
+   quotes are issued in rupees; on the page itself the span still follows the switcher. */
+const plain = s => String(s)
+  .replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1")
+  .replace(/\{inr:(\d+)\}/g, (m, n) => "\u20b9" + Number(n).toLocaleString("en-IN"))
+  .replace(/\s+/g, " ").trim();
 const clip = (s, n) => { s = plain(s); return s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n - 1)).replace(/[,;:—–-]$/, "") + "…"; };
 const abs = p => SITE_URL + p.replace(/^\.?\//, "");
 const imgAbs = base => abs(/\.(svg|png|jpe?g|webp)$/i.test(base) ? base : base + "-1600.webp");
@@ -351,7 +357,7 @@ function headBlock(o) {
     `<meta name="theme-color" content="#10182E">`,
     SITE.googleVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleVerification)}">` : "",
     SITE.bingVerification ? `<meta name="msvalidate.01" content="${esc(SITE.bingVerification)}">` : "",
-    o.url === SITE_URL ? `<link rel="preload" as="image" href="assets/img/photos/taj-sunrise-1600.webp" imagesrcset="assets/img/photos/taj-sunrise-800.webp 800w, assets/img/photos/taj-sunrise-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">` : "",
+    o.url === SITE_URL ? `<link rel="preload" as="image" href="assets/img/photos/hero-sunset-1600.webp" imagesrcset="assets/img/photos/hero-sunset-800.webp 800w, assets/img/photos/hero-sunset-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">` : "",
     SITE.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(SITE.ga4Id)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${esc(SITE.ga4Id)}");</script>` : "",
     `<meta name="geo.region" content="IN-UP">`,
     `<meta name="geo.placename" content="Agra">`,

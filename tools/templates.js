@@ -6,7 +6,12 @@
    JOURNEY, WORLDS, FINDER, SHOWS and PLACES come from tools/journey.js.
    ========================================================================== */
 
-const inline = str => esc(str).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
+/* Article text supports [label](url) and {inr:32500}. The second becomes a money()
+   span, so a price written in a post follows the visitor's currency switcher the
+   same way a tour card does, instead of sitting in rupees on a page showing USD. */
+const inline = str => esc(str)
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
+  .replace(/\{inr:(\d+)\}/g, (m, n) => money(+n));
 const ICON = {
   play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
   wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.300 19z"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500"/></svg>'
@@ -397,13 +402,66 @@ function postCardHTML(post, sizes, withExcerpt) {
 }
 const postCards = (slugs, extra) => slugs.map(s => BLOG_POSTS.concat(extra).find(p => p.slug === s)).filter(Boolean)
   .map(p => postCardHTML(p, "(max-width: 700px) 100vw, 400px", false)).join("");
-const blogListHTML = extra => (extra || []).concat(BLOG_POSTS).sort((a, b) => b.date.localeCompare(a.date))
-  .map((p, i) => postCardHTML(p, i ? "(max-width: 700px) 100vw, 420px" : "(max-width: 900px) 100vw, 640px", true)).join("");
+/* The journal index, grouped by what the reader is trying to work out.
+   A post not named below still appears, under "More from the journal", so a new
+   post in data.js can never fall off the page by being forgotten here. */
+const BLOG_GROUPS = [
+  ["Plan your Golden Triangle", [
+    "golden-triangle-6-day-itinerary", "golden-triangle-how-many-days",
+    "adding-ranthambore-or-varanasi-to-the-golden-triangle", "jaipur-in-2-days",
+    "fatehpur-sikri-worth-stopping", "taj-mahal-itinerary-from-delhi",
+    "agra-to-jaipur-by-road", "ranthambore-safari-guide",
+    "family-golden-triangle-trip-example", "rajasthan-honeymoon-trip-example"
+  ]],
+  ["Taj Mahal & Agra", [
+    "taj-mahal-sunrise-vs-sunset", "is-one-day-enough-for-agra", "agra-beyond-the-taj-mahal",
+    "best-time-to-visit-agra-month-by-month", "best-time-to-visit-taj-mahal",
+    "is-the-taj-mahal-closed-on-friday", "taj-mahal-in-winter-fog", "best-places-to-visit-in-agra",
+    "visiting-taj-mahal-with-kids", "delhi-to-agra-car-train-or-bus",
+    "gatimaan-express-delhi-to-agra", "same-day-agra-tour-from-delhi",
+    "same-day-agra-tour-case-study", "gatimaan-express-day-trip-case-study"
+  ]],
+  ["Costs & booking", [
+    "golden-triangle-tour-cost", "taj-mahal-tour-cost-from-delhi",
+    "taj-mahal-ticket-price-and-timings", "how-to-book-taj-mahal-tickets-online",
+    "which-taj-mahal-tour-to-choose", "when-to-book-taj-mahal-tour",
+    "how-to-choose-an-agra-tour-company", "private-car-and-driver-in-india"
+  ]],
+  ["Safety & practical", [
+    "is-the-golden-triangle-safe", "first-trip-to-india-basics",
+    "what-to-wear-to-the-taj-mahal", "what-to-pack-for-north-india",
+    "taj-mahal-guide-and-avoiding-touts", "india-tour-scams-to-avoid"
+  ]]
+];
+const blogListHTML = extra => {
+  const all = (extra || []).concat(BLOG_POSTS);
+  const newest = (a, b) => b.date.localeCompare(a.date);
+  const placed = new Set();
+  const groups = BLOG_GROUPS.map(([heading, slugs]) => {
+    const posts = all.filter(p => slugs.includes(p.slug)).sort(newest);
+    posts.forEach(p => placed.add(p.slug));
+    return [heading, posts];
+  });
+  const rest = all.filter(p => !placed.has(p.slug)).sort(newest);
+  if (rest.length) groups.push(["More from the journal", rest]);
+  return groups.filter(([, posts]) => posts.length).map(([heading, posts]) =>
+    `<section class="blog-group">
+      <h2 class="blog-group__title">${esc(heading)}</h2>
+      <div class="post-grid">${posts.map(p => postCardHTML(p, "(max-width: 700px) 100vw, 420px", true)).join("")}</div>
+    </section>`).join("");
+};
 
 /* Article body blocks: ["p", text] ["h2", text] ["h3", text] ["ul", [..]] ["ol", [..]]
-   ["tip", text] ["faq", [[q, a], ..]] ["tours", [slug, ..]] — text may hold [links](url) */
+   ["tip", text] ["faq", [[q, a], ..]] ["tours", [slug, ..]]
+   ["table", { head: [..], rows: [[..], ..], caption?: text }] — text may hold [links](url) */
 function postBodyHTML(post) {
   return post.body.map(([tag, val]) => {
+    if (tag === "table") return `<div class="article-table"><table>` +
+      (val.caption ? `<caption>${inline(val.caption)}</caption>` : "") +
+      `<thead><tr>${val.head.map(h => `<th scope="col">${inline(h)}</th>`).join("")}</tr></thead>` +
+      `<tbody>${val.rows.map(r => `<tr>${r.map((cell, i) =>
+        i === 0 ? `<th scope="row">${inline(cell)}</th>` : `<td>${inline(cell)}</td>`).join("")}</tr>`).join("")}</tbody>` +
+      `</table></div>`;
     if (tag === "ul") return `<ul class="tick-list">${val.map(li => `<li>${inline(li)}</li>`).join("")}</ul>`;
     if (tag === "ol") return `<ol class="article-steps">${val.map(li => `<li>${inline(li)}</li>`).join("")}</ol>`;
     if (tag === "h2") return `<h2>${esc(val)}</h2>`;

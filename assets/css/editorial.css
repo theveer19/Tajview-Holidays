@@ -798,3 +798,158 @@ body.has-cinematic-hero .site-header:not(.is-solid) .header-cta .btn--terra:hove
 /* the quote form, as the reference draws it */
 .ed-quote__form .wide .btn{margin-top:.25rem}
 .ed-quote__form .form-note,.ed-quote__form .form-status{max-width:34rem}
+
+/* ==========================================================================
+   24 the navigation menus
+   The old theme drew the dropdowns and the mobile panel in teal with light
+   text. This theme remaps teal to espresso, which left dark text on a dark
+   panel. Both are paper here.
+   ========================================================================== */
+
+/* ---- desktop: a floating paper card under each menu ---- */
+@media (min-width:1181px){
+  .site-header .sub-menu{
+    left:-.9rem;min-width:17.5rem;padding:.55rem;
+    background:var(--ivory);
+    color:var(--espresso);
+    border:1px solid var(--hairline);
+    border-radius:var(--r);
+    box-shadow:0 26px 50px -30px rgba(31,26,23,.5);
+    clip-path:none;
+    opacity:0;transform:translateY(-8px);
+    transition:opacity .26s var(--ease),transform .26s var(--ease),visibility .26s;
+  }
+  .site-header .has-sub.is-open .sub-menu{clip-path:none;opacity:1;transform:none}
+
+  .site-header .sub-menu a,
+  .site-header.is-solid .sub-menu a,
+  body:not(.has-cinematic-hero) .site-header .sub-menu a{
+    color:var(--espresso);
+    min-height:40px;padding:.45rem .7rem;border-radius:8px;
+    font-size:.9375rem;font-weight:500;
+    transition:background-color .2s var(--ease),color .2s var(--ease);
+  }
+  .site-header .sub-menu a:hover,
+  .site-header.is-solid .sub-menu a:hover,
+  body:not(.has-cinematic-hero) .site-header .sub-menu a:hover{
+    background:var(--sand);color:var(--terracotta);
+  }
+}
+
+/* ---- phones and tablets: the full-screen panel is paper too ---- */
+@media (max-width:1180px){
+  .site-header .nav{
+    background:var(--ivory);
+    color:var(--espresso);
+    --ink:var(--espresso);
+  }
+  .site-header .nav a,
+  .site-header .nav .sub-toggle{color:var(--espresso)}
+  .site-header .nav>ul>li{border-bottom:1px solid var(--hairline)}
+  .site-header .nav .sub-menu{
+    background:transparent;border:0;box-shadow:none;
+    padding:0 0 1rem;opacity:1;transform:none;clip-path:none;
+  }
+  .site-header .nav .sub-menu a{color:var(--muted);font-weight:500}
+  .site-header .nav .sub-menu a:hover{color:var(--terracotta)}
+  .nav-open .site-header{color:var(--espresso)}
+  .nav-open .brand-logo--dark{opacity:1}
+  .nav-open .brand-logo--light{opacity:0}
+  .nav-open .site-header{background:var(--ivory);border-bottom-color:transparent}
+  .site-header .nav .site-tool select{color:var(--espresso)}
+  .site-header .nav .site-tool svg{color:var(--espresso)}
+}
+
+/* ==========================================================================
+   25 article tables
+   ========================================================================== */
+.article-table{
+  margin:2rem 0;overflow-x:auto;
+  border:1px solid var(--hairline);border-radius:var(--r);background:var(--ivory);
+  -webkit-overflow-scrolling:touch;
+}
+.article-table table{width:100%;border-collapse:collapse;font-size:.9375rem;min-width:30rem}
+.article-table caption{
+  caption-side:top;text-align:left;padding:1rem 1.15rem .4rem;
+  font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);
+}
+.article-table th,.article-table td{
+  padding:.8rem 1.15rem;text-align:left;vertical-align:top;
+  border-bottom:1px solid var(--hairline);
+}
+.article-table thead th{
+  font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;
+  color:var(--espresso);background:var(--sand);white-space:nowrap;
+}
+.article-table tbody th{font-weight:600;color:var(--espresso)}
+.article-table td{color:var(--muted)}
+.article-table tbody tr:last-child :is(th,td){border-bottom:0}
+@media (max-width:620px){
+  .article-table table{font-size:.875rem;min-width:26rem}
+  .article-table :is(th,td){padding:.65rem .85rem}
+}
+/* A four-column table cannot fit a phone, so it scrolls sideways. Without a cue the
+   last column simply looks missing: these gradients sit on whichever edge still has
+   content to reach, and disappear once you are at that end. */
+.article-table{
+  background-image:
+    linear-gradient(to right, var(--ivory), rgba(250,247,242,0)),
+    linear-gradient(to left,  var(--ivory), rgba(250,247,242,0)),
+    linear-gradient(to right, rgba(31,26,23,.16), rgba(31,26,23,0)),
+    linear-gradient(to left,  rgba(31,26,23,.16), rgba(31,26,23,0));
+  background-position:left center,right center,left center,right center;
+  background-repeat:no-repeat;
+  background-size:2.25rem 100%,2.25rem 100%,.85rem 100%,.85rem 100%;
+  background-attachment:local,local,scroll,scroll;
+}
+
+/* ==========================================================================
+   26 grouped journal index
+   The index is now sections, each with its own .post-grid, so style.css's
+   "#blogList .post-card:first-child" lead-card rule would fire once per group.
+   Reset it, then give the lead treatment back to the very first card only.
+   ========================================================================== */
+.blog-group + .blog-group{margin-top:clamp(3.5rem,7vw,6.5rem)}
+.blog-group__title{
+  margin:0 0 clamp(1.6rem,3vw,2.6rem);
+  font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.05;
+  font-size:clamp(1.9rem,3.4vw,2.9rem);color:var(--espresso);
+}
+.blog-group__title::after{
+  content:"";display:block;width:3.25rem;height:2px;margin-top:1rem;
+  background:var(--terracotta);
+}
+@media (min-width:901px){
+  /* undo the per-group lead card */
+  #blogList .blog-group .post-card:first-child{
+    grid-column:auto;display:block;grid-template-columns:none;gap:0;align-items:stretch;
+  }
+  #blogList .blog-group .post-card:first-child .post-card__media{aspect-ratio:4/5}
+  #blogList .blog-group .post-card:first-child h3{
+    font-size:1.5rem;line-height:1.15;letter-spacing:-.01em;
+  }
+  #blogList .blog-group .post-card:nth-child(3n){margin-top:0}
+
+  /* and give it back to the first card of the first group */
+  #blogList .blog-group:first-child .post-card:first-child{
+    grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;
+    gap:clamp(2rem,5vw,6rem);align-items:end;
+  }
+  #blogList .blog-group:first-child .post-card:first-child .post-card__media{aspect-ratio:5/5}
+  #blogList .blog-group:first-child .post-card:first-child h3{
+    font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1;letter-spacing:-.03em;
+  }
+}
+
+/* ==========================================================================
+   27 hero crop on small screens
+   The hero photo is 16:9 and the mobile hero is nearly square-to-tall, so a
+   centred crop loses the pavilion on the left and parks the headline on the
+   brightest part of the sky. Pull the crop left and deepen the veil.
+   ========================================================================== */
+@media (max-width:700px){
+  .ed-hero__img{object-position:20% center}
+  .ed-hero__veil{
+    background:linear-gradient(to top,rgba(0,0,0,.72) 0%,rgba(0,0,0,.34) 48%,rgba(0,0,0,.44) 100%);
+  }
+}

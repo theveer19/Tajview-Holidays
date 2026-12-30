@@ -564,6 +564,562 @@ const FLEET = [
 
 /* ---------------------------------------------------------------- blog -- */
 const BLOG_POSTS = [
+  /* --- added 2026-12-30 --- */
+{
+    slug: "private-car-and-driver-in-india",
+    title: "Private car and driver in India: cost, comfort and what to expect",
+    date: "2026-12-30", readMins: 8, img: "privateCar",
+    excerpt: "What a chauffeur-driven car really costs in North India, which vehicle suits your group, what sits inside the price, and the things about riding with an Indian driver nobody warns you about.",
+    keywords: "private car and driver india, chauffeur driven car india, car with driver delhi agra, india private car cost, hire car and driver golden triangle",
+    body: [
+      ["p", "A private car with a driver in North India starts at about {inr:3200} a day for a sedan on local sightseeing and runs to {inr:18000} a day for a Mercedes or BMW. On a full tour the car is not billed separately: the vehicle, the fuel, the tolls, the parking and the driver's own allowance all sit inside one quoted price. For two people, hiring the whole car usually costs less per head than two train tickets plus taxis at both ends."],
+      ["p", "That is the short version. What follows is the detail — which car to take, what the driver will and will not do, and where travellers get caught out."],
+
+      ["h2", "What does a private car and driver cost in India?"],
+      ["p", "Two numbers matter. Local use is charged by the day, for sightseeing inside one city. Outstation travel is charged by the kilometre, because the car is covering real distance. These are our published [car rental rates](car-rent.html):"],
+      ["table", {
+        caption: "Our vehicles and rates",
+        head: ["Vehicle", "Seats", "Luggage", "Per day, local", "Per km, outstation"],
+        rows: [
+          ["Toyota Etios or Maruti Dzire", "3 passengers", "2 large bags", "{inr:3200}", "₹14"],
+          ["Toyota Innova Crysta", "5 passengers", "4 large bags", "{inr:4800}", "₹20"],
+          ["Tempo Traveller, 12 seater", "12 passengers", "12 bags", "{inr:7500}", "₹28"],
+          ["Toyota Fortuner", "5 passengers", "4 large bags", "{inr:9500}", "₹38"],
+          ["Mercedes E-Class or BMW 5 Series", "3 passengers", "2 large bags", "{inr:18000}", "₹70"]
+        ]
+      }],
+      ["p", "The prices on this page follow the currency switcher in the header, so they will already be showing in yours if you have set one. Those are approximations: the exchange rate moves and we quote a fixed rupee figure before you book. Split between two or three travellers, a car of your own stops looking like a luxury fairly quickly."],
+
+      ["h2", "Is it cheaper to book a car or a full tour?"],
+      ["p", "Usually the tour, once you count everything. Our [Taj Mahal day tour from Delhi](tours/taj-mahal-day-tour-from-delhi.html) is {inr:7900} per person and already includes the car, the chauffeur, hotel pickup, a licensed guide in Agra and the monument tickets. Booking the car alone leaves you to arrange the guide and the tickets yourself, usually at the gate, usually in a queue."],
+      ["p", "Car hire on its own makes sense when you want the vehicle and nothing else: an airport transfer, a day of shopping, a wedding, or moving between two cities where you have already arranged guides."],
+
+      ["h2", "Which car should you choose?"],
+      ["p", "For two people on a city day, the Dzire or Etios is fine and the money saved is real. The moment the journey goes over about four hours, the Innova Crysta earns its extra {inr:1600} a day — higher seats, more legroom, and a boot that takes four suitcases without anything riding on a lap. Most Golden Triangle guests travel in one."],
+      ["ul", [
+        "Two travellers, city sightseeing, light bags: sedan",
+        "Two to four travellers, long road days, full suitcases: Innova Crysta",
+        "Five to twelve travelling together: Tempo Traveller",
+        "Rough Rajasthan routes where comfort outweighs cost: Fortuner",
+        "Airport transfers for business guests, or the luxury Taj day tour: Mercedes or BMW"
+      ]],
+      ["tip", "Book one size up if anyone in the group is tall or over sixty-five. On a five-hour drive the difference between a sedan and an Innova is not cosmetic."],
+
+      ["h2", "What is included in the price?"],
+      ["p", "On a Tajview tour, every one of these is already paid for before you arrive:"],
+      ["ul", [
+        "Private air-conditioned car and chauffeur for the whole route",
+        "Fuel, tolls, state taxes, parking and the driver's allowance",
+        "Hotel pickup and drop",
+        "Monument tickets, booked ahead rather than queued for",
+        "A Ministry-approved local guide in each city",
+        "Bottled water in the car"
+      ]],
+      ["p", "What is not included: your meals, camera fees at some monuments, tips, and anything personal. Flights and hotels depend on the package and are listed before you book, never after."],
+
+      ["h2", "What does the driver actually do?"],
+      ["p", "He drives, he parks, he waits, and he knows where the clean toilets are on the Yamuna Expressway. He is not your guide. At the Taj Mahal he drops you at the gate and meets you on the other side, because a licensed guide takes over inside — that is the law at the monuments, not a sales tactic."],
+      ["p", "Most of our drivers speak enough English for the day to run smoothly: timings, stops, where to meet. Deep conversation about Mughal architecture is the guide's job, and the guide is better at it."],
+      ["p", "One thing worth saying plainly. In India a driver is often paid commission by shops and restaurants for bringing tourists in. We take nothing from any shop, so our drivers have no reason to park outside one. If you want to buy marble inlay or a carpet, tell us and we will take you somewhere decent. If you do not, nobody will suggest it."],
+
+      ["h2", "How long are the driving days?"],
+      ["p", "Longer than the map suggests. The headline numbers on the Golden Triangle look modest until you meet the traffic:"],
+      ["table", {
+        caption: "Driving times on the Golden Triangle",
+        head: ["Route", "Distance", "Time by road"],
+        rows: [
+          ["Delhi to Agra, Yamuna Expressway", "about 230 km", "3 to 4 hours"],
+          ["Agra to Jaipur, via Fatehpur Sikri", "about 240 km", "4 to 5 hours"],
+          ["Jaipur to Delhi", "about 270 km", "5 to 6 hours"]
+        ]
+      }],
+      ["p", "Those times assume a reasonable start and no festival traffic. Leaving Delhi after nine in the morning can add an hour before you have cleared the city."],
+      ["p", "If a route like this is what you are planning, we will send a day-by-day version with your own dates on it — [ask for a free itinerary](contact.html?tour=3-days-golden-triangle-private-tour) and there is no deposit to see one."],
+
+      ["h2", "Should you tip the driver?"],
+      ["p", "It is customary and it is not built into the price. There is no fixed rate. Many guests give something at the end of each day or in one go at the end of the trip, and judge it by how the days went. A driver who has waited four hours in forty degrees while you ate lunch has earned more than one who did a two-hour airport run."],
+
+      ["h2", "Car or train between Delhi and Agra?"],
+      ["p", "The Gatimaan Express leaves Hazrat Nizamuddin at 8:10 am and reaches Agra in about 100 minutes, which beats any car. It also does not run on Fridays, and the Taj Mahal is closed on Fridays anyway. The car wins on flexibility: door-to-door pickup from your hotel, bags in the boot, and the freedom to stop at Fatehpur Sikri or Mehtab Bagh on the way back. We run [both versions](tours/taj-mahal-tour-by-gatimaan-express.html) and the honest answer depends on whether you would rather save ninety minutes or keep your own schedule. There is a longer comparison in our [Delhi to Agra guide](journal/delhi-to-agra-car-train-or-bus.html)."],
+
+      ["tours", ["taj-mahal-day-tour-from-delhi", "3-days-golden-triangle-private-tour", "taj-mahal-luxury-car-tour-from-delhi"]],
+
+      ["faq", [
+        ["Can I hire a car without a driver in India?", "Self-drive rental exists in the big cities, but almost no visitor uses it for a Golden Triangle trip. Indian traffic takes a long time to read, and a driver costs little more than the fuel you would burn getting lost. Our [cost guide](journal/golden-triangle-tour-cost.html) sets the car against the rest of a trip budget."],
+        ["Is the car air-conditioned?", "Yes, every vehicle we run is air-conditioned. In April to June that matters more than anything else on this page."],
+        ["Does the same driver stay with us the whole trip?", "On a multi-day tour, yes. He travels with you from the first pickup to the last drop, which is part of why the car works out well on longer routes."],
+        ["Where does the driver sleep on an overnight tour?", "Driver accommodation and his allowance are included in the tour price. You never arrange it or pay for it separately."],
+        ["Can we change the plan during the day?", "Within reason, yes. Skip a stop, stay longer somewhere, add a tea break. Adding a whole city mid-trip means a new quote, because the kilometres change."],
+        ["What if the car breaks down?", "We send a replacement. Our drivers carry one number that is answered, and the same number is on your itinerary."]
+      ]]
+    ]
+  },
+
+  {
+    slug: "best-time-to-visit-agra-month-by-month",
+    title: "Best time to visit Agra and the Golden Triangle, month by month",
+    date: "2026-12-30", readMins: 9, img: "tajGarden",
+    excerpt: "A month-by-month guide to weather, crowds and prices in Delhi, Agra and Jaipur — including which months we would quietly talk you out of, and the two weeks when the Taj disappears at sunrise.",
+    keywords: "best time to visit agra, best time to visit golden triangle, taj mahal weather by month, when to visit india golden triangle, agra weather october to march",
+    body: [
+      ["p", "October to March is the comfortable season in Agra, Delhi and Jaipur, and February is probably the single best month. April to June is genuinely hot. July to September brings monsoon rain, lower prices and a green, half-empty Taj Mahal. The one trap inside the good season is mid-December to mid-January, when morning fog can hide the Taj at sunrise entirely."],
+      ["p", "Below is each month as it actually feels, rather than as a climate chart describes it."],
+
+      ["h2", "What is the weather like month by month?"],
+      ["table", {
+        caption: "Agra and the Golden Triangle through the year",
+        head: ["Month", "Conditions", "Crowds", "Worth knowing"],
+        rows: [
+          ["October", "Warm days, cool evenings", "Building", "Monsoon has cleared, light is excellent"],
+          ["November", "Clear and comfortable", "High", "Many people's favourite month"],
+          ["December", "Cool days, cold mornings", "Very high", "Fog starts mid-month, Christmas prices"],
+          ["January", "Cold mornings, bright afternoons", "High", "Fog risk until around mid-month"],
+          ["February", "Mild and clear", "High", "Reliable sunrises, comfortable walking"],
+          ["March", "Warming, still pleasant", "Moderate", "Last of the easy weather"],
+          ["April", "Hot by midday", "Low", "Start very early or not at all"],
+          ["May", "Very hot", "Low", "Sunrise visits only, realistically"],
+          ["June", "Very hot, humid before the rain", "Low", "Cheapest hotel rates of the year"],
+          ["July", "Monsoon rain", "Low", "Green gardens, dramatic skies"],
+          ["August", "Monsoon rain", "Low", "Rain comes in bursts, not all day"],
+          ["September", "Rain easing, humid", "Low", "Quiet, and the light starts to return"]
+        ]
+      }],
+
+      ["h2", "When is the Taj Mahal at its best?"],
+      ["p", "On a clear morning in February, standing at the East Gate about twenty minutes before the gates open, with the marble going from grey to pink to white as the sun comes up. That is the version people travel for, and February delivers it more reliably than any other month. Our [Taj Mahal sunrise tour from Delhi](tours/taj-mahal-sunrise-tour-from-delhi.html) exists for that hour and leaves Delhi in the dark to reach it."],
+      ["p", "November and early December are nearly as good. By late December the river fog arrives and the odds change — our [winter fog guide](journal/taj-mahal-in-winter-fog.html) covers what to do if your dates fall inside that window."],
+      ["p", "The gate you use matters as much as the month. The East Gate usually has the shortest queues, and twenty minutes of waiting in the right place is the difference between seeing the first light on the marble and arriving once it has already turned white."],
+
+      ["h2", "Is the fog really a problem in December and January?"],
+      ["p", "Sometimes. From roughly mid-December to mid-January, fog rising off the Yamuna can hide the dome completely at first light, and it may not lift until mid-morning or later. On many mornings it is only a light mist, and a half-veiled Taj is beautiful in its own right. There is no way to know in advance, and anyone who tells you otherwise is guessing."],
+      ["tip", "If you are travelling in that window and a sunrise photograph is the point of the trip, build in two Agra mornings rather than one. It roughly doubles your chances and costs one extra night."],
+
+      ["h2", "Is it worth coming in summer?"],
+      ["p", "April and May are hot enough to reshape the day rather than ruin it. Tours start at dawn, the monuments are done by eleven, and the middle of the day belongs to a cool hotel room. In exchange you get short queues, soft rates and photographs with far fewer people in them."],
+      ["p", "June is harder. Before the monsoon breaks the heat sits with humidity on top of it, and sightseeing beyond sunrise stops being enjoyable. If you have a choice of month, choose another one."],
+
+      ["h2", "What about the monsoon?"],
+      ["p", "July to September is the least visited and the most underrated. Rain in North India tends to arrive in heavy bursts rather than settling in for the day, and between them the air is clean and the gardens around the Taj and at Mehtab Bagh are properly green. Hotel rates fall. The monuments stay open."],
+      ["p", "The trade-off is that road journeys can slow down and an outdoor plan may need moving by an hour. On a private tour that is a phone call rather than a lost day."],
+
+      ["h2", "Does the month change what the trip costs?"],
+      ["p", "Hotels do most of the moving. Rates in Agra and Jaipur climb through November and peak over Christmas and New Year, when the better properties also fill months ahead. From April they fall, and June is the cheapest month of the year to sleep well in India."],
+      ["p", "Our own tour prices are quoted per trip rather than by season, and we put the figure in writing before you book, so the number you are given is the number you pay. What the season changes is which hotel category your budget reaches. The same money that buys a decent three-star in December often buys a heritage property in May."],
+
+      ["h2", "How does the season change the shape of a day?"],
+      ["p", "From October to March a touring day looks ordinary: leave the hotel around nine, two or three sights, lunch somewhere, back by evening. Nobody has to think about it."],
+      ["p", "From April to June the day inverts. We start at or before dawn, finish the monuments by late morning, and leave the hottest hours free. It is a better plan than it sounds, because sunrise at the Taj is the best hour anyway and you were going to lose the afternoon to the heat regardless."],
+      ["p", "In the monsoon the plan simply needs slack. A heavy burst of rain can push a Mehtab Bagh sunset by an hour or move it to the next evening. On a private tour that is a message to your driver, not a cancelled booking."],
+
+      ["h2", "Which month should you book for?"],
+      ["ul", [
+        "First trip, wants everything to be easy: February or November",
+        "Photography is the point: February, or early November",
+        "Travelling on a budget: late September, or June if you can take heat",
+        "Avoiding crowds above all: July to September",
+        "Has no choice but late December: plan two Agra mornings"
+      ]],
+      ["p", "Whatever month you land on, the one fixed rule is that the Taj Mahal is closed every Friday. We plan around it, and a Friday in Agra goes to Agra Fort, Fatehpur Sikri or Mehtab Bagh instead."],
+      ["p", "Tell us your dates and we will say honestly what they will be like — [get a free itinerary](contact.html?tour=3-days-golden-triangle-private-tour), with no deposit to see one."],
+
+      ["tours", ["taj-mahal-sunrise-tour-from-delhi", "3-days-golden-triangle-private-tour", "4-days-golden-triangle-classic-tour"]],
+
+      ["faq", [
+        ["What is the single best month for the Golden Triangle?", "February. Clear mornings, mild afternoons and none of the fog risk that sits over late December and early January."],
+        ["Is the Taj Mahal open all year?", "Yes, every day except Friday. Weather never closes it, though heavy fog can make it hard to see at dawn."],
+        ["How hot does Agra get in May?", "Hot enough that we run sightseeing at sunrise and keep the middle of the day free. Air-conditioned cars and early starts make it workable rather than pleasant."],
+        ["Are prices lower outside the main season?", "Hotel rates drop noticeably from April onwards and are lowest in June. Our tour prices are quoted per trip and we confirm the figure in writing before you book."],
+        ["Does the monsoon ruin a Golden Triangle trip?", "No. Rain usually comes in bursts rather than all day, and the monuments stay open. Journeys can run slower, so the plan needs a little slack."],
+        ["When do I need to book for a December trip?", "Earlier than you think. December is the busiest month in Agra and the better hotels fill first. Our [when to book guide](journal/when-to-book-taj-mahal-tour.html) has the detail."]
+      ]]
+    ]
+  },
+
+{
+    slug: "jaipur-in-2-days",
+    title: "Jaipur in 2 days: Amber Fort, City Palace, Hawa Mahal and local food",
+    date: "2026-12-30", readMins: 9, img: "amber",
+    excerpt: "A two-day Jaipur plan that puts Amber Fort early, the palaces in the right order, and leaves room to eat properly — written for travellers arriving from Delhi or Agra.",
+    keywords: "jaipur in 2 days, jaipur 2 day itinerary, amber fort city palace hawa mahal, what to see in jaipur, jaipur itinerary from delhi",
+    body: [
+      ["p", "Two days is the right amount of time for Jaipur. One day forces you to choose between Amber Fort and the walled city, and three starts to repeat itself unless you are shopping. The plan that works is Amber Fort first thing on one morning, the City Palace and Jantar Mantar on the other, and the rest of each day given to the old city, where most of the good food is."],
+      ["p", "Here is how those two days actually run, and where people lose time."],
+
+      ["h2", "What should you do on day one?"],
+      ["p", "Arrive, then take the palaces in the walled city. The City Palace and the Jantar Mantar sit a few minutes apart, so they work as one block of two to three hours. The Jantar Mantar rewards a guide more than almost anywhere else in Rajasthan: nineteen stone instruments that look like abstract sculpture until somebody shows you how an eighteenth-century astronomer read the time off them to within seconds."],
+      ["p", "Afterwards, walk to Hawa Mahal. Most photographs of it are taken from the street opposite rather than from inside, and the light on that pink facade is best in the morning — which is an argument for doing this block early if your arrival allows."],
+      ["p", "End the afternoon at Patrika Gate, where the painted archways photograph beautifully, and keep the evening free for the bazaars around Johari and Bapu. If Jaipur is one leg of a longer route, our [6 day itinerary](journal/golden-triangle-6-day-itinerary.html) shows where these two days sit in the week."],
+
+      ["h2", "What should you do on day two?"],
+      ["p", "Amber Fort, and early. This is the one timing decision that changes the day. The fort sits on a ridge eleven kilometres north of the city, the courtyards are vast, and by mid-morning the crowds and the heat arrive together. Our Jaipur day allows up to two hours there, which is enough to see the Sheesh Mahal properly rather than shuffling past it."],
+      ["p", "On the way back, stop at Jal Mahal on Man Sagar Lake. You cannot go inside — the palace sits in the water and is not open to visitors — so this is a ten-minute photo stop, not an hour. Knowing that in advance stops it feeling like a letdown."],
+      ["p", "If you have energy left, Galta Ji in the hills east of the city is quieter than anywhere else on this list and worth the detour."],
+
+      ["h2", "How long do you need at each sight?"],
+      ["table", {
+        caption: "Realistic timings for a Jaipur two-day plan",
+        head: ["Sight", "Time needed", "Best time of day"],
+        rows: [
+          ["Amber Fort", "Up to 2 hours", "First thing in the morning"],
+          ["City Palace", "1 to 1.5 hours", "Morning or late afternoon"],
+          ["Jantar Mantar", "45 minutes with a guide", "Mid-morning, when the shadows read clearly"],
+          ["Hawa Mahal", "20 to 30 minutes", "Morning, for the light on the facade"],
+          ["Jal Mahal", "10 minutes, photo stop", "Any time; it is a view, not a visit"],
+          ["Patrika Gate", "20 minutes", "Late afternoon"],
+          ["Bazaars around Johari Bazaar", "An evening", "After sunset, when it cools"]
+        ]
+      }],
+
+      ["h2", "Where should you eat?"],
+      ["p", "Jaipur food is worth planning around rather than fitting in. Dal baati churma is the dish the city is known for and it is heavier than it looks, so it belongs at lunch rather than at the end of a long day. Laal maas, the Rajasthani mutton curry, is genuinely hot by most visitors' standards; ask for it mild and nobody will be offended."],
+      ["p", "For something lighter, the street food around the old city runs to kachori, pyaaz kachori in particular, and lassi served in clay cups that you keep or break. Our guides know which places have a queue of local families rather than a queue of tour buses, which is the only reliable test."],
+      ["tip", "Tell your guide on the morning of day one what you do and do not eat. Vegetarian, no chilli, no dairy — it is easy to plan around when we know early and awkward to fix at 1 pm."],
+
+      ["h2", "How do you get between the sights?"],
+      ["p", "Jaipur is too spread out to walk between the main sights and too chaotic to enjoy on a rented scooter. Amber Fort is eleven kilometres out of town; Galta Ji is up a hill on the other side. Within the walled city, though, the City Palace, Jantar Mantar, Hawa Mahal and the bazaars sit close enough to walk, and walking is the better way to see them."],
+      ["p", "The usual shape is a car for the distances and your own feet for the old city. On our Jaipur days the driver drops you at one end of the walled city and collects you at the other, so you are not walking back to where you started."],
+
+      ["h2", "What do most people get wrong about the timing?"],
+      ["p", "They put Amber Fort in the afternoon. It is the single most common scheduling mistake in Jaipur, and it turns the best sight in the city into a hot, crowded shuffle. The fort faces the morning sun, the courtyards have very little shade, and the tour groups build steadily from about ten o'clock."],
+      ["p", "The second mistake is underestimating the bazaars. People allow half an hour and then want two hours, or allow an evening and find they wanted none of it. Decide which of those you are before the day is planned, and say so."],
+
+      ["h2", "Is two days enough if you are coming from Delhi?"],
+      ["p", "It is, but check the arithmetic before you commit. Jaipur is about 270 km from Delhi and the drive runs five to six hours depending on traffic, so a two-day trip from Delhi gives you an afternoon, a full day and a morning rather than two whole days. Our [2 day Jaipur tour from Delhi](tours/2-days-jaipur-tour-from-delhi.html) is built around exactly that shape: palaces on the first afternoon, Amber Fort the next morning, back in Delhi by evening."],
+      ["p", "If you are already in the city, a single well-ordered day covers more than most people expect. The [Jaipur private sightseeing tour](tours/jaipur-private-sightseeing-tour.html) runs about eight hours from your hotel at 9 am with a licensed Jaipur guide, at {inr:6500} per person."],
+      ["p", "Coming from Agra instead? That road is 240 km and four to five hours, with Fatehpur Sikri on the way — which is the usual reason people arrive in Jaipur in the late afternoon rather than at lunchtime."],
+
+      ["h2", "Is Jaipur better at the start or the end of a Golden Triangle trip?"],
+      ["p", "Most routes run Delhi, Agra, Jaipur and back to Delhi, which keeps every drive to around four to five hours. Doing Jaipur last also means you finish on the most relaxed city of the three, with shopping on the final evening and a straightforward run back to the airport."],
+      ["p", "The order reverses when your dates put a Friday in Agra, since the Taj Mahal is closed that day. We check your dates against that before anything is booked — more on the whole question in our [how many days](journal/golden-triangle-how-many-days.html) guide."],
+      ["p", "Send us your dates and we will lay the two Jaipur days out properly around them — [get a free itinerary](contact.html?tour=2-days-jaipur-tour-from-delhi), with no deposit to see one."],
+
+      ["tours", ["2-days-jaipur-tour-from-delhi", "jaipur-private-sightseeing-tour", "3-days-golden-triangle-private-tour"]],
+
+      ["faq", [
+        ["Is 2 days enough for Jaipur?", "Yes, for the main sights and a proper evening in the old city. Two days covers Amber Fort, the City Palace, the Jantar Mantar, Hawa Mahal and the bazaars without rushing any of them."],
+        ["Can you go inside Jal Mahal?", "No. The palace stands in Man Sagar Lake and is not open to visitors, so it is a photo stop rather than a sight you tour."],
+        ["How long does Amber Fort take?", "Allow up to two hours. Going first thing avoids both the crowds and the midday heat, which is why our Jaipur days start there."],
+        ["Do I need a guide in Jaipur?", "At the Jantar Mantar, genuinely yes — the instruments mean very little without one. Elsewhere a guide saves time and queueing more than it adds commentary."],
+        ["How far is Jaipur from Delhi and Agra?", "Jaipur is about 270 km from Delhi, roughly five to six hours by road, and about 240 km from Agra, around four to five hours with a stop at Fatehpur Sikri."],
+        ["Is Jaipur good for shopping?", "It is the best of the three Golden Triangle cities for it — textiles, blue pottery, gemstones and block print. We take no commission from any shop, so where you go is your decision, not your driver's."]
+      ]]
+    ]
+  },
+
+  {
+    slug: "fatehpur-sikri-worth-stopping",
+    title: "Fatehpur Sikri: is it worth stopping between Agra and Jaipur?",
+    date: "2026-12-30", readMins: 7, img: "fatehpurSikri",
+    excerpt: "The abandoned Mughal capital sits on the Agra to Jaipur road and adds about two hours to the drive. Here is who should stop, who should skip it, and how to handle the guides at the gate.",
+    keywords: "fatehpur sikri worth visiting, fatehpur sikri from agra, agra to jaipur stop, fatehpur sikri how long, fatehpur sikri guide",
+    body: [
+      ["p", "Yes, if you have any interest in Mughal architecture, and it costs you roughly two hours on a drive you are making anyway. Fatehpur Sikri sits on the Agra to Jaipur road, about forty kilometres west of Agra, so the detour is small. If your group is travel-weary, has small children, or has already spent a full day on monuments in Agra, skipping it is a defensible choice and we will say so."],
+
+      ["h2", "What is Fatehpur Sikri?"],
+      ["p", "A complete Mughal capital in red sandstone that was built, occupied and left behind within a generation. The courtyards, the audience halls and the palace buildings are still standing, and because almost nobody lived there afterwards, the site reads as a single piece of design rather than as centuries of alterations layered on top of each other."],
+      ["p", "That is the real argument for going. The Taj Mahal shows you what the Mughals built at their most refined. Fatehpur Sikri shows you how they actually lived and governed, which is a different and in some ways more interesting thing. It is also the one worthwhile stop on a road that otherwise has none — our [Agra to Jaipur guide](journal/agra-to-jaipur-by-road.html) covers the rest of that drive."],
+
+      ["h2", "How long does a visit take?"],
+      ["p", "Plan on about two hours door to door, including the short shuttle ride from the car park up to the site. An hour and a half inside is comfortable; an hour is possible if you are moving."],
+      ["table", {
+        caption: "Adding Fatehpur Sikri to the Agra to Jaipur drive",
+        head: ["", "Without the stop", "With the stop"],
+        rows: [
+          ["Driving distance", "about 240 km", "about 240 km"],
+          ["Time on the road", "4 to 5 hours", "4 to 5 hours"],
+          ["Total door to door", "4 to 5 hours", "roughly 6 to 7 hours"],
+          ["Arrival in Jaipur", "Mid-afternoon", "Late afternoon or early evening"]
+        ]
+      }],
+      ["p", "The thing to understand is that the detour barely adds distance. What it adds is the visit itself. If arriving in Jaipur before dark matters to you, start from Agra by nine."],
+
+      ["h2", "Who should skip it?"],
+      ["ul", [
+        "Anyone already at their limit after a full Agra day",
+        "Families with small children, where two more hours of walking is the thing that ends the day badly",
+        "Travellers on a two-day Golden Triangle, where the schedule has no slack at all",
+        "Anyone who would rather have the extra time in Jaipur"
+      ]],
+      ["p", "There is no shame in it. We would rather you saw three places properly than five while exhausted."],
+      ["p", "The group that regrets skipping it most often is the one that had the time and dropped it to save an hour. Two hours on a drive you are already making is a cheap way to add a second Mughal capital to the trip, and there is no second chance on a one-week itinerary."],
+
+      ["h2", "What is the best time of day to go?"],
+      ["p", "Late morning, if you are driving to Jaipur the same day. Leaving Agra around nine puts you at Fatehpur Sikri by ten, which is early enough that the sandstone has not yet turned into a hotplate and late enough that you are not rushing breakfast."],
+      ["p", "In April, May and June, treat that advice as a hard rule rather than a suggestion. There is almost no shade across the courtyards, and the middle of the day there is genuinely punishing. In the cool months the timing matters far less and an afternoon visit is fine."],
+
+      ["h2", "How do you handle the guides and sellers at the gate?"],
+      ["p", "Fatehpur Sikri has a reputation for persistent unofficial guides and sellers at the entrance, and it is deserved. The simple protection is to arrive with a licensed guide already with you, which is how our tours run — your guide walks you in, and the approaches stop almost immediately."],
+      ["p", "If you are there independently, the rules are the same as anywhere in India: a firm no, no eye contact with persistent sellers, and no agreeing to a price after the service has started. Our [avoiding touts guide](journal/taj-mahal-guide-and-avoiding-touts.html) covers the same ground for Agra."],
+      ["tip", "Wear shoes you can slip off. Parts of the site require you to remove them, and the sandstone gets hot in the middle of the day."],
+
+      ["h2", "What is actually worth seeing inside?"],
+      ["p", "The site splits into two parts, and knowing that before you arrive saves confusion. One is the palace complex, with the courtyards, the audience halls and the residential buildings — this is the part most people picture. The other is the religious complex around the great mosque, entered through an enormous gateway, which is still in use and where shoes come off."],
+      ["p", "If time is short, the palace complex is the part that repays an hour. If you only want one image from the day, it is the view back through that gateway."],
+
+      ["h2", "Can you visit on a Friday?"],
+      ["p", "Yes, and this is one of the more useful things to know about it. The Taj Mahal is closed every Friday, which strands a lot of travellers whose dates do not move. Fatehpur Sikri is one of the places we send people on a Friday in Agra, alongside Agra Fort and Mehtab Bagh, so the day is not lost."],
+
+      ["h2", "Is it better from Agra or on the way to Jaipur?"],
+      ["p", "On the way, almost always. Going out from Agra and back again is eighty kilometres of driving for the same two hours inside, where folding it into the Jaipur transfer costs you nothing in distance. Every one of our Golden Triangle itineraries that moves from Agra to Jaipur puts it on that leg, including the [3 day private tour](tours/3-days-golden-triangle-private-tour.html)."],
+      ["p", "The exception is the Friday case above, and travellers staying two nights in Agra who want a half-day out of the city."],
+      ["p", "One practical note for anyone driving themselves: private cars stop at a car park below the site and a shuttle covers the last stretch. It is short, it runs often, and it is included in what you pay at the gate. Allow for it in your timings rather than being surprised by it."],
+      ["p", "If you want the stop built into your own dates, [ask for a free itinerary](contact.html?tour=3-days-golden-triangle-private-tour) and we will show you what it does to the timings."],
+
+      ["tours", ["3-days-golden-triangle-private-tour", "4-days-golden-triangle-classic-tour", "agra-local-sightseeing-tour"]],
+
+      ["faq", [
+        ["How far is Fatehpur Sikri from Agra?", "About 40 km west, on the road towards Jaipur. From Agra it is roughly an hour each way, which is why it works best as a stop on the transfer rather than a separate trip."],
+        ["Is Fatehpur Sikri worth it if I have already seen the Taj Mahal and Agra Fort?", "If you like Mughal architecture, yes — it shows how they lived rather than what they built to be admired. If you are monument-tired, it is the easiest thing on the route to drop."],
+        ["How much time should I allow?", "About two hours door to door, including the shuttle from the car park. Ninety minutes inside is comfortable."],
+        ["Is there a lot of walking?", "A fair amount, on uneven sandstone, with some sections where shoes come off. Flat shoes and water make the difference."],
+        ["Is Fatehpur Sikri open on Fridays?", "Yes. It is one of the places we use on a Friday in Agra, since the Taj Mahal is closed that day."],
+        ["Do I need a guide?", "It helps a great deal, because the site is large and very little of it is explained on the ground. Having one with you also ends the approaches from unofficial guides at the entrance."]
+      ]]
+    ]
+  },
+
+{
+    slug: "how-to-choose-an-agra-tour-company",
+    title: "How to choose a reliable Agra tour company (questions to ask before you pay)",
+    date: "2026-12-30", readMins: 9, img: "office",
+    excerpt: "Eleven questions that separate a real Agra operator from a reseller, what a straight answer to each sounds like, and the two answers that should end the conversation.",
+    keywords: "reliable agra tour company, best taj mahal tour operator, how to choose india tour company, agra tour operator questions, avoid tour scams india",
+    body: [
+      ["p", "Ask eleven questions before you pay anyone for an Agra tour: who drives, who guides, what is in the price, what is not, who answers the phone at 3 am, what happens if you cancel, and how much money leaves your account before you have seen a plan. A real operator answers all of them in writing within a day. A reseller gets vague around the third one."],
+      ["p", "We have run tours out of Agra since 2000 and have hosted over 9,000 travellers, so some of what follows is how we do it. Where that is the case it is marked, because advice from an operator about choosing an operator should be read with that in mind."],
+
+      ["h2", "Who will actually be driving and guiding?"],
+      ["p", "This is the question that sorts the market fastest. Plenty of websites selling Agra tours are not operators at all — they take your booking, pass it to whoever is cheapest that week, and you meet a driver who has never heard of the company you paid."],
+      ["p", "Ask directly: do you own the car, and is the guide employed or licensed by you? Guides at Indian monuments must hold a Ministry-approved licence, and any operator should be able to confirm theirs without hesitating. Ours are Ministry-approved and English-speaking, in each city, on everything from an [eight-hour Agra day](tours/agra-local-sightseeing-tour.html) to a two-week Rajasthan route."],
+
+      ["h2", "What exactly is in the price?"],
+      ["p", "Get the list in writing. A proper inclusions list is dull and specific. Ours reads:"],
+      ["ul", [
+        "Private air-conditioned car, or train tickets where the tour uses one",
+        "Hotel pickup and drop",
+        "Monument tickets, booked ahead",
+        "Ministry-approved local guide",
+        "The guided monument tour itself",
+        "Bottled water"
+      ]],
+      ["p", "What is left out matters as much. Meals beyond hotel breakfast, camera fees at some monuments, tips and personal spending are normally extra, and anyone who implies otherwise is setting up an argument later."],
+      ["tip", "If an operator will not put the inclusions in writing before payment, that is the answer. Stop there."],
+
+      ["h2", "Will you take me to shops?"],
+      ["p", "Commission from marble, carpet and jewellery shops is a real part of how many Indian tours are priced. The shop pays the driver or the company a cut, and that cut is why a tour can be quoted below what the fuel and the guide actually cost. You then pay for it with two hours of your afternoon and some aggressive selling."],
+      ["p", "Ask the question flatly and listen to the shape of the answer. 'We only go if you want to' is fine. 'It is part of the itinerary' means your afternoon is already sold. We take nothing from any shop, which is why our drivers have no reason to stop at one, and if you do want to buy something we will take you somewhere decent."],
+
+      ["h2", "What happens if I cancel?"],
+      ["p", "Terms should be a sentence, not a page of conditions you cannot find. Our tours carry free cancellation up to 24 hours before travel, and the window that applies to your booking is stated in your written quote before you pay. Whatever an operator's policy is, it should be written down before you pay, and it should match what the website says."],
+
+      ["h2", "How much do I pay up front?"],
+      ["p", "Be suspicious of anyone who wants the full amount to send you an itinerary. A plan is sales material; it costs the operator a little time and nothing else. We charge no deposit to produce one, and most of our day tours are settled in full on the day itself."],
+      ["p", "For multi-day tours a deposit at confirmation is normal and reasonable, with the balance at or before the start. What is not reasonable is being unable to find out the split until after you have paid. We put it in writing beforehand."],
+      ["table", {
+        caption: "What a straight answer sounds like",
+        head: ["Question", "Reassuring answer", "Walk away if you hear"],
+        rows: [
+          ["Who guides?", "A named, Ministry-approved licensed guide", "\"A guide will meet you there\""],
+          ["Inclusions?", "A written list, sent before payment", "\"Everything is included\""],
+          ["Shopping stops?", "\"Only if you ask for them\"", "\"It is part of the itinerary\""],
+          ["Cancellation?", "A specific notice period, in writing", "A link to terms nobody can find"],
+          ["Deposit?", "No charge to see a plan", "Full payment before an itinerary"],
+          ["Support?", "One number, answered, named on the itinerary", "A general office line, office hours"]
+        ]
+      }],
+
+      ["h2", "Who answers if something goes wrong at 3 am?"],
+      ["p", "Flights are delayed, children get ill, and cars break down at inconvenient hours. The useful question is not whether a company advertises 24/7 support but whether there is one number, whether it is on your itinerary, and whether a human answers it. Ask them to test it with you before you book, by WhatsApp. It takes a minute and tells you a great deal."],
+
+      ["h2", "How long have they actually been operating?"],
+      ["p", "A website can be three weeks old and look like a decade. Check for things that take time to accumulate: a physical office you could walk into, reviews spread over years rather than clustered in one month, and consistent contact details across the site, the review platforms and the booking confirmation."],
+      ["p", "Our office is in Agra and guests do come in; card payments are taken there. Being able to name a street address is a low bar, but a surprising number of operators cannot clear it."],
+
+      ["h2", "How should I pay?"],
+      ["p", "Pay in ways that leave a record. Bank transfer, card and a documented cash payment against an invoice are all normal in India. Our accepted methods are bank transfer, UPI for guests with an Indian account, cash on arrival, card at the Agra office, and SWIFT for guests paying from abroad."],
+      ["p", "Treat a request to send money to a personal account, or to a name that does not match the company, as a stop sign. That is the single most common thread in the stories we hear from travellers who lost money — there are more of them in our [India tour scams guide](journal/india-tour-scams-to-avoid.html)."],
+
+      ["h2", "The two answers that should end the conversation"],
+      ["ol", [
+        "Full payment before you have seen a written itinerary and inclusions list.",
+        "Payment to a personal account or to a name that does not match the business."
+      ]],
+      ["p", "Neither has an innocent explanation. Everything else on this page is a judgement call; these two are not."],
+      ["p", "If you want to test all of this on us, send your dates and [ask for a free itinerary](contact.html?tour=taj-mahal-day-tour-from-delhi). You will get a written plan with the price and the inclusions on it, and you will not be asked for money to see it."],
+
+      ["tours", ["taj-mahal-day-tour-from-delhi", "3-days-golden-triangle-private-tour", "agra-local-sightseeing-tour"]],
+
+      ["faq", [
+        ["How do I know if an Agra tour company is legitimate?", "A physical address, Ministry-approved guides, a written inclusions list before payment, a clear cancellation policy and payment to a business account. Any company failing two or more of those is worth passing on."],
+        ["Should I book a Taj Mahal tour in advance or on arrival?", "In advance for anything with a guide or a specific date, because licensed guides and the better hotels go first. Our [when to book guide](journal/when-to-book-taj-mahal-tour.html) covers the timing."],
+        ["Is it normal to pay a deposit?", "For a multi-day tour, yes, with the balance at or before the start. For a day tour, many operators including us settle in full on the day. Paying everything before seeing a plan is not normal."],
+        ["Are cheap Taj Mahal tours a scam?", "Not always, but a price well below everyone else usually means the shortfall is made up somewhere — commission shopping stops, an unlicensed guide, or tickets you end up buying yourself at the gate."],
+        ["What does a licensed guide mean in India?", "Guides at the main monuments must hold a Ministry-approved licence. It is a real credential and an operator should be able to confirm it for the guide you will actually meet."],
+        ["Can I pay in US dollars or by card?", "We take bank transfer, UPI, cash in rupees, card at our Agra office, and SWIFT transfers from abroad. Your bank's fee on an international transfer is charged by them, not by us."]
+      ]]
+    ]
+  },
+
+  {
+    slug: "first-trip-to-india-basics",
+    title: "First trip to India: e-Visa, money, SIM, dress code and safety basics",
+    date: "2026-12-30", readMins: 9, img: "indiaGate",
+    excerpt: "The practical things nobody tells first-time visitors to North India — what to sort before you fly, what to do in the first hour at the airport, and what genuinely matters once you are here.",
+    keywords: "first trip to india tips, india e-visa tourist, sim card india tourist, what to wear in india, india travel safety first time",
+    body: [
+      ["p", "Four things to sort before you fly: the e-Visa, a way to pay, a way to get online, and clothes that cover shoulders and knees. Everything else can be handled after you land. India rewards being prepared for those four and is surprisingly forgiving about the rest."],
+      ["p", "This is written for first-time visitors doing Delhi, Agra and Jaipur. Longer trips need more; this covers the ground that trips people up."],
+
+      ["h2", "What do you need to do about the visa?"],
+      ["p", "Most visitors from the US, UK, Europe and Australia apply online through India's official e-Visa portal before travelling. You upload a passport scan and a photograph, pay the fee, and the approval arrives by email — you print it or keep it on your phone and show it at immigration."],
+      ["p", "Two things to get right. Apply through the government portal rather than one of the many lookalike sites that charge a markup for forwarding your form. And leave more time than the stated processing window, because a rejected photograph means starting again."],
+      ["tip", "Your passport needs validity beyond your travel dates and blank pages for stamps. Check both the day you book flights, not the week you leave."],
+
+      ["h2", "How should you handle money?"],
+      ["p", "India runs on rupees and increasingly on phone payments. As a visitor you will mostly use a mix of card and cash."],
+      ["ul", [
+        "Cards work in hotels, restaurants and established shops; smaller places are cash",
+        "ATMs are widespread in Delhi, Agra and Jaipur, and the airport ones work fine",
+        "UPI, the phone payment system everyone here uses, generally needs an Indian bank account",
+        "Carry small notes — a 2,000 note is awkward for a 50 rupee purchase",
+        "Tell your bank you are travelling, or your first ATM withdrawal may be blocked"
+      ]],
+      ["p", "For tours, we take bank transfer, cash in rupees, card at our Agra office, and SWIFT transfers from abroad. Day tours are usually settled on the day."],
+
+      ["h2", "How do you get a phone working?"],
+      ["p", "An Indian SIM needs your passport and a photograph and involves paperwork at the shop, which is why most short-stay visitors now use an eSIM bought before they fly. It works the moment you land, costs little, and skips the queue entirely."],
+      ["p", "If you want a local number, the airport counters in Delhi handle tourist SIMs and know the process. Expect activation to take a little time rather than being instant."],
+      ["p", "Hotel wifi in all three cities is generally fine. Being reachable on WhatsApp matters more than data speed, because that is how almost everything here gets arranged, including your driver telling you where he has parked."],
+
+      ["h2", "What should you wear?"],
+      ["p", "Cover shoulders and knees and you will be appropriately dressed almost everywhere in North India. That is the whole rule for sightseeing. Loose cotton beats tight anything, in every month."],
+      ["p", "At religious sites the bar is higher: heads covered at gurdwaras, shoes off at mosques and temples, and some places ask for legs fully covered. Slip-on shoes save more time than any other packing decision. For the Taj Mahal specifically, our [what to wear guide](journal/what-to-wear-to-the-taj-mahal.html) goes into detail, and our [packing guide](journal/what-to-pack-for-north-india.html) covers the seasons."],
+
+      ["h2", "Is India safe for a first-time visitor?"],
+      ["p", "The Golden Triangle is heavily travelled and the practical risks are ordinary ones: pickpocketing in crowds, overcharging, and persistent selling at monuments. Violent crime against tourists is rare. The thing most likely to upset your trip is an upset stomach, not a threat."],
+      ["ul", [
+        "Bottled or filtered water only, and check the seal",
+        "Hot, freshly cooked food is safer than anything that has been sitting out",
+        "Agree a price before a rickshaw moves, or use an app",
+        "Keep a photo of your passport on your phone and the paper copy elsewhere",
+        "A firm, polite 'no thank you' and continuing to walk ends most approaches"
+      ]],
+      ["p", "We have a fuller piece on this, including advice for women and solo travellers, in [is the Golden Triangle safe](journal/is-the-golden-triangle-safe.html)."],
+
+      ["h2", "How much of the trip should you book before flying?"],
+      ["p", "More than you would in Europe, less than a full package. Flights, the first two nights and your airport transfer are worth having locked down, because arriving in Delhi at two in the morning with nothing arranged is a bad introduction to the country."],
+      ["p", "Beyond that, the decision is whether you want to assemble trains, drivers, guides and monument tickets yourself or have one plan cover them. Doing it yourself is entirely possible and some people enjoy it. It also means standing in ticket queues in forty degrees, which is where a lot of first-timers decide they would rather not."],
+
+      ["h2", "What should you expect in your first hour?"],
+      ["p", "Delhi airport is modern and the immigration queue is the slow part. After that, the first hour is the one where new arrivals most often get caught out, usually by accepting help from someone who is not a driver and then being taken somewhere they did not book."],
+      ["p", "The protection is simple: know who is collecting you and what sign they will be holding. On our tours — including a straightforward [Taj Mahal day tour from Delhi](tours/taj-mahal-day-tour-from-delhi.html) — the driver's name and number reach you before you fly, and he waits in the arrivals hall with a board. If anyone else tells you your hotel is closed, your booking is cancelled, or your driver has not come, it is not true."],
+
+      ["h2", "What do first-time visitors most often regret?"],
+      ["table", {
+        caption: "Common first-trip mistakes",
+        head: ["Mistake", "What it costs you", "What to do instead"],
+        rows: [
+          ["Packing too many days in", "A trip spent in the car", "Three cities, one week, minimum"],
+          ["Arriving on a Friday for the Taj", "The main sight of the trip", "Check the Friday closure against your dates"],
+          ["No small notes", "Awkwardness all day, every day", "Break a large note at the airport"],
+          ["Street ice and tap water", "Two days of your holiday", "Sealed bottles, hot food"],
+          ["Booking on price alone", "An afternoon in a carpet shop", "Ask what is included, in writing"]
+        ]
+      }],
+      ["p", "The Friday one is worth repeating because it is the most common and the least recoverable. The Taj Mahal closes every Friday. We plan around it automatically, and if your dates clash we tell you before you book rather than after."],
+      ["p", "If you are at the stage of fitting these pieces together, send us your dates and we will come back with a plan — [get a free itinerary](contact.html?tour=3-days-golden-triangle-private-tour), no deposit."],
+
+      ["tours", ["3-days-golden-triangle-private-tour", "taj-mahal-day-tour-from-delhi", "4-days-golden-triangle-classic-tour"]],
+
+      ["faq", [
+        ["Do I need a visa to visit India?", "Most visitors apply online for an e-Visa before travelling, through India's official government portal. Apply well ahead of your dates and avoid the third-party sites that add a fee for forwarding the same form."],
+        ["Can I use my credit card in India?", "In hotels, restaurants and established shops, yes. Markets, rickshaws and small cafes are cash. Carry both and keep small notes."],
+        ["Is it easy to get a SIM card as a tourist?", "A local SIM needs your passport, a photograph and some paperwork. Most short-stay visitors find an eSIM bought before flying is quicker and works the moment they land."],
+        ["What should women wear in North India?", "Shoulders and knees covered is the practical standard for sightseeing, with loose cotton in the warm months. Religious sites may ask for more, including a head covering."],
+        ["Is tap water safe to drink?", "No. Use sealed bottled or filtered water, including for brushing teeth if your stomach is sensitive, and skip ice in places you are unsure about."],
+        ["How much should I tip?", "Tipping is customary and not built into tour prices. There is no fixed rate; most guests judge it by how the day went, for both the guide and the driver."]
+      ]]
+    ]
+  },
+
+{
+    slug: "adding-ranthambore-or-varanasi-to-the-golden-triangle",
+    title: "Adding Ranthambore or Varanasi to the Golden Triangle: routes and days needed",
+    date: "2026-12-30", readMins: 9, img: "ranthambore",
+    excerpt: "Tigers or the Ganga — the two most common Golden Triangle extensions, how many days each really needs, what the detour does to your route, and which one suits which traveller.",
+    keywords: "golden triangle with ranthambore, golden triangle with varanasi, extend golden triangle, ranthambore tiger safari add on, varanasi from delhi golden triangle",
+    body: [
+      ["p", "Ranthambore adds two days to a Golden Triangle trip and sits neatly on the road between Agra and Jaipur. Varanasi adds two to three days and does not sit on the route at all — it needs a train east and a flight back. Both work. Which one you choose depends on whether you want tigers or the Ganga, and on how much of your holiday you are willing to spend moving."],
+      ["p", "Here is what each extension does to the shape of the trip."],
+
+      ["h2", "How many extra days does each one need?"],
+      ["table", {
+        caption: "The two extensions compared",
+        head: ["", "Ranthambore", "Varanasi"],
+        rows: [
+          ["Extra days needed", "2", "2 to 3"],
+          ["Fits the route?", "Yes, between Agra and Jaipur", "No, it is a separate leg east"],
+          ["How you travel", "By the same private car", "Vande Bharat train out, flight back"],
+          ["Our package", "[7 days with Ranthambore](tours/7-days-golden-triangle-with-ranthambore.html), {inr:86500}", "[8 days with Varanasi](tours/8-days-golden-triangle-with-varanasi.html), {inr:104000}"],
+          ["Best season", "The cooler months, when sightings improve", "October to March"],
+          ["Suits", "Families, wildlife travellers, repeat visitors", "Anyone drawn to ritual, river life and photography"]
+        ]
+      }],
+      ["p", "The simplest comparison: our [7 day Golden Triangle](tours/7-days-golden-triangle-tour.html) is {inr:74500} and the same seven days with Ranthambore folded in is {inr:86500}. The difference buys two safaris, two nights beside the park and the park fees. If you have not settled on a length yet, start with [how many days the Golden Triangle needs](journal/golden-triangle-how-many-days.html)."],
+
+      ["h2", "What does Ranthambore actually involve?"],
+      ["p", "Ranthambore National Park covers around 1,300 square kilometres of dry forest and lake country in eastern Rajasthan, with a tenth-century fort standing inside it. Safaris run in the morning and the afternoon, in open vehicles, on fixed routes through numbered zones that are allocated rather than chosen."],
+      ["p", "On the [7 day Golden Triangle with Ranthambore](tours/7-days-golden-triangle-with-ranthambore.html) you get two safaris. That is enough to see the park and gives you a fair chance of a tiger. If the tiger is the whole point of the trip, two is thin."],
+
+      ["h2", "How many safaris do you need to see a tiger?"],
+      ["p", "More than one, and nobody can promise you any number. These are wild animals across 1,300 square kilometres, and anyone quoting you a percentage is making it up."],
+      ["p", "What is true is that the odds improve sharply with repetition, because each safari enters a different zone at a different time of day. Our dedicated [3 day Ranthambore tour](tours/3-days-ranthambore-safari-tour.html) runs four safaris across two full days, at {inr:32500} with two nights and all meals included, precisely because four is where the odds start to look reasonable."],
+      ["tip", "If seeing a tiger matters more than seeing Jaipur, book the dedicated Ranthambore trip rather than the two-safari extension. Two safaris inside a seven-day tour is a bonus, not a wildlife holiday."],
+
+      ["h2", "Jeep or canter, and does it matter?"],
+      ["p", "Safaris run in small open Gypsies and in larger canters. The Gypsy is smaller, quieter and better for photography; the canter carries more people and costs less. Our Ranthambore tours use a shared Gypsy by default, and a private one on request, which is worth asking about if you are carrying a long lens."],
+      ["p", "The practical note that catches people out: safari slots and zones are allocated by the park, not by the operator, and they need booking well ahead in the cooler months. Deciding on a tiger safari three days before you want one usually does not work. There is more detail in our [Ranthambore safari guide](journal/ranthambore-safari-guide.html)."],
+
+      ["h2", "What does Varanasi add?"],
+      ["p", "Something the Golden Triangle does not have. Delhi, Agra and Jaipur are a tour of Mughal and Rajput architecture; Varanasi is a living city on the Ganga where the thing you are watching is not a monument but daily ritual that has not stopped for a very long time."],
+      ["p", "Three things fill the stay. The evening aarti at Dashashwamedh Ghat, with fire and bells and a crowd. A boat at sunrise, when the ghats fill with people bathing and washing and praying and the light is extraordinary. And Sarnath, outside the city, where the Buddha gave his first teaching."],
+      ["p", "Our [8 day Golden Triangle with Varanasi](tours/8-days-golden-triangle-with-varanasi.html) runs Delhi, Jaipur and a full day in Agra, then the Vande Bharat east to the river and a flight back to Delhi at the end, at {inr:104000}."],
+
+      ["h2", "Why does Varanasi need a train and a flight?"],
+      ["p", "Because it is a long way east of the Golden Triangle and driving there would eat the days you were trying to buy. The route that works takes the Vande Bharat train out and flies back to Delhi, which keeps the travelling to parts of two days rather than most of four."],
+      ["p", "If you are already going to be in Varanasi, or arriving independently, the [2 day Varanasi spiritual tour](tours/varanasi-2-days-spiritual-tour.html) covers the aarti, the sunrise boat and Sarnath at {inr:16500}."],
+
+      ["h2", "What is the best time of year for each?"],
+      ["p", "Both sit inside the same October to March window that suits the Golden Triangle anyway, but for different reasons. In Ranthambore the cooler months bring better sightings, because animals move more and the light is kinder for photography. In Varanasi the reason is simpler: the ghats in the heat of May are hard work, and the river at dawn in February is not."],
+      ["p", "The one thing worth checking against your dates is safari availability, which tightens in the peak months. Everything else on both extensions is bookable closer in."],
+
+      ["h2", "Which extension should you choose?"],
+      ["ul", [
+        "First trip to India, one week, wants it relaxed: neither — do the Golden Triangle properly",
+        "Travelling with children: Ranthambore, easily. A safari beats a fourth fort",
+        "Photographers: Varanasi at sunrise, with Ranthambore second",
+        "Second visit to India: Varanasi, because it is the most different thing on offer",
+        "Short on days but wants one addition: Ranthambore, since it costs you no backtracking"
+      ]],
+      ["p", "If you are weighing the two, the deciding question is usually how you feel about travel days. Ranthambore is free in route terms. Varanasi is not, and you are paying for it in hours as well as money."],
+
+      ["h2", "Can you do both?"],
+      ["p", "Yes, and it lands at around eleven or twelve days by the time both are comfortable. At that length we usually suggest looking at the longer Rajasthan itineraries as well, because once you have the days, Udaipur and Jodhpur start to compete with Varanasi for them."],
+      ["p", "Tell us your dates and how many days you actually have, and we will lay out the realistic versions side by side — [ask for a free itinerary](contact.html?tour=7-days-golden-triangle-with-ranthambore), with no deposit to see one."],
+
+      ["tours", ["7-days-golden-triangle-with-ranthambore", "8-days-golden-triangle-with-varanasi", "3-days-ranthambore-safari-tour"]],
+
+      ["faq", [
+        ["How many days do I need for the Golden Triangle with Ranthambore?", "Seven is comfortable. Our 7 day tour runs Delhi, Agra, Ranthambore and Jaipur with two safaris, at {inr:86500} per person."],
+        ["Will I definitely see a tiger at Ranthambore?", "No, and nobody can promise it. The park covers around 1,300 square kilometres of wild country. Four safaris, as on our dedicated three-day tour, is where the odds become reasonable."],
+        ["Is Varanasi worth adding to a first trip to India?", "If you have at least ten days and the ritual side of India interests you, yes. On a tight first week it is better to do Delhi, Agra and Jaipur properly."],
+        ["How do you get from the Golden Triangle to Varanasi?", "The Vande Bharat train east, and a flight back to Delhi at the end. Driving would cost you most of two extra days each way."],
+        ["Can I add both Ranthambore and Varanasi?", "Yes, at around eleven to twelve days in total. At that length it is worth comparing against the longer Rajasthan routes before deciding."],
+        ["When should I book safari slots?", "Well ahead in the cooler months. Zones and slots are allocated by the park rather than the operator, and the popular dates go first."]
+      ]]
+    ]
+  },
+
   {
     slug: "taj-mahal-in-winter-fog",
     title: "Taj Mahal in winter: fog, timings and whether sunrise is worth it",
@@ -597,11 +1153,24 @@ const BLOG_POSTS = [
   {
     slug: "taj-mahal-sunrise-vs-sunset",
     title: "Taj Mahal sunrise vs sunset: which is better?",
-    date: "2026-12-03", readMins: 5, img: "tajPool",
-    excerpt: "Sunrise or sunset at the Taj Mahal? Both are beautiful. Here is how they really compare on crowds, light and heat, and which to choose for your trip.",
+    date: "2026-12-30", readMins: 8, img: "tajPool",
+    excerpt: "Sunrise or sunset at the Taj Mahal? Both are beautiful. Here is how they really compare on crowds, light, heat and the shape of your day, and which to choose for your trip.",
     keywords: "taj mahal sunrise vs sunset, best time of day to visit taj mahal, taj mahal sunrise, taj mahal sunset, taj mahal morning or evening",
     body: [
-      ["p", "People often ask whether the Taj Mahal is better at sunrise or sunset. Both are lovely, and both beat the harsh midday light. The right answer depends on crowds, heat and how your day is arranged. Here is the honest comparison, and if you want the sunrise handled for you, see our [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html)."],
+      ["p", "Sunrise, for most people. It has the thinnest crowds, the coolest air and the best light, and the only real cost is the early start. Both beat the harsh midday light, so the honest question is not which is more beautiful but which fits your day — and if you want the sunrise handled for you, see our [Taj Mahal sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html)."],
+      ["table", {
+        caption: "Sunrise and sunset compared",
+        head: ["", "Sunrise", "Sunset"],
+        rows: [
+          ["Crowds", "Thinnest of the day", "Busier — day-trippers still inside"],
+          ["Light", "Pink and gold as the sun comes up", "Warm gold in the last hour"],
+          ["Temperature", "Comfortable, even in summer", "Still hot in the warm months"],
+          ["Time inside", "The full morning if you want it", "Less — the complex closes early"],
+          ["The catch", "An early start; winter fog", "The crowd, and a shorter visit"],
+          ["Best for", "Photographers, families, anyone in summer", "Late risers, overnight stays"]
+        ]
+      }],
+
       ["h2", "Sunrise"],
       ["ul", [
         "Thinnest crowds of the day — the gates are quietest right at opening",
@@ -609,6 +1178,8 @@ const BLOG_POSTS = [
         "The marble often glows pink and gold as the sun comes up",
         "The catch: an early start, and in winter fog can limit the view"
       ]],
+      ["p", "The early start is the part people underestimate and the fog is the part they forget. In December and January, mist on the Yamuna can hold the view back for the first hour, which is beautiful in its own right but not what the photographs promised. February and March give you the cool air without much of the fog."],
+
       ["h2", "Sunset"],
       ["ul", [
         "Easier if you are not a morning person",
@@ -616,14 +1187,47 @@ const BLOG_POSTS = [
         "Busier than sunrise, as day-trippers and groups are still around",
         "The complex closes about 30 minutes before sunset, so you have less time inside"
       ]],
+      ["p", "That last point does more damage than the crowds. Arriving at four for a six o'clock sunset sounds generous until you are moved towards the gate while the light is still turning. If sunset is your plan, be inside early rather than timing your arrival to the sun."],
+
       ["h2", "So which should you pick?"],
       ["p", "For most people, sunrise wins — fewer crowds, cooler air and the best light, as long as you can face the early start. Choose sunset if mornings are impossible, or if you are staying overnight in Agra and want a relaxed evening. Staying over lets you do both: sunset one evening, sunrise the next."],
+      ["p", "If you want the choice made around your own dates and hotel, [ask for a free itinerary](contact.html?tour=taj-mahal-sunrise-tour-from-delhi) — there is no deposit to see one."],
+
+      ["h2", "Which gate, and does it change anything?"],
+      ["p", "It changes the queue more than the view. The East Gate usually has the shortest queues, which matters most at opening when everyone arrives at once. The building itself is approached through the same great gateway whichever entrance you use, so the first sight of it is identical."],
+      ["p", "What does change is how long you stand before you get there. On a sunrise visit that difference is the whole advantage, because arriving twenty minutes before opening and then queueing for forty puts you inside after the light has turned."],
+
+      ["h2", "Can you do sunrise on a day trip from Delhi?"],
+      ["p", "Yes, and it is the reason our [sunrise tour](tours/taj-mahal-sunrise-tour-from-delhi.html) at {inr:9400} leaves Delhi in the dark. Agra is about 230 km away, three to four hours on the Yamuna Expressway, so a sunrise arrival means a start somewhere around two or three in the morning."],
+      ["p", "Many guests find that a fair trade for seeing the Taj Mahal at its quietest and then having the whole day in Agra. Others would rather drive in the morning and see it at four in the afternoon on the {inr:7900} [day tour](tours/taj-mahal-day-tour-from-delhi.html). Neither is wrong; the difference is whether you would rather lose a night's sleep or share the marble."],
+
+      ["h2", "Does the season change which one to pick?"],
+      ["p", "It changes how much the early start costs you. From April to June, sunrise is not a preference but the sensible choice, because by eleven the complex is hot enough to shorten anyone's visit. In the cooler months both ends of the day are comfortable and the decision comes down to crowds and sleep."],
+      ["p", "The monsoon months bring a third consideration: a cloudy sunrise is simply grey, and the sky after a storm in the evening can be better than anything February offers. If you are travelling July to September, keep the plan loose and decide on the day."],
+
+      ["h2", "The one date that overrules both"],
+      ["p", "Friday. The Taj Mahal is closed every Friday, and no gate, guide or ticket changes that. If your week has only one free day and it is a Friday, the question of sunrise or sunset does not arise — see [is the Taj Mahal closed on Friday](journal/is-the-taj-mahal-closed-on-friday.html), and plan around it before you book flights."],
+
+      ["h2", "What about the middle of the day?"],
+      ["p", "Harsher than either, and in the warm months genuinely tiring, because the marble and the sandstone courtyards hold the heat and there is very little shade on the approach. The building is still extraordinary at eleven in the morning; it simply photographs flatter and costs you more effort."],
+      ["p", "That said, if your only option is midday, go. People talk themselves out of the Taj Mahal waiting for perfect light more often than they regret seeing it in imperfect light. Our [month-by-month guide](journal/best-time-to-visit-agra-month-by-month.html) covers which months make the middle of the day bearable."],
+
       ["tip", "Whichever you choose, a licensed guide gets you to the best viewpoints at the right moment and through the queues quickly. All our Taj tours include one."],
+      ["p", "If you are weighing a day trip against staying the night, [is one day enough for Agra](journal/is-one-day-enough-for-agra.html) makes the case both ways."],
+
+      ["h2", "What to bring either way"],
+      ["p", "Less than you would think, because the security check at the gate turns back a surprising amount. Large bags, tripods and food do not get in; a phone, a camera and a bottle of water do. Shoes come off or go into covers at the plinth, so something you can slip out of saves a few minutes at exactly the moment you would rather be looking up."],
+      ["p", "For sunrise, a layer you can take off an hour later, because the air at six in a Delhi winter is colder than the forecast suggests. Our [packing guide](journal/what-to-pack-for-north-india.html) covers the rest of the trip."],
+
       ["tours", ["taj-mahal-sunrise-tour-from-delhi", "2-days-taj-mahal-overnight-tour", "taj-mahal-day-tour-from-delhi"]],
+
       ["faq", [
         ["Is sunrise or sunset better at the Taj Mahal?", "Sunrise for most people — fewer crowds, cooler air and the best light. Choose sunset if you cannot manage an early start."],
         ["Can you see both sunrise and sunset at the Taj Mahal?", "Yes, if you stay overnight in Agra. A same-day trip from Delhi usually fits only one."],
-        ["What time is sunrise at the Taj Mahal?", "The complex opens about 30 minutes before sunrise, which is roughly 6 to 6:45 am depending on the season."]
+        ["What time is sunrise at the Taj Mahal?", "The complex opens about 30 minutes before sunrise, which is roughly 6 to 6:45 am depending on the season."],
+        ["Which gate should I use?", "The East Gate usually has the shortest queues, which matters most right at opening. The approach to the building is the same from any entrance."],
+        ["Is the Taj Mahal foggy at sunrise in winter?", "It can be, in December and January. The mist is atmospheric but it can hold the view back for the first hour. February and March give cool air with less fog."],
+        ["Can I do a sunrise visit as a day trip from Delhi?", "Yes. Agra is about 230 km from Delhi, three to four hours on the expressway, so a sunrise arrival means leaving in the small hours. Our sunrise tour is built around that."]
       ]]
     ]
   },
@@ -660,27 +1264,75 @@ const BLOG_POSTS = [
   {
     slug: "is-one-day-enough-for-agra",
     title: "Is one day enough for Agra? Seeing the Taj Mahal and Agra Fort in a day",
-    date: "2026-11-29", readMins: 5, img: "agraFort",
-    excerpt: "You can see the Taj Mahal and Agra Fort comfortably in a single day. Here is exactly what fits, what to skip, and when it is worth staying a second day.",
-    keywords: "is one day enough for agra, agra in one day, taj mahal and agra fort in a day, one day agra itinerary, how much time in agra",
+    date: "2026-12-30", readMins: 9, img: "agraFort",
+    excerpt: "You can see the Taj Mahal and Agra Fort comfortably in a single day. Here is exactly what fits, what to skip, what it costs, and when it is worth staying a second day.",
+    keywords: "is one day enough for agra, agra in one day, taj mahal and agra fort in a day, one day agra itinerary, agra day trip or overnight",
     body: [
       ["p", "Short answer: yes, one day is enough to see the two great sights of Agra — the Taj Mahal and Agra Fort — without rushing. Whether you need a second day depends on how much else you want to fit in. Here is what realistically fits, with a full plan in our [Taj Mahal itinerary from Delhi](journal/taj-mahal-itinerary-from-delhi.html) guide."],
+
       ["h2", "What fits comfortably in one day"],
       ["ul", [
         "The Taj Mahal — two to three hours, ideally at opening",
         "Agra Fort — an hour and a half of the Mughal palace-fortress",
         "Lunch, and a marble-inlay workshop or the Baby Taj if time allows"
       ]],
+      ["p", "That is a real day, not a compressed one, and it is what our [Taj Mahal day tour from Delhi](tours/taj-mahal-day-tour-from-delhi.html) is built around. The two monuments are about fifteen minutes apart, which is what makes it work — nothing else on this list of Indian cities puts two sights of that calibre so close together."],
+
       ["h2", "What needs a second day"],
       ["p", "If you also want Fatehpur Sikri, Mehtab Bagh for the sunset view across the river, or a slow sunrise and sunset at the Taj, a day is not enough. That is when an overnight makes sense — you see more, and you avoid a long day of driving from Delhi."],
+      ["p", "The quiet monuments are the ones a day trip loses: the Baby Taj, Akbar's tomb at Sikandra, the working inlay workshops. Our guide to [Agra beyond the Taj Mahal](journal/agra-beyond-the-taj-mahal.html) is a list of exactly what you are trading away."],
+
+      ["h2", "Day trip or overnight: the honest comparison"],
+      ["table", {
+        caption: "One day against two",
+        head: ["", "Day trip from Delhi", "Overnight in Agra"],
+        rows: [
+          ["What you see", "Taj Mahal, Agra Fort", "Both, plus the quiet monuments"],
+          ["Taj visits", "One, sunrise or afternoon", "Sunset and sunrise"],
+          ["Hours in the car", "Six to eight, there and back", "Three to four each way, split"],
+          ["Our price, from", "{inr:7900} day tour, {inr:9400} sunrise", "{inr:18500} for two days"],
+          ["Suits", "A fixed week, one spare day", "Anyone with a night to spare"]
+        ]
+      }],
+      ["p", "The decision usually comes down to the car rather than the monuments. A day trip from Delhi is six to eight hours on the road in a single day; the overnight splits that in two and gives you the Taj twice. If you want both versions priced for your dates, [ask for a free itinerary](contact.html?tour=taj-mahal-day-tour-from-delhi)."],
+
+      ["h2", "How to make one day work"],
+      ["p", "Three things decide it. Start at opening rather than mid-morning, because the first hour is the one with light and without queues. Use a licensed guide, who gets you through the entry process and to the viewpoints in the right order instead of wandering. And eat lunch between the two monuments rather than before them, so the Taj gets the cool part of the day."],
+      ["p", "The East Gate usually has the shortest queues, which matters most right at opening when everyone arrives together."],
+
+      ["h2", "Who should not try it in one day"],
+      ["p", "Anyone travelling with small children or someone who tires easily. The day works because it is tight, and a six-to-eight-hour round trip by road with two major monuments in the middle leaves no slack for a nap, a tantrum or a slow lunch. Two days costs one hotel night and removes the whole problem."],
+      ["p", "Photographers are the other group. One visit gives you one set of light, and the hour you most want is the one you are either arriving for or leaving in. If the pictures are the point, stay the night."],
+
       ["tip", "Agra Fort is open every day, including Fridays when the Taj is closed. If your only day in Agra is a Friday, see the Fort and other sights and plan the Taj for another time."],
+
+      ["h2", "Sunrise or afternoon, on a single day?"],
+      ["p", "Sunrise, if you can face leaving Delhi in the small hours. It buys the thinnest crowds and the best light, and it leaves the whole day in Agra afterwards rather than a dash back. The afternoon version is the easier trip and still a good one — the comparison is in [sunrise vs sunset](journal/taj-mahal-sunrise-vs-sunset.html)."],
+      ["p", "In April, May and June, the question largely answers itself. By noon the marble and the sandstone courtyards are hot enough to shorten anyone's visit, so the early start stops being a preference."],
+
+      ["h2", "Getting there, and what it does to the day"],
+      ["p", "Agra is about 230 km from Delhi, three to four hours on the Yamuna Expressway, which is a good road. The alternative is the Gatimaan Express, leaving Hazrat Nizamuddin at 8:10 am and arriving in about a hundred minutes — faster, more comfortable, and with the catch that it does not run on Fridays, when the Taj Mahal is closed anyway."],
+      ["p", "The train does not buy you a longer day in Agra so much as a calmer one, because you arrive rested rather than after four hours of road. Against that, the car waits for you and the train does not, which matters on the return leg if a monument runs long. Our [Delhi to Agra comparison](journal/delhi-to-agra-car-train-or-bus.html) puts both side by side."],
+
+      ["h2", "What a day trip cannot give you"],
+      ["p", "Time to be unhurried. Everything on the one-day plan is achievable, but it is achievable because it is scheduled, and the pleasure of Agra at a second-day pace is that nothing is. Guests who stay over most often mention sitting at Mehtab Bagh at sunset with thirty people instead of three thousand, which is not a thing a day trip can reach."],
+
+      ["h2", "What about Friday?"],
+      ["p", "It changes the day completely, because the Taj Mahal is closed every Friday and nothing gets you in. Agra Fort, Itimad-ud-Daulah, Akbar's tomb at Sikandra, Mehtab Bagh and Fatehpur Sikri are all open, so a Friday in Agra is a perfectly good day of sightseeing — it is just not the day you came for."],
+      ["p", "The fix is to check your dates before booking flights rather than after, and if Friday is your only free day, to move the Taj to another trip or another day of the week. We flag the clash when we quote; more detail is in [is the Taj Mahal closed on Friday](journal/is-the-taj-mahal-closed-on-friday.html)."],
+
       ["h2", "The one-day verdict"],
       ["p", "For most visitors, one well-planned day covers the essentials and leaves a strong impression. Start early, use a guide to move quickly through the queues, and you will not feel rushed. For more time and a calmer pace, stay the night."],
+
       ["tours", ["taj-mahal-day-tour-from-delhi", "agra-local-sightseeing-tour", "2-days-taj-mahal-overnight-tour"]],
+
       ["faq", [
         ["Is one day enough to see Agra?", "Yes. One day covers the Taj Mahal and Agra Fort comfortably. Add a second day for Fatehpur Sikri, the Baby Taj, or both a sunset and a sunrise at the Taj."],
         ["Can you see the Taj Mahal and Agra Fort in one day?", "Yes, easily. The two are about 15 minutes apart, and together they take half a day with lunch in between."],
-        ["Is Agra Fort open on Fridays?", "Yes. Agra Fort is open every day, which makes it a good choice on Fridays when the Taj Mahal is closed."]
+        ["Is Agra Fort open on Fridays?", "Yes. Agra Fort is open every day, which makes it a good choice on Fridays when the Taj Mahal is closed."],
+        ["Is it better to do Agra as a day trip or stay overnight?", "A day trip works if your week is fixed; it means six to eight hours in the car in one day. An overnight splits the driving and lets you see the Taj at both sunset and sunrise."],
+        ["How much does a one-day Agra trip cost?", "Our Taj Mahal day tour from Delhi starts at {inr:7900} per person, the sunrise version at {inr:9400} and the two-day overnight at {inr:18500}."],
+        ["What should I skip if I only have one day?", "Fatehpur Sikri and Mehtab Bagh. Both deserve time, and neither fits around the two main monuments in a single day."]
       ]]
     ]
   },
@@ -1040,11 +1692,12 @@ const BLOG_POSTS = [
   {
     slug: "golden-triangle-6-day-itinerary",
     title: "A 6-day Golden Triangle itinerary: Delhi, Agra and Jaipur day by day",
-    date: "2026-11-25", readMins: 9, img: "amber",
-    excerpt: "The exact six-day Delhi, Agra and Jaipur trip we run most often for first-time visitors, day by day: what you see, where you sleep and how far you drive.",
+    date: "2026-12-30", readMins: 11, img: "amber",
+    excerpt: "The exact six-day Delhi, Agra and Jaipur trip we run most often for first-time visitors, day by day: what you see, where you sleep, how far you drive and what it costs.",
     keywords: "golden triangle itinerary, golden triangle 6 day itinerary, delhi agra jaipur itinerary, golden triangle tour plan, first time india golden triangle",
     body: [
       ["p", "This is the six-day version of the Golden Triangle we run most often, written out exactly as it falls for a first-time visitor to India. Delhi, Agra and Jaipur sit roughly four hours apart by road, and six days is the length where each city gets a full day of its own instead of being swallowed by the drive between them. If your dates are tighter, the same route compresses into five days; if you have longer, the extensions at the end add the best of Rajasthan and the wildlife parks. You can see every option on our [Golden Triangle tour packages](golden-triangle-tour-packages.html) page."],
+
       ["h2", "The route at a glance"],
       ["ul", [
         "Day 1: Arrive in Delhi, settle in",
@@ -1054,38 +1707,73 @@ const BLOG_POSTS = [
         "Day 5: Jaipur, the forts and the old city",
         "Day 6: Jaipur to Delhi, departure"
       ]],
+      ["table", {
+        caption: "Driving, day by day",
+        head: ["Day", "Route", "Distance", "On the road"],
+        rows: [
+          ["1", "Airport to hotel, Delhi", "—", "Under an hour"],
+          ["2", "Delhi sightseeing", "—", "City driving only"],
+          ["3", "Delhi to Agra", "About 230 km", "3 to 4 hours"],
+          ["4", "Agra to Jaipur", "About 240 km", "4 to 5 hours, plus stops"],
+          ["5", "Jaipur sightseeing", "—", "City driving only"],
+          ["6", "Jaipur to Delhi", "About 270 km", "5 to 6 hours"]
+        ]
+      }],
+
       ["h2", "Day 1 — Arrive in Delhi"],
       ["p", "Most international flights land in Delhi late at night or early in the morning. Your chauffeur meets you at the airport and takes you to your hotel, and the first day is deliberately light: sleep, adjust to the time difference, and eat somewhere gentle. There is nothing to prove on day one of an India trip."],
+      ["p", "If this is your first time in the country, our [first trip to India guide](journal/first-trip-to-india-basics.html) covers the e-Visa, money, SIM cards and what to expect in the arrivals hall."],
+
       ["h2", "Day 2 — Old and New Delhi"],
       ["p", "A full day across two cities in one. Old Delhi means Jama Masjid, a cycle-rickshaw ride through the lanes of Chandni Chowk and its spice market, and Raj Ghat. New Delhi is the imperial avenue around India Gate, Humayun's Tomb (the building the Taj Mahal was modelled on) and the Qutub Minar. Our [New Delhi private city tour](tours/new-delhi-private-city-tour.html) covers the same ground if you ever want it on its own."],
+      ["p", "Humayun's Tomb repays the time. Seeing it the day before Agra turns the Taj Mahal from a beautiful object into the last step of an argument that started here seventy years earlier."],
+
       ["h2", "Day 3 — Delhi to Agra"],
       ["p", "A late-morning start and about three hours down the Yamuna Expressway. After lunch and hotel check-in, the afternoon is Agra Fort, the red sandstone palace-fortress where the Mughal emperors actually lived, with its terrace looking across the river to the Taj. Keeping the Taj itself for tomorrow's sunrise is the single best decision on this route."],
+
       ["h2", "Day 4 — Taj Mahal sunrise, then Jaipur"],
       ["p", "Up before dawn for the Taj Mahal as the gates open, when the light is soft and the crowds are thin. Back to the hotel for breakfast, then the long drive to Jaipur, broken by Fatehpur Sikri, the perfectly preserved Mughal city, and often a stop at the Chand Baori stepwell. It is the biggest driving day of the trip, which is exactly why the Taj is seen at its best first. The reasoning is in our piece on [the best time to visit the Taj Mahal](journal/best-time-to-visit-taj-mahal.html)."],
+      ["p", "This is the day that most rewards an early start and most punishes a late one. Leaving Agra after eleven means arriving in Jaipur after dark with Fatehpur Sikri rushed, and Fatehpur Sikri is not a stop worth rushing — our [case for it](journal/fatehpur-sikri-worth-stopping.html) explains why."],
+
       ["h2", "Day 5 — Jaipur"],
       ["p", "The Pink City. Amber Fort in the morning, reached up the ramp or by jeep, then the City Palace, the Jantar Mantar observatory and a photo stop at the Hawa Mahal. The afternoon is for the bazaars: block-printed textiles, gemstones and blue pottery. Jaipur is the city most people wish they had given an extra day."],
+      ["p", "If you suspect that will be you, [Jaipur in 2 days](journal/jaipur-in-2-days.html) sets out what the second day adds — Patrika Gate, Galta Ji, Jal Mahal and the bazaars without a clock running."],
+
       ["h2", "Day 6 — Jaipur to Delhi, departure"],
       ["p", "Jaipur to Delhi is about five to six hours, so the last day is timed around your flight. If you are leaving late there is room for one more stop on the way; if you are leaving early, we start early. Your chauffeur drops you at the airport."],
+
+      ["h2", "What this trip costs"],
+      ["p", "Our private six-day Golden Triangle starts from {inr:64800} per person, based on two people sharing an air-conditioned car. That covers the car and chauffeur throughout, English-speaking licensed guides in each city, hotels with breakfast at the category you choose, monument tickets, and the tolls, parking and taxes. Flights, lunches and dinners, camera fees and tips sit outside it."],
+      ["p", "With three or four travellers the per-person figure comes down, because the car is priced per vehicle rather than per seat. The full breakdown by length is in our [cost guide](journal/golden-triangle-tour-cost.html), and you can [ask for a free itinerary](contact.html?tour=6-days-golden-triangle-heritage-tour) with your own dates on it before paying anything."],
+
+      ["h2", "What to check before you book these dates"],
+      ["p", "One thing, and it decides the whole plan: the Taj Mahal is closed every Friday. On this itinerary the Taj falls on day four, so day four must not be a Friday. Tell us your arrival date and we work backwards from that; if the dates clash we say so before you book rather than after."],
+      ["p", "The other is season. October to March is the window, with December and January bringing morning fog on the Delhi–Agra road and April to June bringing heat that makes the sunrise start compulsory rather than optional."],
+
       ["h2", "Making it five days, or more"],
       ["p", "To do it in five, the arrival day and the Delhi sightseeing merge into one. To make it longer and better, add two or three days at the end: Ranthambore for tigers, Udaipur for its lakes, or Varanasi for the Ganges. We cover the maths in [how many days the Golden Triangle actually needs](journal/golden-triangle-how-many-days.html)."],
+
       ["tours", ["6-days-golden-triangle-heritage-tour", "5-days-golden-triangle-discovery-tour", "7-days-golden-triangle-with-ranthambore"]],
+
       ["faq", [
         ["Is six days enough for the Golden Triangle?", "Yes, and it is the length we recommend most. Six days gives each of Delhi, Agra and Jaipur a full day rather than losing them to the drives in between."],
         ["What is the best order for the Golden Triangle?", "Delhi, then Agra, then Jaipur, returning to Delhi. It keeps every drive to around four to five hours and puts Fatehpur Sikri on the road between Agra and Jaipur."],
         ["Can the itinerary be customised?", "Yes. Dates, the number of days, hotel category and which sights to keep or drop are all adjustable. Every tour we run is private, so the plan is yours."],
         ["When is the best time to do this trip?", "October to March, when the weather is comfortable for sightseeing. April to June is hot, which makes the sunrise start at the Taj essential rather than optional."],
-        ["Is this a private tour or a group tour?", "Private. The car carries your party and nobody else, and the departure times are yours to set."]
+        ["Is this a private tour or a group tour?", "Private. The car carries your party and nobody else, and the departure times are yours to set."],
+        ["How much does the 6-day Golden Triangle cost?", "From {inr:64800} per person based on two sharing, including the car and chauffeur, licensed guides, hotels with breakfast and monument tickets. The price per person falls with three or four travellers."]
       ]]
     ]
   },
   {
     slug: "golden-triangle-tour-cost",
-    title: "How much does a Golden Triangle tour cost? A 2026 price guide",
-    date: "2026-11-24", readMins: 8, img: "privateCar",
-    excerpt: "What a private Delhi, Agra and Jaipur tour actually costs in 2026: budget, mid-range and premium, what is included, and why the price per person falls as the group grows.",
-    keywords: "golden triangle tour cost, golden triangle tour price, golden triangle tour package price, how much does golden triangle tour cost, india golden triangle budget",
+    title: "How much does a Golden Triangle tour cost? A 2027 price guide",
+    date: "2026-12-30", readMins: 10, img: "privateCar",
+    excerpt: "What a private Delhi, Agra and Jaipur tour actually costs in 2027: our prices by length, what sits inside them, what does not, and why the cost per person falls as the group grows.",
+    keywords: "golden triangle tour cost, golden triangle tour price 2027, golden triangle tour package price, how much does golden triangle tour cost, india golden triangle budget",
     body: [
-      ["p", "The honest answer is that a Golden Triangle tour can cost anywhere from a few hundred to several thousand dollars, because the same Delhi, Agra and Jaipur route is sold at every level from a shared coach to a five-star private journey. What follows is what our own private tours cost, what sits inside the price, and the handful of things that move it up or down."],
+      ["p", "A private Golden Triangle tour with us starts at {inr:32500} per person for three days and {inr:64800} for six, based on two people sharing a car. Across the market the same Delhi, Agra and Jaipur route sells at every level from a shared coach seat to a five-star private journey, which is why quotes vary so widely. What follows is what our own private tours cost, what sits inside the price, and the handful of things that move it up or down."],
+
       ["h2", "What drives the price"],
       ["ul", [
         "Length: three days is the cheapest version; five to seven days costs more but is the trip most people actually want",
@@ -1094,16 +1782,24 @@ const BLOG_POSTS = [
         "Season: October to March is peak; the summer and monsoon months are quieter and cheaper",
         "Private or shared: a private car with your own guide costs more than a seat on a group coach, and is a different experience"
       ]],
+
       ["h2", "Our private tour prices"],
       ["p", "These are starting prices per person, for a private air-conditioned car, chauffeur, licensed guides and monument tickets:"],
-      ["ul", [
-        "3-day Golden Triangle: from ₹32,500 per person",
-        "4-day Golden Triangle: from ₹41,900 per person",
-        "5-day Golden Triangle: from ₹52,400 per person",
-        "6-day Golden Triangle: from ₹64,800 per person",
-        "7-day Golden Triangle with Ranthambore: from ₹86,500 per person"
-      ]],
-      ["p", "As a rough guide for visitors thinking in other currencies, that is about US$390 to US$1,050 depending on length, though the rupee rate moves and we quote a fixed figure before you book. The per-person prices above assume two travellers sharing a car; with three or four, they come down."],
+      ["table", {
+        caption: "Private Golden Triangle tours, from, per person",
+        head: ["Tour", "Cities", "From"],
+        rows: [
+          ["[3 days](tours/3-days-golden-triangle-private-tour.html)", "Delhi, Agra, Jaipur", "{inr:32500}"],
+          ["[4 days](tours/4-days-golden-triangle-classic-tour.html)", "Delhi, Agra, Jaipur", "{inr:41900}"],
+          ["[5 days](tours/5-days-golden-triangle-discovery-tour.html)", "Delhi, Agra, Jaipur", "{inr:52400}"],
+          ["[6 days](tours/6-days-golden-triangle-heritage-tour.html)", "Delhi, Agra, Jaipur", "{inr:64800}"],
+          ["[7 days](tours/7-days-golden-triangle-tour.html)", "Delhi, Agra, Jaipur", "{inr:74500}"],
+          ["[7 days + Ranthambore](tours/7-days-golden-triangle-with-ranthambore.html)", "and Ranthambore", "{inr:86500}"],
+          ["[8 days + Varanasi](tours/8-days-golden-triangle-with-varanasi.html)", "and Varanasi", "{inr:104000}"]
+        ]
+      }],
+      ["p", "Prices on this page follow the currency switcher in the header, so if you have set yours they are already showing in it. Treat those as approximations: the rupee rate moves and we quote a fixed figure before you book. The per-person prices above assume two travellers sharing a car; with three or four, they come down."],
+
       ["h2", "What is included"],
       ["ul", [
         "Private AC car and chauffeur for the whole trip",
@@ -1112,6 +1808,7 @@ const BLOG_POSTS = [
         "Monument entry tickets",
         "Tolls, parking, driver allowance and taxes"
       ]],
+
       ["h2", "What is usually extra"],
       ["ul", [
         "International and domestic flights",
@@ -1119,44 +1816,115 @@ const BLOG_POSTS = [
         "Camera fees, tips and personal spending",
         "Optional extras such as a sunrise Taj visit or a tiger safari"
       ]],
+      ["p", "Every one of these appears in your quote before you book, so there is nothing to discover later. If you want to see the figures for your own dates and party size, [ask for a free itinerary](contact.html?tour=5-days-golden-triangle-discovery-tour) — there is no deposit to get one."],
+
       ["tip", "We never ask for the full cost of a long tour up front. Multi-day tours take a deposit at confirmation and the balance at or before the start, and the split is put in writing before you pay anything."],
+
       ["h2", "Is it cheaper to travel in a group?"],
       ["p", "Per person, yes. Because the car is the main cost and it is priced per vehicle rather than per seat, a family or group of four pays noticeably less each than a couple. A solo traveller pays the most per head, since the whole car is theirs. This is the opposite of how a coach tour prices, and it is why private touring suits families and small groups so well."],
+      ["p", "The vehicle itself is the other half of that sum. Our day rates run from {inr:3200} for an Etios or Dzire to {inr:4800} for an Innova Crysta, {inr:7500} for a twelve-seat Tempo Traveller and {inr:18000} for a Mercedes or BMW, so a larger party is also choosing a larger car. Our [private car and driver guide](journal/private-car-and-driver-in-india.html) sets out the whole fleet."],
+
+      ["h2", "What if you only want Agra?"],
+      ["p", "Then the numbers are much smaller, and a Golden Triangle package is the wrong product. A [Taj Mahal day tour from Delhi](tours/taj-mahal-day-tour-from-delhi.html) is {inr:7900} the sunrise version {inr:9400} the same trip by Gatimaan Express {inr:11500} and the luxury-car version {inr:16500}. An overnight so you can see the Taj twice is {inr:18500} and a day of Agra sightseeing on its own is {inr:3500}."],
+      ["p", "People often arrive at the Golden Triangle price, find it high, and discover they only ever wanted the Taj Mahal. If that is you, [is one day enough for Agra](journal/is-one-day-enough-for-agra.html) is the more useful page."],
+
+      ["h2", "Does a shared coach tour cost less?"],
+      ["p", "Yes, often by a lot, and it buys a different holiday. A coach runs to the group's timetable, waits for the slowest person at every monument, and usually has shopping stops built into the schedule because that is part of how the seat price works. The saving is real and so is the trade."],
+      ["p", "Our prices are for a private car with a chauffeur who waits for you, and a licensed guide in each city. Whether that is worth the difference depends on how you like to travel, not on which is better value on paper."],
+
+      ["h2", "Where you can genuinely save"],
+      ["p", "Four levers actually move the number, and they are not all equal."],
+      ["ul", [
+        "Hotel category — the biggest single saving, and the one guests notice least on a sightseeing-heavy trip",
+        "Season — the summer and monsoon months are cheaper, at the cost of heat or rain",
+        "Length — three days instead of five, if your dates are genuinely fixed",
+        "Party size — bringing a fourth person lowers everyone's share"
+      ]],
+      ["p", "Cutting the guide is a false economy, and cutting the car for trains only works on some legs. Tell us a budget and we will build to it rather than quietly trimming things you would have wanted; if you are still deciding on length, start with [how many days the route needs](journal/golden-triangle-how-many-days.html)."],
+
+      ["h2", "Why some quotes come in far below ours"],
+      ["p", "Usually because the shortfall is made up elsewhere: commission from marble and carpet shops built into the day, an unlicensed guide, monument tickets you end up buying at the gate, or a hotel two categories below what the photographs suggested. None of that is illegal and all of it is common. The way to tell is to compare written inclusions rather than headline numbers, and our [guide to choosing an operator](journal/how-to-choose-an-agra-tour-company.html) lists the questions that surface it."],
+
+      ["h2", "When to book"],
+      ["p", "For October to March, the earlier the better, because licensed guides and the better hotels go first and the price of what is left rises. Outside those months there is far more slack. Prices on this page are our 2027 starting figures and are reviewed each season; the figure in your written quote is the one that holds."],
+
       ["tours", ["3-days-golden-triangle-private-tour", "5-days-golden-triangle-discovery-tour", "6-days-golden-triangle-heritage-tour"]],
+
       ["faq", [
-        ["How much does a 6-day Golden Triangle tour cost?", "Our private 6-day Golden Triangle starts from ₹64,800 per person, including the car, chauffeur, licensed guides, hotels with breakfast and monument tickets."],
+        ["How much does a 6-day Golden Triangle tour cost?", "Our private 6-day Golden Triangle starts from {inr:64800} per person, including the car, chauffeur, licensed guides, hotels with breakfast and monument tickets."],
         ["Is the price per person or per group?", "Per person, based on two people sharing a private car. With three or four travellers the price per person falls, because the car is charged per vehicle."],
         ["What is not included in the tour price?", "Flights, lunches and dinners, camera fees, tips and personal spending. Anything extra is listed in your quote before you book."],
         ["Can I get a cheaper Golden Triangle tour?", "Yes, by choosing a shorter route or a lower hotel category, or by travelling in the quieter summer months. We will build the trip to a budget if you tell us one."],
-        ["Do you take payment in foreign currency?", "We quote in rupees and can give the equivalent in your currency. International guests can pay by SWIFT transfer or card; the exact figure is fixed before you pay."]
+        ["Do you take payment in foreign currency?", "We quote in rupees and can give the equivalent in your currency. International guests can pay by SWIFT transfer or card; the exact figure is fixed before you pay."],
+        ["How much deposit do you take?", "A deposit at confirmation on multi-day tours, with the balance at or before the start, and the split written down before you pay. There is no charge at all to receive an itinerary and a price."]
       ]]
     ]
   },
   {
     slug: "is-the-golden-triangle-safe",
-    title: "Is the Golden Triangle safe? Honest advice for first-time and solo travellers",
-    date: "2026-11-23", readMins: 7, img: "indiaGate",
+    title: "Is the Golden Triangle safe? Honest advice for first-time, solo and women travellers",
+    date: "2026-12-30", readMins: 10, img: "indiaGate",
     excerpt: "A straight answer on safety in Delhi, Agra and Jaipur: traffic, touts, food and water, and specific advice for women and solo travellers.",
-    keywords: "is golden triangle safe, is india safe for tourists, solo female travel india, is agra safe, delhi safety for tourists",
+    keywords: "is golden triangle safe, is india safe for tourists, is india safe for women travellers, solo female travel india, delhi agra jaipur safety",
     body: [
       ["p", "Yes, the Golden Triangle is safe for tourists, including first-timers and solo travellers, with the ordinary big-city caution you would use anywhere. Millions of visitors do the Delhi, Agra and Jaipur route every year without trouble. The risks that are real here are rarely about serious crime; they are about traffic, touts and the occasional upset stomach. Here is the honest version."],
+      ["table", {
+        caption: "What actually goes wrong, and how much it matters",
+        head: ["Risk", "How common", "What reduces it"],
+        rows: [
+          ["Stomach upset", "The most common of all", "Sealed water, hot fresh food"],
+          ["Traffic", "The genuine hazard", "A chauffeur rather than self-driving"],
+          ["Touts and fake tickets", "Routine at monuments", "A licensed guide with you"],
+          ["Commission shopping", "Built into many cheap tours", "An operator that takes no cut"],
+          ["Pickpocketing", "Occasional, in crowds", "Valuables close in busy markets"],
+          ["Violent crime", "Uncommon against tourists", "Normal big-city caution"]
+        ]
+      }],
+
       ["h2", "General safety"],
-      ["p", "Violent crime against tourists is uncommon on this route. The everyday care you would take in any large city covers most of it: keep valuables close in crowded markets like Chandni Chowk, use a hotel safe for your passport, and do not flash cash. Travelling with a private driver and a guide removes most of the friction, because you are not working out transport or directions in an unfamiliar place."],
+      ["p", "Violent crime against tourists is uncommon on this route. The everyday care you would take in any large city covers most of it: keep valuables close in crowded markets like Chandni Chowk, use a hotel safe for your passport, and do not flash cash. Travelling with a private driver and a guide removes most of the friction, because you are not working out transport or directions in an unfamiliar place — that is the whole shape of a tour like our [3 day Golden Triangle](tours/3-days-golden-triangle-private-tour.html)."],
+
       ["h2", "Advice for women and solo travellers"],
       ["p", "Women do travel the Golden Triangle solo, and most report it going well, but a few habits help. Dress modestly, covering shoulders and knees, especially at religious sites. Avoid walking alone late at night, and prefer a pre-arranged car over hailing one in the street. A private tour is popular with solo female travellers for exactly this reason: the same vetted driver and guide stay with you throughout, rather than a different stranger each day."],
+      ["p", "Two more things worth knowing. Staring is common and is usually curiosity rather than threat, which does not make it comfortable but does change how to read it; a firm, polite refusal and continuing to walk ends almost every unwanted approach. And ask for the driver's name and number before you fly, so the person meeting you at the airport is someone you were expecting rather than someone who stepped forward."],
+      ["p", "If you want the trip built so that you are never arranging transport on the street, [ask for a free itinerary](contact.html?tour=3-days-golden-triangle-private-tour) and say so — we will plan the days around it."],
+
       ["h2", "Food and water"],
       ["p", "The most likely thing to disrupt a trip is not crime but a stomach upset. Drink only bottled or filtered water, including for brushing teeth, and be a little careful with ice, raw salads and food that has been sitting out. Street food is one of the joys of India; eat it where it is busy and freshly cooked, and your guide will point you to places that are clean as well as good."],
+      ["p", "Bottled water is included on our tours, which removes the most common failure point: running out on a hot afternoon and buying whatever is to hand."],
+
       ["h2", "Traffic"],
       ["p", "Indian roads are the genuine hazard, far more than crime. Crossing a busy street takes nerve, and the driving looks chaotic to new arrivals. This is another quiet argument for a private car with an experienced chauffeur rather than self-driving or unbooked taxis."],
+      ["p", "It is also why we do not recommend self-drive hire for a first visit, however confident a driver you are at home. The rules that matter here are unwritten ones, and a chauffeur who drives the Delhi–Agra road weekly knows them. Our [private car and driver guide](journal/private-car-and-driver-in-india.html) covers how that side works."],
+
       ["h2", "Touts and scams"],
       ["p", "The commonest problem in Agra and Jaipur is not danger but hassle: people outside monuments selling fake tickets, drivers pushing commission shops, guides who are not licensed. We wrote two detailed pieces on this, [the things that go wrong on India tours](journal/india-tour-scams-to-avoid.html) and [a Taj Mahal guide to avoiding touts](journal/taj-mahal-guide-and-avoiding-touts.html). Booking a reputable private operator removes almost all of it, because the driver and guide are ours and take no cut from any shop."],
+
+      ["h2", "Health, and what to carry"],
+      ["p", "Nothing exotic. A basic kit for an upset stomach, rehydration sachets, sunscreen and any prescription medicine in its original packaging with a copy of the prescription. Pharmacies in all three cities are good and widespread, so the point of carrying things is convenience on the road rather than scarcity."],
+      ["p", "Travel insurance is the sensible backstop, as on any international trip. Check that it covers medical treatment and cancellation, and keep the policy number somewhere other than the phone it is saved on."],
+
+      ["h2", "Is any one of the three cities less safe than the others?"],
+      ["p", "Not in a way that should change your plans. Delhi is the largest and busiest and so has the most of everything, crowds and opportunists included; Agra has the most concentrated tout activity because it has the single most visited monument in the country; Jaipur sits somewhere between and feels the easiest to walk in. All three are heavily travelled by visitors every day of the year."],
+      ["p", "The place-by-place worry that people arrive with is usually misplaced. What makes a day go wrong is almost never which city you are in — it is an unplanned arrival, an unlicensed guide, or a stomach upset on a driving day."],
+
+      ["h2", "What a private tour does and does not fix"],
+      ["p", "It fixes the operational risks: transport, directions, fake tickets, unlicensed guides, commission stops, and arriving at an airport at two in the morning with nobody expecting you. It does not fix traffic you are walking through, food you choose on your own time, or crowds in a market. Those stay yours to manage, and the ordinary precautions above are enough for them."],
+      ["p", "If you are assembling your own trip, our [guide to choosing an operator](journal/how-to-choose-an-agra-tour-company.html) covers the questions that separate a real company from a reseller — which is itself a safety question, not just a quality one."],
+
+      ["h2", "Money and payment safety"],
+      ["p", "Pay in ways that leave a record. Bank transfer, card and a documented cash payment against an invoice are all normal here, and our own accepted methods are bank transfer, UPI for guests with an Indian account, cash on arrival, card at our Agra office and SWIFT from abroad."],
+      ["p", "The single clearest warning sign in this industry is a request to send money to a personal account, or to a name that does not match the company. It has no innocent explanation, and it is the common thread in most of the stories we hear from travellers who lost money before they ever arrived."],
+
       ["tours", ["3-days-golden-triangle-private-tour", "taj-mahal-day-tour-from-delhi", "6-days-golden-triangle-heritage-tour"]],
+
       ["faq", [
         ["Is India safe for tourists?", "Yes, with ordinary big-city caution. Serious crime against tourists is uncommon on the Golden Triangle; the real risks are traffic, touts and an upset stomach."],
         ["Is the Golden Triangle safe for solo female travellers?", "Yes, and many do it. Dressing modestly, avoiding walking alone late at night and using a pre-arranged private car rather than street taxis all help."],
         ["Is it safe to eat street food in India?", "It can be, if you choose stalls that are busy and cooking fresh. Drink only bottled or filtered water, and be careful with ice and raw salads."],
         ["Is Agra safe to visit?", "Yes. The main nuisance in Agra is touts around the Taj Mahal selling fake tickets or pushing shops, not danger. A licensed guide removes it."],
-        ["Do I need travel insurance for the Golden Triangle?", "It is strongly recommended, as for any international trip, to cover medical costs and cancellations. It is sensible planning rather than a safety issue."]
+        ["Do I need travel insurance for the Golden Triangle?", "It is strongly recommended, as for any international trip, to cover medical costs and cancellations. It is sensible planning rather than a safety issue."],
+        ["What should women wear in Delhi, Agra and Jaipur?", "Shoulders and knees covered is the practical standard, with loose cotton in the warm months. Religious sites may ask for more, including a head covering at gurdwaras."]
       ]]
     ]
   },
@@ -1395,21 +2163,71 @@ const BLOG_POSTS = [
   {
     slug: "golden-triangle-how-many-days",
     title: "How many days does the Golden Triangle actually need?",
-    date: "2026-09-04", readMins: 7, img: "amber",
-    excerpt: "Three days is sold hardest. Five is where the trip stops feeling like a transfer schedule with monuments attached.",
+    date: "2026-12-30", readMins: 9, img: "amber",
+    excerpt: "Three days is sold hardest. Five is where the trip stops feeling like a transfer schedule with monuments attached. What each length actually buys you, day by day.",
+    keywords: "golden triangle how many days, golden triangle 3 days or 5 days, how long golden triangle tour, delhi agra jaipur how many days, golden triangle itinerary length",
     body: [
-      ["p", "Delhi, Agra and Jaipur sit roughly four hours apart by road. That geometry decides everything about how long the route needs."],
+      ["p", "Five days is the length most people should book. Three works and is genuinely popular, but it buys the monuments and almost nothing else. Delhi, Agra and Jaipur sit roughly four hours apart by road, and that geometry decides everything about how long the route needs."],
+      ["table", {
+        caption: "What each length buys",
+        head: ["Length", "Nights per city", "Hours in the car", "Suits"],
+        rows: [
+          ["[3 days](tours/3-days-golden-triangle-private-tour.html)", "One each, roughly", "About twelve", "Fixed dates, early risers"],
+          ["[4 days](tours/4-days-golden-triangle-classic-tour.html)", "One, with a fuller Agra", "About twelve", "A little breathing room"],
+          ["[5 days](tours/5-days-golden-triangle-discovery-tour.html)", "Close to two in each", "About twelve, spread out", "Most first-time visitors"],
+          ["[7 days](tours/7-days-golden-triangle-tour.html)", "Two in every city", "The same, well spread", "Slower travel, families"]
+        ]
+      }],
+
       ["h2", "Three days"],
       ["p", "Workable, and genuinely popular. Day one is Delhi and the drive to Agra. Day two is the Taj Mahal, Agra Fort and the drive to Jaipur. Day three is Jaipur and the drive back. You see all the headline sights and you spend about twelve hours in the car."],
       ["p", "Choose it if your time is fixed. Do not choose it if you dislike early mornings, because it only works with them."],
+
+      ["h2", "Four days"],
+      ["p", "The cheapest useful upgrade. The extra day almost always goes to Agra, which turns the Taj Mahal from a morning into a day and makes room for Agra Fort without hurrying, or for Fatehpur Sikri on the way to Jaipur. Our [Fatehpur Sikri guide](journal/fatehpur-sikri-worth-stopping.html) explains why that stop is the one worth the time."],
+
       ["h2", "Five days"],
       ["p", "This is the version we recommend most. Each city gets a full day rather than the gaps between drives. You can see the Taj at both sunrise and sunset, walk through Old Delhi properly, and have an afternoon in Jaipur with nothing booked."],
+      ["p", "It is also the shortest length at which a delay stops ruining the trip. A puncture, a protest, a late flight: on three days that costs you a monument, on five it costs you an afternoon. If you are weighing lengths and want them priced side by side, [ask for a free itinerary](contact.html?tour=5-days-golden-triangle-discovery-tour)."],
+
       ["h2", "Seven days"],
       ["p", "Two nights in every city. The extra time becomes free time rather than more monuments, which is exactly what most people want by day five of an India trip."],
+      ["p", "This is the length families ask for most, and the one where Jaipur finally gets the two days it deserves rather than a morning at Amber Fort and a dash to the airport — see [Jaipur in 2 days](journal/jaipur-in-2-days.html)."],
+
       ["h2", "Longer"],
       ["p", "Beyond a week you are no longer doing the Golden Triangle; you are doing the Golden Triangle plus something. Ranthambore for tigers, Udaipur for lakes, Varanasi for the river, Amritsar for the Golden Temple. Each adds two to three days."],
+      ["p", "Ranthambore is the cheapest addition in route terms, because it sits on the road between Agra and Jaipur rather than off it. Varanasi needs a train east and a flight back. We set both out in [adding Ranthambore or Varanasi](journal/adding-ranthambore-or-varanasi-to-the-golden-triangle.html)."],
+
+      ["h2", "What a day on the road actually looks like"],
+      ["p", "This is the part that decides whether three days feels brisk or brutal. A transfer day starts with hotel checkout and breakfast, puts you in the car by eight or nine, and covers 230 to 270 kilometres in four to six hours with a stop for tea and whatever sits on that stretch. You arrive in the afternoon, which is enough for one monument or a market, not both."],
+      ["p", "A sightseeing day is the opposite shape: an early start to beat the heat and the crowds, two or three sites with a guide, a long lunch in the middle, and the late afternoon free. The reason five days reads so differently from three is simply that it has more of the second kind of day and the same number of the first."],
+      ["p", "Distances for the record: Delhi to Agra is about 230 km and three to four hours on the Yamuna Expressway, Agra to Jaipur about 240 km and four to five hours, Jaipur back to Delhi about 270 km and five to six."],
+
+      ["h2", "Does the direction matter?"],
+      ["p", "A little. Delhi to Agra to Jaipur to Delhi is the common order and keeps the Taj Mahal early, which matters if fog or a closure forces a second attempt. Running it the other way is equally valid and sometimes cheaper on flights. The one fixed point is the Friday closure at the Taj Mahal, which the plan has to dodge whichever direction you travel."],
+
+      ["h2", "Could you use the train instead?"],
+      ["p", "On one leg, usefully. The Gatimaan Express leaves Hazrat Nizamuddin at 8:10 am and reaches Agra in about a hundred minutes, which beats the car on time and comfort — though it does not run on Fridays, when the Taj Mahal is closed anyway. Agra to Jaipur and Jaipur to Delhi are better by road, partly because Fatehpur Sikri and Chand Baori sit on the way."],
+      ["p", "Taking the train for Delhi to Agra does not shorten the trip, because the time saved goes into the monuments rather than back into your week. Our [Delhi to Agra comparison](journal/delhi-to-agra-car-train-or-bus.html) puts the options side by side."],
+
       ["h2", "The mistake worth avoiding"],
-      ["p", "Trying to fit the three cities into two days. It can be done and we will quote for it, but the day starts at 6 am, ends at 10 pm, and the thing people remember afterwards is the car."]
+      ["p", "Trying to fit the three cities into two days. It can be done and we will quote for it, but the day starts at 6 am, ends at 10 pm, and the thing people remember afterwards is the car."],
+      ["p", "The second mistake is quieter: booking five days and then filling the spare time with extra monuments until it reads like three days again. The point of the fifth day is that nothing is on it."],
+
+      ["h2", "How the season changes the answer"],
+      ["p", "Only at the margins, but they matter. From December to January, fog on the Delhi–Agra road can push a morning departure back an hour or two, and a three-day plan has nowhere to absorb that. April to June, the heat shortens what anyone wants to do between noon and four, so a day with three monuments on it quietly becomes a day with two."],
+      ["p", "October to March is the season for the route, and within it February and March ask least of your schedule. Outside it, give yourself the extra day."],
+
+      ["tours", ["3-days-golden-triangle-private-tour", "5-days-golden-triangle-discovery-tour", "7-days-golden-triangle-tour"]],
+
+      ["faq", [
+        ["Is 3 days enough for the Golden Triangle?", "Enough for the headline monuments, yes. You will spend about twelve hours in the car and the days start early. Five days is the version most first-time visitors prefer."],
+        ["How many days do you recommend for Delhi, Agra and Jaipur?", "Five. Each city gets a full day instead of the gap between drives, and a delay costs you an afternoon rather than a monument."],
+        ["Can you do the Golden Triangle in 2 days?", "It is possible and we will quote for it, but the day runs from about 6 am to 10 pm and most of the memory is of the road."],
+        ["Is 7 days too long for the Golden Triangle?", "No. The seventh day becomes free time rather than another fort, which is what most people want by the end of a week in India."],
+        ["What can I add if I have more than a week?", "Ranthambore for tigers, Varanasi for the Ganga, Udaipur for the lakes or Amritsar for the Golden Temple. Each adds two to three days."],
+        ["Which city needs the most time?", "Agra surprises people — a second day there costs one hotel night and turns a monument visit into a city. Jaipur needs two days if you want more than Amber Fort."]
+      ]]
     ]
   },
   {
@@ -1463,22 +2281,72 @@ const BLOG_POSTS = [
   {
     slug: "agra-beyond-the-taj-mahal",
     title: "Agra beyond the Taj Mahal: five places most visitors skip",
-    date: "2026-07-24", readMins: 6, img: "babyTaj",
-    excerpt: "Most people give Agra four hours. The city rewards two days, and the quietest monuments are the best ones.",
+    date: "2026-12-30", readMins: 9, img: "babyTaj",
+    excerpt: "Most people give Agra four hours. The city rewards two days, and the quietest monuments are the best ones — the Baby Taj, Mehtab Bagh, Akbar's tomb, the inlay workshops and Fatehpur Sikri.",
+    keywords: "things to do in agra besides taj mahal, agra beyond the taj mahal, baby taj agra, mehtab bagh sunset, akbar tomb sikandra, agra two day itinerary",
     body: [
-      ["p", "Agra is treated as a stop rather than a destination: in at nine, Taj Mahal, Agra Fort, out by three. The city holds a good deal more, and because almost nobody stays, the rest of it is empty."],
+      ["p", "Five places in and around Agra are worth your time after the Taj Mahal: Itimad-ud-Daulah, Mehtab Bagh, Akbar's tomb at Sikandra, the marble inlay workshops and Fatehpur Sikri. All five are quiet, because almost nobody stays the night. Agra is treated as a stop rather than a destination: in at nine, Taj Mahal, Agra Fort, out by three. The city holds a good deal more."],
+      ["table", {
+        caption: "The five, at a glance",
+        head: ["Place", "How far from the Taj", "Time needed", "Best for"],
+        rows: [
+          ["Itimad-ud-Daulah (Baby Taj)", "Across the river, a short drive", "An hour", "Inlay work, morning quiet"],
+          ["Mehtab Bagh", "Across the river, opposite the Taj", "An hour", "Sunset, photography"],
+          ["Akbar's tomb, Sikandra", "Ten minutes out of town", "An hour", "Stonework, deer park, emptiness"],
+          ["Marble inlay workshops", "In the city", "An hour", "Understanding how the Taj was made"],
+          ["Fatehpur Sikri", "About 40 km, on the Jaipur road", "Two to three hours", "A whole abandoned Mughal capital"]
+        ]
+      }],
+
       ["h2", "Itimad-ud-Daulah, the Baby Taj"],
       ["p", "Built twenty years before the Taj Mahal and the first Mughal structure faced entirely in white marble. The inlay work is finer than anything on the Taj itself, and on most mornings there are perhaps a dozen people inside."],
+      ["p", "It is the single best argument for staying over, because it shows you where the Taj Mahal came from. Go early, before the day-trip traffic crosses the river."],
+
       ["h2", "Mehtab Bagh"],
       ["p", "The garden directly across the river from the Taj Mahal, aligned exactly with it. Sunset here gives you the view in the warm light with the river in front of it, and no crowd."],
+      ["p", "This is also the answer for anyone who has already seen the Taj at sunrise and wonders what to do with the evening — the same building, the same light, from the other bank, with perhaps thirty people instead of thousands."],
+
       ["h2", "Akbar's tomb at Sikandra"],
       ["p", "Ten minutes out of town, set in a deer park, and almost always quiet. The gateway is some of the best inlay stonework in North India."],
+      ["p", "It is on the road in from Delhi, which makes it the natural first stop of a two-day Agra plan rather than something squeezed in later."],
+
       ["h2", "The marble inlay workshops"],
       ["p", "Pietra dura is still practised in Agra by families descended from the craftsmen who worked on the Taj Mahal. Watching a flower take shape from cut semi-precious stone explains the monument better than any guidebook. Visit a workshop, not an emporium."],
+      ["p", "That distinction is the whole point. A workshop is where the cutting happens and nobody is on commission to sell you a tabletop; an emporium is a showroom a driver is paid to deliver you to. We take nothing from any shop, which is why our drivers have no reason to stop at one — the difference is set out in our [guide to choosing an operator](journal/how-to-choose-an-agra-tour-company.html)."],
+
       ["h2", "Fatehpur Sikri"],
       ["p", "Forty kilometres out: a complete Mughal capital, built by Akbar and abandoned within fifteen years for lack of water. Red sandstone, largely intact, and far emptier than it deserves to be."],
+      ["p", "It sits on the Agra–Jaipur road, so on a Golden Triangle route it costs you almost nothing in driving. We make the case for it at length in [is Fatehpur Sikri worth stopping for](journal/fatehpur-sikri-worth-stopping.html)."],
+
+      ["h2", "How to fit them into two days"],
+      ["p", "Day one, arriving from Delhi: Akbar's tomb on the way in, the Taj Mahal in the afternoon if you have the light, Mehtab Bagh for sunset. Day two: the Taj at sunrise if you have not already seen it, then the Baby Taj, a workshop, Agra Fort after lunch, and Fatehpur Sikri on the drive out towards Jaipur."],
+      ["p", "That is a full but not punishing two days, and it is what our [two-day overnight tour](tours/2-days-taj-mahal-overnight-tour.html) is built around at {inr:18500}. If you want it shaped around your own dates, [ask for a free itinerary](contact.html?tour=2-days-taj-mahal-overnight-tour)."],
+
+      ["h2", "Which of the five to drop if you only have half a day"],
+      ["p", "Mehtab Bagh, if the Taj Mahal is already on your plan for the morning, because it gives you the same building again rather than something new. Keep the Baby Taj: it is an hour, it is close, and it is the one that changes how you read the Taj Mahal afterwards."],
+      ["p", "If you are driving on to Jaipur, Fatehpur Sikri costs you nothing in route and should stay in regardless. The workshops are the easiest to defer, because they are in the city and can be slotted into any spare hour on a later day."],
+
+      ["h2", "What about Agra Fort?"],
+      ["p", "Not skipped, which is why it is not on the list — almost every day tour includes it. Worth knowing is that it is large, and the half-hour most itineraries give it is not enough. On a two-day plan it gets an afternoon, which is when the section where Shah Jahan spent his last years, looking downriver at the Taj Mahal, stops being a line from the guide and starts being a view."],
+
+      ["h2", "Where to stay if you give it two days"],
+      ["p", "Anywhere within reach of the East Gate, which is the practical consideration rather than the view. A hotel ten minutes from the gate is the difference between a sunrise visit that starts with a short drive and one that starts with a long one, and on the second morning of a two-day plan that matters more than a window facing the river."],
+      ["p", "We book hotels with breakfast at the category you choose as part of a tour, so this is usually a conversation about budget rather than geography — the [cost guide](journal/golden-triangle-tour-cost.html) sets out how much hotel category moves the price."],
+
       ["h2", "Why it matters"],
-      ["p", "A second day in Agra costs one hotel night and turns a monument visit into a city. Most of our guests who stay over say it was the best decision of the trip."]
+      ["p", "A second day in Agra costs one hotel night and turns a monument visit into a city. Most of our guests who stay over say it was the best decision of the trip."],
+      ["p", "The honest counter-argument is in [is one day enough for Agra](journal/is-one-day-enough-for-agra.html): if your week is fixed and something has to give, a day trip genuinely delivers the Taj Mahal. The five places above are what you are trading away, and now you know what they are."],
+
+      ["tours", ["2-days-taj-mahal-overnight-tour", "agra-local-sightseeing-tour", "taj-mahal-sunrise-tour-from-delhi"]],
+
+      ["faq", [
+        ["What is there to do in Agra besides the Taj Mahal?", "Itimad-ud-Daulah, Mehtab Bagh, Akbar's tomb at Sikandra, the marble inlay workshops and Fatehpur Sikri, as well as Agra Fort, which most tours include but rush."],
+        ["Is the Baby Taj worth visiting?", "Yes. It predates the Taj Mahal by about twenty years, was the first Mughal building faced entirely in white marble, and its inlay work is finer. It is also usually almost empty."],
+        ["What is the best place to photograph the Taj Mahal from outside?", "Mehtab Bagh, directly across the river and aligned with it, especially at sunset when the light is warm and the crowd is small."],
+        ["Do you need two days in Agra?", "Not for the Taj Mahal alone. For the rest of the city, yes — a second day costs one hotel night and is what most of our guests who stay over say was the best decision of the trip."],
+        ["Is Fatehpur Sikri on the way to Jaipur?", "Yes, about 40 km from Agra on the Jaipur road, which is why it costs very little driving time on a Golden Triangle route."],
+        ["Should I visit a marble workshop or a showroom?", "A working workshop, where the cutting happens. Commission-paying emporiums are a different thing, and we take nothing from any shop."]
+      ]]
     ]
   }
 ];
