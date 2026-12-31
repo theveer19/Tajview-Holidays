@@ -477,7 +477,9 @@ html:not(.melt) [data-melt]:is(.section,.gt){background:transparent}
   .ed-search__f,.ed-search__f--sm,.ed-search__go{grid-column:1/-1}
   .ed-rail{height:auto}
   .ed-rail__stick{position:static;height:auto;padding-block:var(--sec)}
-  .ed-rail__win{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-right:var(--gut)}
+  /* scroll-padding keeps the mandatory snap from eating padding-left, which
+     otherwise loads the rail already scrolled with card 1 jammed to the edge */
+  .ed-rail__win{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-right:var(--gut);scroll-padding-left:var(--gut);scroll-padding-right:var(--gut);overscroll-behavior-x:contain}
   .ed-rail__track{transform:none!important}
   .ed-rail__card{scroll-snap-align:start;width:76vw}
   .ed-rail__foot{display:none}
@@ -496,7 +498,7 @@ html:not(.melt) [data-melt]:is(.section,.gt){background:transparent}
   .ed-cursor{animation:none}
   .ed-rail{height:auto}
   .ed-rail__stick{position:static;height:auto;padding-block:var(--sec)}
-  .ed-rail__win{overflow-x:auto}
+  .ed-rail__win{overflow-x:auto;overscroll-behavior-x:contain}
   .ed-rail__track{transform:none!important}
   .ed-pass{height:auto}
   .ed-pass__stick{position:static;height:auto;padding-block:var(--sec)}
@@ -873,7 +875,7 @@ body.has-cinematic-hero .site-header:not(.is-solid) .header-cta .btn--terra:hove
    25 article tables
    ========================================================================== */
 .article-table{
-  margin:2rem 0;overflow-x:auto;
+  margin:2rem 0;overflow-x:auto;overscroll-behavior-x:contain;
   border:1px solid var(--hairline);border-radius:var(--r);background:var(--ivory);
   -webkit-overflow-scrolling:touch;
 }
