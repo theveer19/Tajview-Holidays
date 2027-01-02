@@ -86,7 +86,7 @@ const SITE = {
   /* Paste your real profile URLs here and the review buttons appear on the
      home page. Leave a line empty and that button stays hidden. */
   googleReviewUrl: "https://share.google/lE5Lg66ijk17TJlUF",
-  tripadvisorUrl: "",
+  tripadvisorUrl: "https://www.tripadvisor.com/Attraction_Review-g304551-d34554090-Reviews-Tajview_Holidays-New_Delhi_National_Capital_Territory_of_Delhi.html",
 
   /* Where the enquiry form delivers. Web3Forms emails each submission to the
      address that owns this key. Without it the form falls back to WhatsApp,
