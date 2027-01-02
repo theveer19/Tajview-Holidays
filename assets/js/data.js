@@ -95,14 +95,14 @@ const SITE = {
   /* Paste these when the client has them — tools/build.js adds them to every page */
   googleVerification: "",   // Google Search Console "HTML tag" code
   bingVerification: "",     // Bing Webmaster Tools code
-  ga4Id: "",                // Google Analytics 4 measurement ID, e.g. "G-XXXXXXX"
+  ga4Id: "G-DKY3SCCZ53",    // Google Analytics 4, "Tajview website" stream
 
   /* Measurement. Every line is blank until you paste a real id: a blank one
      means that tag is simply not written into the pages. Never guess these —
      a wrong id reports into somebody else's account and looks like silence. */
   clarityId: "102h84b2hqm",  // Microsoft Clarity project id, from clarity.microsoft.com
-  adsId: "",                // Google Ads tag, looks like "AW-1234567890"
-  adsConversionLabel: "",   // the label half of the Ads conversion, e.g. "AbC-D_efGh"
+  adsId: "AW-18663700231",  // Google Ads tag for the Tajview enquiry conversion
+  adsConversionLabel: "mapxCK3Ts9odEIfuxcNF",  // label half of "Tajview enquiry form"
   metaPixelId: ""           // Meta (Facebook) Pixel id, digits only
 };
 
