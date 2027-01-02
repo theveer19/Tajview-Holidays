@@ -723,7 +723,6 @@ function initForms() {
               gtag("event", "conversion", { send_to: SITE.adsId + "/" + SITE.adsConversionLabel });
             }
           }
-          if (typeof fbq === "function") fbq("track", "Lead");
           /* Clarity tags the session so you can watch the recordings of people
              who actually enquired, not just everyone who landed. */
           if (typeof clarity === "function") clarity("set", "enquiry", "sent");

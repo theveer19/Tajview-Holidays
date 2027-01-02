@@ -102,8 +102,7 @@ const SITE = {
      a wrong id reports into somebody else's account and looks like silence. */
   clarityId: "102h84b2hqm",  // Microsoft Clarity project id, from clarity.microsoft.com
   adsId: "AW-18663700231",  // Google Ads tag for the Tajview enquiry conversion
-  adsConversionLabel: "mapxCK3Ts9odEIfuxcNF",  // label half of "Tajview enquiry form"
-  metaPixelId: ""           // Meta (Facebook) Pixel id, digits only
+  adsConversionLabel: "mapxCK3Ts9odEIfuxcNF"   // label half of "Tajview enquiry form"
 };
 
 /* How guests can pay. Edit freely — this drives the contact page. */

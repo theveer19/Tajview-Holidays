@@ -55,7 +55,7 @@ vm.createContext(sandbox);
 vm.runInContext(rd("assets/js/data.js") + "\nconst JOURNEY = makeJourneys(TOURS, IMG);\n" + rd("assets/js/main.js") + "\n" + rd("tools/templates.js") + `
 ;globalThis.__ = { SITE, TOURS, IMG, BLOG_POSTS, COLLECTION_PAGES, DURATION_PAGES, CITY_PAGES, HOME_FAQS, PAYMENT, waLink, JOURNEY,
   tourDetailHTML, tourHeroImg, tourHeroMetaHTML, routeSpans, relatedToursHTML, catPage, collectionGroupsHTML, collectionTours, durationTours, cityTours,
-  cityToursHTML, chaptersThenRows, rows, termsBlock, faqBlock, featuredToursHTML, gtToursHTML, gtPanelsHTML, collectionsHTML, citiesHTML, reviewsHTML,
+  cityToursHTML, chaptersThenRows, rows, termsBlock, faqBlock, pageEnquiryHTML, featuredToursHTML, gtToursHTML, gtPanelsHTML, collectionsHTML, citiesHTML, reviewsHTML,
   partnersHTML, reviewLinksHTML, finderCardsHTML, fleetHTML, paymentsHTML, tourOptionsHTML, money,
   blogListHTML, postCards, postBodyHTML, morePostsHTML, fmtDate, tourUrl, postUrl, esc };`, sandbox, { filename: "site.js" });
 const X = sandbox.__;
@@ -115,6 +115,13 @@ function findEl(html, id) {
 function setInner(html, id, inner) {
   const e = findEl(html, id);
   return e ? html.slice(0, e.openEnd) + inner + html.slice(e.closeStart) : html;
+}
+function withPageEnquiry(html, inner) {
+  if (findEl(html, "pageEnquiry")) return setInner(html, "pageEnquiry", inner);
+  const i = html.lastIndexOf("<footer");
+  if (i < 0) return html;
+  const section = `<section class="section" id="pageEnquiry" data-time="11:20">\n  ${inner}\n</section>\n\n`;
+  return html.slice(0, i) + section + html.slice(i);
 }
 function setAttrs(html, id, attrs) {
   const e = findEl(html, id);
@@ -363,7 +370,6 @@ function headBlock(o) {
        first, so both ids share a single snippet and each gets its own config. */
     (SITE.ga4Id || SITE.adsId) ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(SITE.ga4Id || SITE.adsId)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());${SITE.ga4Id ? `gtag("config","${esc(SITE.ga4Id)}");` : ""}${SITE.adsId ? `gtag("config","${esc(SITE.adsId)}");` : ""}</script>` : "",
     SITE.clarityId ? `<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${esc(SITE.clarityId)}");</script>` : "",
-    SITE.metaPixelId ? `<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","${esc(SITE.metaPixelId)}");fbq("track","PageView");</script>` : "",
     `<meta name="geo.region" content="IN-UP">`,
     `<meta name="geo.placename" content="Agra">`,
     `<meta property="og:site_name" content="Tajview Holidays">`,
@@ -471,6 +477,12 @@ for (const file of rootPages) {
     html = setInner(html, "collectionShell", X.collectionGroupsHTML(col, c, tours));
     html = setInner(html, "collectionTerms", X.termsBlock());
     html = setInner(html, "collectionFaq", X.faqBlock(c.faqs));
+    /* Put an enquiry form on the page itself. These are the pages the ads land
+       on, and making a visitor click through to contact.html before they can
+       type anything loses a share of them at the exact moment they decided to
+       ask. Idempotent: once the section exists the build just refills it, so
+       running the build twice does not stack two forms on the page. */
+    html = withPageEnquiry(html, X.pageEnquiryHTML(c.title || ""));
     o.ld.push(itemList(tours, c.title), faqLd(c.faqs));
     o.crumbs = [["Home", ""], ["Tours", "tours.html"], [c.title, file]];
     o.image = ogImg(tours[0].img);

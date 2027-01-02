@@ -165,6 +165,32 @@ const partnersHTML = () => {
   const set = clone => PARTNERS.map(p => partnerItemHTML(p, clone)).join("");
   return `<ul>${set(false)}${set(true)}</ul>`;
 };
+/* A short enquiry form for the collection pages, which are where paid traffic
+   lands. Four fields and a message box, not the contact page's eight: someone
+   still deciding whether we are real should not have to commit to traveller
+   counts before they can ask a question. The data-enquiry attribute is what
+   initForms() in main.js binds to, so this posts through Web3Forms and fires
+   the Google Ads conversion exactly like the contact page form does. */
+const pageEnquiryHTML = (tourLabel) => `<div class="shell">
+      <div class="section-head">
+        <h2>Ask us about this trip</h2>
+        <p>Tell us roughly what you want and we send an itinerary with a fixed written price. No deposit needed for a quote.</p>
+      </div>
+      <form class="form-card ticket" data-enquiry novalidate>
+        <div class="field-grid">
+          <div class="field"><label for="pe-name">Your name</label><input id="pe-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="pe-email">Email</label><input id="pe-email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="pe-phone">Phone or WhatsApp</label><input id="pe-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="pe-date">Travel date</label><input id="pe-date" name="date" type="date"></div>
+          <div class="field field--full"><label for="pe-message">What would you like to ask?</label><textarea id="pe-message" name="message" placeholder="Dates, how many of you, anything you would rather skip"></textarea></div>
+        </div>
+        <input type="hidden" name="tour" value="${esc(tourLabel || "")}">
+        <button class="btn btn--terra btn--block" type="submit">Send my enquiry</button>
+        <p class="form-status" role="status"></p>
+        <p class="form-note">Goes straight to our inbox. We reply within a few hours, and always within a day.</p>
+      </form>
+    </div>`;
+
 const reviewLinksHTML = () => [[SITE.googleReviewUrl, "Read our Google reviews"], [SITE.tripadvisorUrl, "Read us on TripAdvisor"]]
   .filter(([u]) => u).map(([u, l]) => `<a class="btn btn--line btn--sm" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("");
 
