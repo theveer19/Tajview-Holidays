@@ -148,7 +148,23 @@ function reviewsHTML() {
       <footer><b>${esc(r.name)}</b><span>${esc(r.from)}</span></footer>
     </blockquote>`).join("");
 }
-const partnersHTML = () => `<ul>${PARTNERS.map(p => `<li class="partner-card"><img src="${esc(p.logo)}" alt="${esc(p.name)}" loading="lazy" decoding="async"></li>`).join("")}</ul>`;
+/* One logo in the strip. `clone` marks the duplicate set the marquee needs to
+   loop: it gets empty alt text and aria-hidden, because a screen reader should
+   not announce all six partners twice. A cloned link also gets tabindex="-1" —
+   a focusable control inside aria-hidden content is a trap for keyboard users.
+   A logo becomes a link only when data.js supplies a url for it, so a logo with
+   no listing behind it stays a plain image. */
+const partnerItemHTML = (p, clone) => {
+  const img = `<img src="${esc(p.logo)}" alt="${clone ? "" : esc(p.name)}" loading="lazy" decoding="async">`;
+  const body = p.url
+    ? `<a href="${esc(p.url)}"${clone ? ` tabindex="-1"` : ``} target="_blank" rel="noopener">${img}</a>`
+    : img;
+  return `<li class="partner-card"${clone ? ` aria-hidden="true"` : ``}>${body}</li>`;
+};
+const partnersHTML = () => {
+  const set = clone => PARTNERS.map(p => partnerItemHTML(p, clone)).join("");
+  return `<ul>${set(false)}${set(true)}</ul>`;
+};
 const reviewLinksHTML = () => [[SITE.googleReviewUrl, "Read our Google reviews"], [SITE.tripadvisorUrl, "Read us on TripAdvisor"]]
   .filter(([u]) => u).map(([u, l]) => `<a class="btn btn--line btn--sm" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("");
 

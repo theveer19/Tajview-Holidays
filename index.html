@@ -37,7 +37,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=1baf7d75">
+<link rel="stylesheet" href="assets/css/style.css?v=052a417b">
 <link rel="stylesheet" href="assets/css/editorial.css?v=914dd86b">
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -766,44 +766,9 @@
   <div class="shell">
     <div class="section-head">
       <h2>What guests say afterwards</h2>
-      <p>Pulled from reviews left after the trip, lightly trimmed for length.</p>
+      <p>We would rather send you to reviews we cannot edit than print quotes on our own page.</p>
     </div>
-    <div class="review-rail" id="reviewRail" tabindex="0" role="group" aria-label="Guest reviews">
-    <blockquote class="review">
-      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
-      <p>A calm, well-run day in Agra. Our guide read the pace we wanted and never rushed us at the Taj Mahal.</p>
-      <footer><b>Sarah Mitchell</b><span>United Kingdom</span></footer>
-    </blockquote>
-    <blockquote class="review">
-      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
-      <p>The sunrise visit was the highlight of our India trip. Pickup was early, punctual and the car was spotless.</p>
-      <footer><b>Michael Thompson</b><span>United States</span></footer>
-    </blockquote>
-    <blockquote class="review">
-      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
-      <p>Taj Mahal, Agra Fort and Hawa Mahal in one smooth run. The driver knew exactly where to park and wait.</p>
-      <footer><b>Laura Anderson</b><span>Australia</span></footer>
-    </blockquote>
-    <blockquote class="review">
-      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
-      <p>Jaipur was the surprise of the trip. Hawa Mahal at opening time, almost no crowd, and a guide who kept it interesting.</p>
-      <footer><b>Jessica Morgan</b><span>Canada</span></footer>
-    </blockquote>
-    <blockquote class="review">
-      <div class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></div>
-      <p>Quotation matched the final bill to the rupee. Comfortable car, friendly guide, nothing left to chase.</p>
-      <footer><b>Robert Hughes</b><span>Ireland</span></footer>
-    </blockquote></div>
-    <div class="rail-nav">
-      <button type="button" class="js-only" id="railPrev" aria-label="Previous review">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-      </button>
-      <button type="button" class="js-only" id="railNext" aria-label="Next review">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </button>
-      <span id="reviewCount" class="js-only" aria-hidden="true">1 / 5</span>
-      <div id="reviewLinks"><a class="btn btn--line btn--sm" href="https://share.google/lE5Lg66ijk17TJlUF" target="_blank" rel="noopener">Read our Google reviews</a></div>
-    </div>
+    <div id="reviewLinks"><a class="btn btn--line btn--sm" href="https://share.google/lE5Lg66ijk17TJlUF" target="_blank" rel="noopener">Read our Google reviews</a></div>
   </div>
 </section>
 
@@ -919,6 +884,19 @@
   </div>
 </section>
 
+<!-- ============================================== also find us on (logo rail)
+     The list is rendered twice on purpose; see partnersHTML() in
+     tools/templates.js. The duplicate set is aria-hidden so the strip is not
+     read out twice, and the animation pauses on hover and on keyboard focus. -->
+<section class="partner-strip">
+  <div class="shell">
+    <div class="section-head">
+      <h2>Also find us on</h2>
+    </div>
+  </div>
+  <div class="partner-track" id="partnerTrack"><ul><li class="partner-card"><img src="assets/img/partners/tripadvisor.webp" alt="Tripadvisor" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/getyourguide.webp" alt="GetYourGuide" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/viator.webp" alt="Viator" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/expedia.webp" alt="Expedia" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/lonely-planet.webp" alt="Lonely Planet" loading="lazy" decoding="async"></li><li class="partner-card"><img src="assets/img/partners/tourradar.webp" alt="TourRadar" loading="lazy" decoding="async"></li><li class="partner-card" aria-hidden="true"><img src="assets/img/partners/tripadvisor.webp" alt="" loading="lazy" decoding="async"></li><li class="partner-card" aria-hidden="true"><img src="assets/img/partners/getyourguide.webp" alt="" loading="lazy" decoding="async"></li><li class="partner-card" aria-hidden="true"><img src="assets/img/partners/viator.webp" alt="" loading="lazy" decoding="async"></li><li class="partner-card" aria-hidden="true"><img src="assets/img/partners/expedia.webp" alt="" loading="lazy" decoding="async"></li><li class="partner-card" aria-hidden="true"><img src="assets/img/partners/lonely-planet.webp" alt="" loading="lazy" decoding="async"></li><li class="partner-card" aria-hidden="true"><img src="assets/img/partners/tourradar.webp" alt="" loading="lazy" decoding="async"></li></ul></div>
+</section>
+
 <!-- =========================================================== footer -->
 <footer class="site-footer">
   <div class="shell">
@@ -969,7 +947,7 @@
     </div>
     <p class="footer-word" aria-hidden="true">TAJVIEW</p>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> Tajview Holidays. All rights reserved. &nbsp;·&nbsp; Developed by <a class="onet-credit" href="https://onetdigitalsolution.com" target="_blank" rel="noopener" aria-label="OneT Digital Solutions — opens in a new tab"><span class="onet-badge">One<b>T</b></span> Digital Solutions</a></span>
+      <span>© <span data-year>2027</span> Tajview Holidays. All rights reserved. &nbsp;·&nbsp; Developed by <a class="onet-credit" href="https://onetdigitalsolution.com" target="_blank" rel="noopener" aria-label="OneT Digital Solutions — opens in a new tab"><span class="onet-badge">One<b>T</b></span> Digital Solutions</a></span>
       <span><a href="privacy.html">Privacy policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; Agra · Delhi · Jaipur · Rajasthan</span>
     </div>
   </div>

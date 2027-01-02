@@ -152,11 +152,9 @@ const HOME_FAQS = [
 ];
 
 const REVIEWS = [
-  { name: "Sarah Mitchell",  from: "United Kingdom", text: "A calm, well-run day in Agra. Our guide read the pace we wanted and never rushed us at the Taj Mahal." },
-  { name: "Michael Thompson",from: "United States",  text: "The sunrise visit was the highlight of our India trip. Pickup was early, punctual and the car was spotless." },
-  { name: "Laura Anderson",  from: "Australia",      text: "Taj Mahal, Agra Fort and Hawa Mahal in one smooth run. The driver knew exactly where to park and wait." },
-  { name: "Jessica Morgan",  from: "Canada",         text: "Jaipur was the surprise of the trip. Hawa Mahal at opening time, almost no crowd, and a guide who kept it interesting." },
-  { name: "Robert Hughes",   from: "Ireland",        text: "Quotation matched the final bill to the rupee. Comfortable car, friendly guide, nothing left to chase." }
+  // Empty on purpose. Only real, attributable reviews from guests who actually
+  // travelled with us go here. Never placeholder or invented testimonials:
+  // fake reviews are unlawful and can get the Google account suspended.
 ];
 
 

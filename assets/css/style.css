@@ -564,8 +564,18 @@ html:not(.js) .itin-panel+.itin-panel{margin-top:4rem;padding-top:4rem;border-to
 @media (min-width:901px){.faq-grid .section-head{position:sticky;top:calc(var(--head) + 5vh)}}
 .partner-strip{background:var(--ivory);--ink:var(--night);--muted:rgba(22,14,10,.86);padding-block:clamp(3rem,6vw,5rem)}
 .partner-strip .section-head{margin-bottom:2rem}.partner-strip h2{font-size:clamp(1.9rem,3.4vw,3rem)}
-.partner-track ul{display:grid;grid-template-columns:repeat(6,1fr);gap:1.5rem clamp(1.5rem,4vw,4rem);align-items:center}
-.partner-card img{height:44px;width:100%;object-fit:contain}
+/* Auto-scrolling logo strip. partnersHTML() renders the list twice and the
+   animation shifts it by exactly half its width, so the loop has no visible
+   jump. Spacing lives in margin-right rather than gap: with gap, half the
+   list's width is not a whole number of items and the loop drifts. Motion
+   pauses on hover and on keyboard focus, and the prefers-reduced-motion block
+   restores the static grid this section was first designed as. */
+.partner-track{overflow:clip}
+.partner-track ul{display:flex;width:max-content;max-width:none;align-items:center;gap:0;margin:0;padding:0;animation:partner-drift 45s linear infinite}
+.partner-track li{flex:none;margin-right:clamp(2.5rem,6vw,5.5rem)}
+.partner-track:hover ul,.partner-track:focus-within ul{animation-play-state:paused}
+@keyframes partner-drift{to{transform:translateX(-50%)}}
+.partner-card img{height:44px;width:auto;object-fit:contain}
 
 /* ================================================================= 8 tours */
 .tour-card{position:relative;text-decoration:none}
@@ -854,7 +864,7 @@ main .shell>p>.btn{margin-top:1.6rem}
   .assurance ul{grid-template-columns:1fr 1fr}
   .city-rail{scroll-snap-type:x mandatory}.city{flex-basis:72vw}.city .arch{height:98vw}.city:nth-child(even){margin-top:0}
   .why-grid--lines .why{grid-template-columns:3.4rem minmax(0,1fr)}.why-grid--lines .why p{grid-column:2}
-  .partner-track ul{grid-template-columns:repeat(3,1fr);gap:2rem}
+  
   .post-grid{grid-template-columns:1fr 1fr}
   .gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid .arch:nth-child(3){grid-column:1/-1;aspect-ratio:4/3.6}
   /* chapters: picture above, words on solid colour below */
@@ -903,7 +913,7 @@ main .shell>p>.btn{margin-top:1.6rem}
   .tour-row .tour-card__body{grid-template-columns:4.6rem minmax(0,1fr);gap:.8rem 1rem;align-items:start}.tour-row .tour-card__days b{font-size:4rem}.tour-row .tour-card__days b.is-long{font-size:1.7rem}
   .tour-row .tour-card__meta{grid-column:1/-1}.tour-row .tour-card__actions{width:100%}.tour-row .tour-card__actions .btn{flex:1}
   .facts,.post-grid,.footer-grid,.assurance ul{grid-template-columns:minmax(0,1fr)}
-  .footer-grid{gap:2rem}.partner-track ul{grid-template-columns:1fr 1fr}
+  .footer-grid{gap:2rem}
   .hero-buttons,.hero-buttons .btn{width:100%}
   .film__end{place-items:start center;padding-top:4.8rem}
   .boarding{grid-template-columns:minmax(0,1fr)}.boarding__pic{padding:1.2rem 1.2rem 0}.boarding__pic img{min-height:0;height:13svh}.boarding__main{padding:.9rem 1.2rem;gap:.55rem}.boarding__by{padding-bottom:.4rem}.boarding h2{font-size:1.55rem}.boarding dl{gap:.4rem 1.6rem}.boarding dd{font-size:1.25rem}.boarding__stub{padding:.8rem 1.2rem;gap:.45rem}
@@ -911,6 +921,8 @@ main .shell>p>.btn{margin-top:1.6rem}
 
 /* ================================================ 13 reduced motion, print */
 @media (prefers-reduced-motion:reduce){
+  .partner-track ul{display:grid;grid-template-columns:repeat(6,1fr);width:auto;gap:1.5rem clamp(1.5rem,4vw,4rem)}
+  .partner-track li{margin-right:0}.partner-track li[aria-hidden="true"]{display:none}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
   .story__stage{position:relative;top:0;height:min(70vh,40rem)}.story__arch img{transform:none}
   .timeline__step{min-height:0;border-top:1px solid var(--line);padding-block:2rem}.story__line{display:none}.story__grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
