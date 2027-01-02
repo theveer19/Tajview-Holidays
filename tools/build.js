@@ -358,7 +358,12 @@ function headBlock(o) {
     SITE.googleVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleVerification)}">` : "",
     SITE.bingVerification ? `<meta name="msvalidate.01" content="${esc(SITE.bingVerification)}">` : "",
     o.url === SITE_URL ? `<link rel="preload" as="image" href="assets/img/photos/hero-sunset-1600.webp" imagesrcset="assets/img/photos/hero-sunset-800.webp 800w, assets/img/photos/hero-sunset-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">` : "",
-    SITE.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(SITE.ga4Id)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${esc(SITE.ga4Id)}");</script>` : "",
+    /* One gtag loader serves GA4 and Google Ads together. Loading gtag.js twice
+       redefines the gtag() function and throws away whichever queue was built
+       first, so both ids share a single snippet and each gets its own config. */
+    (SITE.ga4Id || SITE.adsId) ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(SITE.ga4Id || SITE.adsId)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());${SITE.ga4Id ? `gtag("config","${esc(SITE.ga4Id)}");` : ""}${SITE.adsId ? `gtag("config","${esc(SITE.adsId)}");` : ""}</script>` : "",
+    SITE.clarityId ? `<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${esc(SITE.clarityId)}");</script>` : "",
+    SITE.metaPixelId ? `<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","${esc(SITE.metaPixelId)}");fbq("track","PageView");</script>` : "",
     `<meta name="geo.region" content="IN-UP">`,
     `<meta name="geo.placename" content="Agra">`,
     `<meta property="og:site_name" content="Tajview Holidays">`,

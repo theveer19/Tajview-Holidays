@@ -642,7 +642,7 @@ function initForms() {
 
     prefillForm(form);
 
-    form.addEventListener("submit", e => {
+    form.addEventListener("submit", async e => {
       e.preventDefault();
       const d = Object.fromEntries(new FormData(form).entries());
       const lines = [
@@ -658,12 +658,87 @@ function initForms() {
         "Notes: " + (d.message || "-")
       ];
       const status = qs(".form-status", form);
-      if (status) {
-        status.textContent = "Opening WhatsApp with your details filled in. If nothing happens, write to " + SITE.email + ".";
+      const say = (msg, failed) => {
+        if (!status) return;
+        status.textContent = msg;
         status.classList.add("is-visible");
+        status.classList.toggle("is-error", failed === true);
+      };
+
+      /* WhatsApp is offered as a link the visitor clicks, never opened for them.
+         window.open() from a script is blocked by popup blockers and by iOS
+         Safari, and a large share of our visitors (the US and Canada above all)
+         have no WhatsApp at all. It is a second route, not the only one. */
+      const offerWhatsApp = () => {
+        let a = qs(".form-wa", form);
+        if (!a) {
+          a = document.createElement("a");
+          a.className = "btn btn--line btn--sm form-wa";
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.textContent = "Send it on WhatsApp too";
+          (status || form).insertAdjacentElement("afterend", a);
+        }
+        a.href = waLink(lines.join("\n"));
+      };
+
+      if (!SITE.web3formsKey) {        /* no key set: fall back to the old behaviour */
+        say("Opening WhatsApp with your details filled in. If nothing happens, write to " + SITE.email + ".");
+        offerWhatsApp();
+        window.open(waLink(lines.join("\n")), "_blank", "noopener");
+        return;
       }
-      window.open(waLink(lines.join("\n")), "_blank", "noopener");
-      form.reset();
+
+      const btn = qs("[type=submit]", form);
+      const label = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Sending\u2026"; }
+      say("Sending your request\u2026");
+
+      try {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: SITE.web3formsKey,
+            subject: "New tour enquiry \u2014 " + (d.tour || "Open to suggestions"),
+            from_name: SITE.name + " website",
+            page: location.pathname,
+            ...d
+          })
+        });
+        const out = await res.json().catch(() => ({}));
+        if (!res.ok || out.success === false) throw new Error(out.message || ("HTTP " + res.status));
+        form.reset();
+        say("Thank you \u2014 your request has reached us. We reply within a few hours, and always within a day.");
+
+        /* Tell the ad platforms an enquiry really happened. Without this the
+           Ads dashboard reports zero conversions for ever however many people
+           write in, smart bidding has nothing to optimise toward, and there is
+           no way to tell which ad earned the enquiry. Each call is guarded:
+           the tags are only in the page once their id is set in data.js. */
+        try {
+          if (typeof gtag === "function") {
+            gtag("event", "generate_lead", { page: location.pathname, tour: d.tour || "" });
+            if (SITE.adsId && SITE.adsConversionLabel) {
+              gtag("event", "conversion", { send_to: SITE.adsId + "/" + SITE.adsConversionLabel });
+            }
+          }
+          if (typeof fbq === "function") fbq("track", "Lead");
+          /* Clarity tags the session so you can watch the recordings of people
+             who actually enquired, not just everyone who landed. */
+          if (typeof clarity === "function") clarity("set", "enquiry", "sent");
+        } catch (trackErr) {
+          /* Measurement must never break the thing being measured. */
+        }
+      } catch (err) {
+        /* Never reset the form here. A failed send used to lose the enquiry in
+           silence: nothing was stored anywhere, and the visitor lost what they
+           had typed. Leaving the fields filled lets them retry or copy it out. */
+        say("Sorry, that did not send. Please email " + SITE.email + ", or use WhatsApp below.", true);
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+        offerWhatsApp();
+      }
     });
   });
 }

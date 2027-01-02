@@ -87,10 +87,23 @@ const SITE = {
      home page. Leave a line empty and that button stays hidden. */
   googleReviewUrl: "https://share.google/lE5Lg66ijk17TJlUF",
   tripadvisorUrl: "",
+
+  /* Where the enquiry form delivers. Web3Forms emails each submission to the
+     address that owns this key. Without it the form falls back to WhatsApp,
+     which loses the enquiry whenever a popup blocker stops the window. */
+  web3formsKey: "2bee567a-626f-43b4-83c6-0bcc6540cda9",
   /* Paste these when the client has them — tools/build.js adds them to every page */
   googleVerification: "",   // Google Search Console "HTML tag" code
   bingVerification: "",     // Bing Webmaster Tools code
-  ga4Id: ""                 // Google Analytics 4 measurement ID, e.g. "G-XXXXXXX"
+  ga4Id: "",                // Google Analytics 4 measurement ID, e.g. "G-XXXXXXX"
+
+  /* Measurement. Every line is blank until you paste a real id: a blank one
+     means that tag is simply not written into the pages. Never guess these —
+     a wrong id reports into somebody else's account and looks like silence. */
+  clarityId: "102h84b2hqm",  // Microsoft Clarity project id, from clarity.microsoft.com
+  adsId: "",                // Google Ads tag, looks like "AW-1234567890"
+  adsConversionLabel: "",   // the label half of the Ads conversion, e.g. "AbC-D_efGh"
+  metaPixelId: ""           // Meta (Facebook) Pixel id, digits only
 };
 
 /* How guests can pay. Edit freely — this drives the contact page. */
@@ -152,9 +165,31 @@ const HOME_FAQS = [
 ];
 
 const REVIEWS = [
-  // Empty on purpose. Only real, attributable reviews from guests who actually
-  // travelled with us go here. Never placeholder or invented testimonials:
-  // fake reviews are unlawful and can get the Google account suspended.
+  /* Real Google reviews, copied as written. Names are the reviewers' own and
+     each one can be checked against SITE.googleReviewUrl, which is the point:
+     a quote nobody can verify is worth nothing. Two reviews on the Google
+     listing are left out here deliberately — one from the owner and one from a
+     member of staff — because presenting those as guest testimonials would be
+     exactly the invention this list exists to avoid. Text is verbatim; where
+     Google truncated a review with "More" the quote simply ends earlier, and a
+     square bracket marks the one place a reviewer's autocorrect changed our
+     name. Never add an entry that did not come from a real guest. */
+  { name: "Anurag Rajpoot", from: "Google review",
+    text: "This was an Awesome tour 100/10 service! Our driver Brijkishor took really good care of us, always turned up on time for pick ups! All the tour guides were knowledgeable friendly and helpful with recommendations in every city." },
+  { name: "Narendra Singh", from: "Google review",
+    text: "We had an outstanding experience with Tajview holidays company. Enjoyed and appreciated organized tour golden triangle tour. A very special thanks to our best driver in India Vishnu who made our best trip with driver." },
+  { name: "Vicki Walker", from: "Google review",
+    text: "[Tajview] holidays have been exceptionally professional and friendly assist me with planning my travels for the golden triangle. I would recommend them if you are looking for someone who can put together a great package. They also provided me with lots of recommendations and and options. So helpful and friendly also." },
+  { name: "Khushi Thakur", from: "Google review",
+    text: "Our experience with this Tajview holidays travel company was absolutely outstanding! From the very first inquiry to the final drop-off, everything was perfectly organized and executed." },
+  { name: "Vanshika Tiwari", from: "Google review",
+    text: "We had a wonderful experience with Tajview Holidays Everything was planned and organised so beautifully, making our entire trip smooth comfortable and memorable From the arrangements to the overall coordination, everything was well managed" },
+  { name: "Akash Sagoriya", from: "Google review",
+    text: "We booked the agra city tour viator .the tour was well organized and the communication very well jahid was our tour guide and was very friendly and was informative of the history side of taj mahal would recommend to any one going to India for tourism" },
+  { name: "Mohit Dubey", from: "Google review",
+    text: "We had a fantastic guided tour, feeling privileged and well-cared throughout our trip. Our guide, Mr.Danish, was knowledgeable and ensured to take us in the priority check-in lines." },
+  { name: "Rashid Qureshi", from: "Google review",
+    text: "It was a great experience from start to finish. Both the driver and guide were very friendly and perfectly knowledgeable about the job." }
 ];
 
 

@@ -545,6 +545,10 @@ html:not(.js) .itin-panel+.itin-panel{margin-top:4rem;padding-top:4rem;border-to
 .field :is(input,select,textarea):focus{outline:3px solid var(--gold);outline-offset:0;border-color:var(--gold);background:#fff}
 .form-card>.btn{margin-top:1.3rem;min-height:58px;font-size:1.0625rem}
 .form-status{display:none;margin-top:1rem;font-weight:600}.form-status.is-visible{display:block}
+/* A failed send has to look different from a successful one, or the visitor
+   assumes it went through and never tries again. */
+.form-status.is-error{color:#9B2C2C}
+.form-wa{margin-top:.9rem}
 .form-note{font-size:.9375rem;margin-top:1rem;line-height:1.55;color:var(--muted)}
 
 /* numbered rows */
